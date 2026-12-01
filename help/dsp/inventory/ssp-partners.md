@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9d4ed06ec7196fc10be86a3e8c5c94701c90d170
+source-git-commit: 614514eee66295625b946002378ac8e4a7c284f0
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # SSP-Partner
@@ -33,33 +33,33 @@ Eine Plattform auf der Angebotsseite (Supply-Side Platform, SSP) ist eine Werbet
 
 >[!TIP]
 >
->Die folgende Tabelle ist breit. Um den Anzeigebereich zu erweitern, können Sie das Inhaltsverzeichnis und den rechten Bereich vorübergehend ausblenden, indem Sie oben im linken Bereich auf ![Linker Bereich ausblenden](/help/dsp/assets/hide-left-pane.png "Linker Bereich ausblenden") und oben im rechten Bereich auf ![Rechter Bereich ausblenden](/help/dsp/assets/hide-right-pane.png "Rechter Bereich ausblenden") klicken. Sie können auch die Bildlaufleiste am unteren Rand der Tabelle verwenden, um den vollständigen Inhalt anzuzeigen.
+>Die folgende Tabelle ist breit. Um den Anzeigebereich zu erweitern, können Sie das Inhaltsverzeichnis und den rechten Bereich vorübergehend ausblenden, indem Sie ![Linker Bereich ausblenden](/help/dsp/assets/hide-left-pane.png "Linker Bereich ausblenden") oben im linken Bereich und ![Rechter Bereich ausblenden](/help/dsp/assets/hide-right-pane.png "Rechter Bereich ausblenden") oben im rechten Bereich klicken. Sie können auch die Bildlaufleiste am unteren Rand der Tabelle verwenden, um den vollständigen Inhalt anzuzeigen.
 
 | SSP | Firma | Lizenz-ID | Programmgesteuerte garantierte Unterstützung | Region | Unterstützte Währung | Unterstütztes Inventar |
 | --- | --- | --- | --- | --- | --- | --- |
 | [!DNL AdsWizz] | [!DNL Sirius XM (Pandora)] | Adobe Advertising | PG-Unterstützung | Global | USD, EUR, GBP | Audio Desktop und Mobilgeräte |
-| [!DNL Cadent] | [!DNL Cadent] (früher [!DNL EMX Digital]) | Adobe Advertising | — | US/CA | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
-| [!DNL DailyMotion] |  | [!DNL TubeMogul] oder Adobe Advertising | — | USA + EMEA | USD, EUR | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
-| [!DNL Equativ/Sharethrough] | [!DNL Equativ] | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und mobiles<br><br>natives Display<br><br>Video Desktop, Mobilgerät und Videoüberwachung anzeigen |
+| [!DNL Cadent] | [!DNL Cadent] (früher [!DNL EMX Digital]) | Adobe Advertising | — | US/CA | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
+| [!DNL DailyMotion] |  | [!DNL TubeMogul] oder Adobe Advertising | — | USA + EMEA | USD, EUR | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
+| [!DNL Equativ/Sharethrough] | [!DNL Equativ] | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Natives Display<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
 | [!DNL FreeWheel] | [!DNL Comcast] | [!DNL TubeMogul] oder Adobe Advertising | PG-Unterstützung | Global | USD, EUR, AUD, GBP | Video Desktop, Mobile und CTV |
-| [!DNL Google Authorized Buyers] (früher [!DNL Google AdX]) | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC und EU - 89185975 | PG-Unterstützung | Global | USD, BRL | Audio Desktop und Mobile<br><br>Display Desktop und Mobile<br><br>Video Desktop, Mobile und CTV |
-| [!DNL GumGum] |  | Adobe Advertising | — | Global | USD | Desktop- und Mobile-Video<br><br>Desktop und Mobilgerät anzeigen |
-| [!DNL Index] | [!DNL Index] | [!DNL Adobe Display]<br>[!DNL Adobe Video] | — | Global | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
-| [!DNL Magnite DV+] | [!DNL Magnite] (früher [!DNL Rubicon]) | [!DNL TubeMogul] oder Adobe Advertising | PG-Unterstützung | Global | USD | Audio Desktop und Mobile<br><br>Display Desktop und Mobile<br><br>Video Desktop, Mobile und CTV |
+| [!DNL Google Authorized Buyers] (früher [!DNL Google AdX]) | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC und EU - 89185975 | PG-Unterstützung | Global | USD, BRL | Audio-Desktop und Mobilgerät<br><br>Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und CTV |
+| [!DNL GumGum] |  | Adobe Advertising | — | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop und Mobilgerät |
+| [!DNL Index] | [!DNL Index] | Adobe Advertising | — | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
+| [!DNL Magnite DV+] | [!DNL Magnite] (früher [!DNL Rubicon]) | [!DNL TubeMogul] oder Adobe Advertising | PG-Unterstützung | Global | USD | Audio-Desktop und Mobilgerät<br><br>Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und CTV |
 | [!DNL Magnite SpringServe (formerly Magnite Streaming)] | [!DNL Magnite] (früher [!DNL Telaria] und [!DNL Tremor]) | [!DNL TubeMogul] oder Adobe Advertising | PG-Unterstützung | Global | AUD, USD | Video Desktop, Mobile und CTV |
-| [!DNL Microsoft Monetize] | [!DNL Microsoft] (früher [!DNL Xandr], [!DNL AppNexus]) | Video Seat ID: 9094<br>Display Seat ID: 3939 | — | Global | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
-| [!DNL Nexxen] | [!DNL Nexxen] (früher [!DNL Unruly]) | Adobe Advertising | — | USA + EMEA | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
-| [!DNL OpenX] | [!DNL OpenX] | [!DNL TubeMogul] oder Adobe Advertising | PG-Unterstützung | Global | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
-| [!DNL PubMatic] | [!DNL Pubmatic] | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
-| [!DNL SmartClip] |  | Adobe Advertising | — | EMEA | Alle Währungen | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
+| [!DNL Microsoft Monetize] | [!DNL Microsoft] (früher [!DNL Xandr], [!DNL AppNexus]) | Video-Seat-ID: 9094<br>Anzeigen-Seat-ID: 3939 | — | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
+| [!DNL Nexxen] | [!DNL Nexxen] (früher [!DNL Unruly]) | Adobe Advertising | — | USA + EMEA | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
+| [!DNL OpenX] | [!DNL OpenX] | [!DNL TubeMogul] oder Adobe Advertising | PG-Unterstützung | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
+| [!DNL PubMatic] | [!DNL Pubmatic] | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
+| [!DNL SmartClip] |  | Adobe Advertising | — | EMEA | Alle Währungen | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
 | [!DNL Taboola] |  | Adobe Advertising | — | US/CA | USD | Video Desktop und Mobilgerät |
-| [!DNL Teads] |  | [!DNL TubeMogul] oder Adobe Advertising | — | Outstream-Video = Global<br>Display = NA + EMEA | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
+| [!DNL Teads] |  | [!DNL TubeMogul] oder Adobe Advertising | — | Outstream-Video = global<br>Anzeige = NA + EMEA | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
 | [!DNL TripleLift] |  | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Native Anzeige |
-| [!DNL TripleLift Display & Outstream] |  | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
+| [!DNL TripleLift Display & Outstream] |  | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
 | [!DNL Triton] |  | Adobe Advertising | PG-Unterstützung | Global | USD | Audio Desktop und Mobilgeräte |
-| [!DNL Yahoo] |  | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und Mobile-Video<br><br> Desktop, Mobilgerät und Videofernseher anzeigen |
+| [!DNL Yahoo] |  | [!DNL TubeMogul] oder Adobe Advertising | — | Global | USD | Desktop und Mobilgerät anzeigen<br><br>Video-Desktop, Mobilgerät und Videoüberwachung |
 
 >[!MORELIKETHIS]
 >
->* [Übersicht über Inventarfunktionen in Advertising DSP](inventory-overview.md)
+>* [Übersicht über die Inventarfunktionen in Advertising DSP](inventory-overview.md)
 
