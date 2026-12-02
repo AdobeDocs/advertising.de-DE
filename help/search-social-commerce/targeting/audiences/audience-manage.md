@@ -1,6 +1,6 @@
 ---
 title: Verwalten von Audiences
-description: Erfahren Sie mehr über die Zielgruppenbibliothek und darüber, wie Sie unterstützte Zielgruppen für Google Ads und Microsoft Advertising verwalten.
+description: Erfahren Sie mehr über die Zielgruppenbibliothek und darüber, wie Sie unterstützte Zielgruppen für [!DNL Google Ads], [!DNL Microsoft Advertising] und [!DNL ChatGPT Ads] verwalten.
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # Verwalten von Audiences
 
-Nur *[!DNL Google Ads]und [!DNL Microsoft Advertising] Konten*
+Nur *[!DNL Google Ads]-, [!DNL Microsoft Advertising]- und [!DNL ChatGPT Ads]-Konten*
 
 Eine Zielgruppe ist eine Benutzergruppe, die Sie als [Ziel](audience-targets-manage.md) oder [Ausschluss](audience-exclusions.md) für unterstützte Kampagnen und Anzeigengruppen im selben Werbenetzwerk verwenden können. Das Anzeigennetzwerk bestimmt, wie groß eine Zielgruppe sein muss, um anvisiert zu werden.
 
-## Über die [!UICONTROL Library] {#audience-view-about}
+Wählen Sie für [!DNL ChatGPT Ads] die Zielgruppen aus, die in die [Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) ein- oder ausgeschlossen werden sollen, und nicht in den [!UICONTROL Targets]- und [!UICONTROL Exclusions]-Ansichten.
 
-Die Ansicht [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] listet die Zielgruppen für den ausgewählten Advertiser auf. Um [!DNL Google Ads] und [!DNL Microsoft Advertising] Zielgruppen anzuzeigen, wählen Sie **[!UICONTROL All Other Network]** aus dem **[!UICONTROL Network]**.
+## Über die Ansicht [!UICONTROL Library] {#audience-view-about}
 
-Die Bibliothek umfasst [!DNL Google Ads] kundendatenbasierte, marktinterne und ähnliche Zielgruppen sowie [!DNL Microsoft Advertising] Remarketing, dynamisches Remarketing, benutzerdefiniert, Kundenabstimmung, marktinterne und ähnliche Zielgruppen.
+Die Ansicht [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] listet die Zielgruppen für den ausgewählten Advertiser auf.
 
-Zum Anzeigen der Daten ist die Berechtigung [!UICONTROL View Audiences] erforderlich. Das Auswählen von Zeilen und das Löschen unterstützter Zielgruppen erfordert die Berechtigung [!UICONTROL Edit Audience Library] .
+### Zielgruppen nach Netzwerk
+
+Im Menü **[!UICONTROL Network]** können Sie auswählen, welche Zielgruppen angezeigt werden sollen:
+
+* **[!UICONTROL All Other Network]:** [!DNL Google Ads] und [!DNL Microsoft Advertising] Zielgruppen, einschließlich:
+
+  * **[!DNL Google Ads]:** Kundendatenbasierte, marktinterne und ähnliche Zielgruppen.
+
+  * **[!DNL Microsoft Advertising]:** Remarketing, dynamisches Remarketing, benutzerdefiniert, Kundenabstimmung, marktinterne und ähnliche Zielgruppen.
+
+* **[!UICONTROL ChatGPT Ads]:** Kundenlisten-Zielgruppen, die zu einzelnen [!DNL ChatGPT Ads] Konten gehören.
+
+### Erforderliche Berechtigungen
+
+* **[!UICONTROL View Audiences]:** Anzeigen von Zielgruppendaten.
+
+* **[!UICONTROL Edit Audience Library]:** Erstellen Sie Zielgruppen, wählen Sie Zeilen aus und löschen Sie unterstützte Zielgruppen.
 
 ### Verfügbare Aktionen
+
+* [Erstellen einer  [!DNL ChatGPT Ads] benutzerdefinierten Zielgruppe aus einer Kundenliste](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -62,21 +80,21 @@ Restricted to internal beta users:
 
 Sie können Audiences verwenden, die auf den folgenden Datenquellen basieren:
 
-* **Adobe-Zielgruppensegmente:** Werbetreibende mit angemeldeten Adobe Audience Manager- oder Adobe Analytics-Konten können [!DNL Google Ads] Zielgruppen für den Kundenabgleich basierend auf ihren bestehenden [!DNL Adobe] verwenden.
+* **Adobe-Zielgruppensegmente:** Werbetreibende mit angemeldeten Adobe Audience Manager- oder Adobe Analytics-Konten können [!DNL Google Ads] Zielgruppen für den Kundenabgleich basierend auf ihren bestehenden [!DNL Adobe] Segmenten verwenden.
 
-  * Für Werbetreibende mit [!DNL Analytics], die nicht auch über Audience Manager verfügen, verwenden die Zielgruppen Benutzer-IDs aus [!DNL Analytics] Segmenten, die mit Adobe CX Enterprise freigegeben wurden.
+  * Für Werbetreibende mit [!DNL Analytics] Konten, die nicht auch über Audience Manager verfügen, verwenden die Zielgruppen Benutzer-IDs aus [!DNL Analytics] Segmenten, die mit Adobe CX Enterprise freigegeben wurden.
 
   * Für Werbetreibende mit Audience Manager-Konten verwenden die Zielgruppen Benutzer-IDs aus Audience Manager-Segmenten, die Search, Social und Commerce als Ziel haben. Dazu können [!DNL Analytics] in Adobe CX Enterprise veröffentlichte Segmente und Segmente gehören, die mit der Adobe CX Enterprise-Zielgruppenbibliothek erstellt wurden.
 
-  Das [!DNL Google Ads]-Konto muss [für den Kundenabgleich infrage kommen](https://support.google.com/adspolicy/answer/6299717) und für [Benutzer-ID-Segmente“ &#x200B;](https://support.google.com/google-ads/answer/9199250). Das Advertiser-Konto in Search, Social und Commerce muss ebenfalls so konfiguriert sein, dass Zielgruppen für den Kundenabgleich erstellt werden können. Wenden Sie sich an Ihr Adobe-Accountteam , um die Funktion zu aktivieren.
+  Das [!DNL Google Ads]-Konto muss [&#x200B; für den Kundenabgleich](https://support.google.com/adspolicy/answer/6299717) geeignet sein und für [&#x200B; Benutzer-ID-Segmente](https://support.google.com/google-ads/answer/9199250) angemeldet sein. Das Advertiser-Konto in Search, Social und Commerce muss ebenfalls so konfiguriert sein, dass Zielgruppen für den Kundenabgleich erstellt werden können. Wenden Sie sich an Ihr Adobe-Accountteam , um die Funktion zu aktivieren.
 
   [!DNL Adobe] Segmentdaten und Cookie-Synchronisierungsdateien für kundendatenbasierte Zielgruppen werden täglich mit [!DNL Google Ads] synchronisiert.
 
-* **Adobe Campaign-E-Mail-Listen:** Ihr Adobe-Accountteam kann Sie beim Einrichten eines Workflows unterstützen, um eine Zielgruppe für den [!DNL Google Ads]-Kundenabgleich aus einer E-Mail-Liste in [!DNL Campaign] zu erstellen und zu aktualisieren. Der Workflow wird in [!DNL Campaign] konfiguriert, nicht in der Zielgruppenbibliothek. Siehe [Erstellen einer Zielgruppe für den Kundenabgleich aus einer Adobe Campaign-E-Mail-Liste](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)&quot;.
+* **Adobe Campaign-E-Mail-Listen:** Ihr Adobe-Account-Team kann Sie beim Einrichten eines Workflows unterstützen, um eine Zielgruppe für den [!DNL Google Ads]-Kundenabgleich aus einer E-Mail-Liste in [!DNL Campaign] zu erstellen und zu aktualisieren. Der Workflow wird in [!DNL Campaign] konfiguriert, nicht in der Zielgruppenbibliothek. Siehe &quot;[Erstellen einer Zielgruppe für den Kundenabgleich über eine Adobe Campaign-E-Mail-Liste](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)&quot;.
 
-* **Kundendatenlisten:** Werbetreibende mit berechtigten [!DNL Google Ads]- oder [!DNL Microsoft Advertising]-Konten können Zielgruppen für den Kundenabgleich verwenden, die auf CSV-Dateien basieren, die primäre Kennungen aus ihren CRM-Systemen (Customer Relationship Management) enthalten.
+* **Kundendatenlisten:** Werbetreibende mit berechtigten [!DNL Google Ads]- oder [!DNL Microsoft Advertising]-Konten können Zielgruppen für den Kundenabgleich verwenden, die auf CSV-Dateien basieren, welche primäre Kennungen aus ihren CRM-Systemen (Customer Relationship Management) enthalten. [!DNL ChatGPT Ads] Konten unterstützen [benutzerdefinierte Zielgruppen, die aus CSV- oder TXT-Kundenlisten erstellt wurden](#audience-chatgpt-create).
 
-* **Dynamische Remarketing-Listen:** Werbetreibende mit [!DNL Microsoft Advertising]-Konten können Zielgruppen verwenden, die auf Benutzenden basieren, die kürzlich mit ihren Produkten interagiert haben, z. B. Produkt-Viewer oder frühere Käufer. Für diese Zielgruppen ist das JavaScript-Konversions- und Zielgruppen-Tracking-Tag des Werbenetzwerks auf den entsprechenden Web-Seiten erforderlich.
+* **Dynamische Remarketing-Listen:** Werbetreibende mit [!DNL Microsoft Advertising] Konten können Zielgruppen verwenden, die auf Benutzenden basieren, die kürzlich mit ihren Produkten interagiert haben, z. B. Produkt-Viewer oder frühere Käufer. Für diese Zielgruppen ist das JavaScript-Konversions- und Zielgruppen-Tracking-Tag des Werbenetzwerks auf den entsprechenden Web-Seiten erforderlich.
 
   Dynamische Remarketing-Zielgruppen können mit Shopping-Kampagnen in den Such- und Zielgruppennetzwerken verwendet werden, um Benutzende mit Produktanzeigen erneut anzusprechen, und mit Suchkampagnen, um Benutzende mit Textanzeigen und dynamischen Suchanzeigen erneut anzusprechen.
 
@@ -86,7 +104,53 @@ Sie können Audiences verwenden, die auf den folgenden Datenquellen basieren:
 
 >[!NOTE]
 >
->Search, Social und Commerce speichern keine Kundendaten, die Sie hochladen, oder Kundendaten aus [!DNL Adobe] Segmenten, die zum Erstellen oder Bearbeiten einer Zielgruppe verwendet werden.
+>Für [!DNL Google Ads] und [!DNL Microsoft Advertising] Zielgruppen speichert Search, Social und Commerce keine Kundendaten, die Sie hochladen, oder Kundendaten aus [!DNL Adobe] Segmenten, die zum Erstellen oder Bearbeiten einer Zielgruppe verwendet werden.
+
+## Erstellen einer benutzerdefinierten Zielgruppe [!DNL ChatGPT Ads] aus einer Kundenliste {#audience-chatgpt-create}
+
+*Anzeigen in [!DNL ChatGPT] sind eine Pilotfunktion von[!DNL OpenAI]*
+
+Erstellen Sie eine benutzerdefinierte Zielgruppe aus einer Kundenliste, um Personen in Ihren [!DNL ChatGPT Ads] Kampagnen anzusprechen oder auszuschließen. Zum Erstellen einer Zielgruppe ist die Berechtigung [!UICONTROL Edit Audience Library] erforderlich.
+
+Eine Zielgruppe [!DNL ChatGPT Ads] kann nach ihrer Erstellung nicht mehr bearbeitet werden. Um eine andere Kundenliste zu verwenden, erstellen Sie eine neue Audience und aktualisieren Sie die [Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+### Zielgruppendatei vorbereiten
+
+Verwenden Sie eine CSV- oder TXT-Datei mit bis zu 500 MB. Zu den unterstützten Kennungen gehören unformatierte oder SHA-256-gehashte E-Mail-Adressen und Telefonnummern sowie unformatierte Android Advertising IDs (GAIDs).
+
+* **CSV:** Enthält Kopfzeilen, die die Daten in jeder Spalte identifizieren. Unterstützte Kopfzeilen sind `email`, `phone_number`, `phone`, `email_sha256`, `phone_number_sha256` und `gaid`.
+
+* **TXT:** Enthält eine Kennung pro Zeile ohne Kopfzeile. Sie wählen den Kennungstyp aus, wenn Sie die Datei hochladen.
+
+### Hochladen der Liste und Erstellen der Audience
+
+1. Klicken Sie im Hauptmenü auf **[!UICONTROL Targeting]>[!UICONTROL Audiences]** und dann auf die Registerkarte **[!UICONTROL Library]**.
+
+1. Select **[!UICONTROL ChatGPT Ads]** aus dem Menü **[!UICONTROL Network]**.
+
+1. Klicken Sie auf **[!UICONTROL Create Audience]**.
+
+1. Wählen Sie in **[!UICONTROL Basic Settings]** [!DNL ChatGPT Ads] und das Konto aus.
+
+1. Geben Sie in **[!UICONTROL Audience Details]** eine **[!UICONTROL Audience Name]** und eine optionale **[!UICONTROL Description]** ein.
+
+1. Lesen Sie die verknüpften [!DNL Adobe] und [!DNL ChatGPT] Datenschutzrichtlinien, und aktivieren Sie dann das Kontrollkästchen, um anzugeben, dass Sie deren Bedingungen zustimmen.
+
+1. Wählen Sie für **[!UICONTROL Audience file]** die Datei auf Ihrem Gerät oder im Netzwerk aus.
+
+1. (Nur TXT-Dateien) Select die **[!UICONTROL Identifier type]**: *[!UICONTROL Email]*, *[!UICONTROL Phone]*, *[!UICONTROL Android advertising ID (GAID)]*, *[!UICONTROL Hashed Email (SHA-256)]* oder *[!UICONTROL Hashed Phone (SHA-256)]*.
+
+1. Klicken Sie auf **[!UICONTROL Upload File]** und warten Sie, bis der Upload abgeschlossen ist.
+
+1. Klicken Sie auf **[!UICONTROL Review and Save]**.
+
+1. Überprüfen Sie die Einstellungen. Um eine Einstellung zu ändern, klicken Sie im entsprechenden Abschnitt auf **[!UICONTROL Edit]**.
+
+1. Klicken Sie auf **[!UICONTROL Create]**.
+
+Die Verarbeitung kann einige Zeit in Anspruch nehmen. Klicken Sie in der Ansicht [!UICONTROL Library] auf **[!UICONTROL Refresh]**, um die Zielgruppendaten zu aktualisieren.
+
+Wählen Sie nach der Verarbeitung die Audience in **[!UICONTROL Include audience]** oder **[!UICONTROL Exclude audience]** in den [Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md). Die Zielgruppe muss zum selben Konto wie die Kampagne gehören und die Eignungskriterien für die Ein- oder Ausschließung erfüllen.
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -266,27 +330,27 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 ## Löschen einer dynamischen Remarketing-Zielgruppe {#audience-delete}
 
-Sie können [!DNL Microsoft Advertising] dynamische Remarketing-Zielgruppen einzeln löschen. Sie können keine anderen [!DNL Google Ads] oder [!DNL Microsoft Advertising] Zielgruppentypen aus der Bibliothek löschen.
+Sie können [!DNL Microsoft Advertising] dynamische Remarketing-Zielgruppen einzeln löschen. Andere [!DNL Google Ads] oder [!DNL Microsoft Advertising] Zielgruppentypen können nicht aus der Bibliothek gelöscht werden.
 
-1. Klicken Sie im Hauptmenü auf **[!UICONTROL Targeting]>[!UICONTROL Audiences]**, und klicken Sie dann auf die Registerkarte **[!UICONTROL Library]** .
+1. Klicken Sie im Hauptmenü auf **[!UICONTROL Targeting]>[!UICONTROL Audiences]** und dann auf die Registerkarte **[!UICONTROL Library]**.
 
-1. Wählen Sie im Menü **[!UICONTROL Network]** die Option **[!UICONTROL All Other Network]** aus.
+1. Select **[!UICONTROL All Other Network]** aus dem Menü **[!UICONTROL Network]**.
 
-1. Aktivieren Sie das Kontrollkästchen neben einer dynamischen Remarketing-Audience.
+1. Aktivieren Sie in Select das Kontrollkästchen neben einer dynamischen Remarketing-Zielgruppe.
 
 1. Klicken Sie in der Symbolleiste für Massenaktionen auf **[!UICONTROL Delete]**.
 
-1. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Confirm]**.
+1. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Confirm]**.
 
 ## Alle Daten in ausgewählten Zeilen in die Zwischenablage kopieren {#copy-to-clipboard}
 
 Kopieren Sie die sichtbaren Informationen in die ausgewählten Zeilen entsprechend den angewendeten Filtern und Spalten, die in der Ansicht sichtbar sind. Die Informationen werden als tabulatorgetrennte Werte (TSV) gespeichert.
 
-1. Aktivieren Sie das Kontrollkästchen neben jeder Zeile, deren Daten Sie kopieren möchten.
+1. Aktivieren Sie in Select das Kontrollkästchen neben jeder Zeile, deren Daten Sie kopieren möchten.
 
 1. Klicken Sie in der Symbolleiste für Massenaktionen auf **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
->* [Verwalten von Zielgruppenzielen für Kampagnen und Anzeigengruppen](audience-targets-manage.md)
->* [Verwalten von Zielgruppenausschlüssen für Kampagnen und Anzeigengruppen](audience-exclusions.md)
+>* [Verwalten von Zielgruppenzielen für [!DNL Google Ads] und [!DNL Microsoft Advertising]](audience-targets-manage.md)
+>* [Verwalten von Zielgruppenausschlüssen für [!DNL Google Ads] und [!DNL Microsoft Advertising]](audience-exclusions.md)

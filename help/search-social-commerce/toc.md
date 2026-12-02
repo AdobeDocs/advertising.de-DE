@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '2452'
+source-wordcount: '2449'
 ht-degree: 2%
 ---
 # Handbuch für Advertising Search, Social und Commerce {#search-social-commerce}
@@ -47,7 +47,7 @@ ht-degree: 2%
     + [Verwalten von standardmäßigen und benutzerdefinierten Ansichten](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md)
     + Einstellungen für Ad-hoc-Ansichten {#ad-hoc-settings}
       + [Bearbeiten Sie den Spaltensatz über das Menü Spaltenüberschrift .](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-column-heading.md)
-      + [Bearbeiten und Sortieren des Spaltensatzes im [!UICONTROL Custom Columns]](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)
+      + [Bearbeiten und Sortieren des Spaltensatzes im Steuerelement [!UICONTROL Custom Columns]](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)
       + [Sperren und Entsperren einer Spaltenkonfiguration in Kampagnenansichten](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-lock-unlock.md)
       + [Spalte neu sortieren](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-sort.md)
       + [Daten nach Datumsbereich filtern](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/date-filter.md)
@@ -64,13 +64,13 @@ ht-degree: 2%
     + [Löschen einer benutzerdefinierten Metrik](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-delete.md)
     + [Benutzerdefinierte Metrikeinstellungen](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-settings.md)
   + Allgemeine Navigations-, Bearbeitungs- und Auswahlaufgaben {#navigation-editing-selection}
-    + [Mehrere Zeilen auswählen](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
+    + [Mehrere Zeilen in Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
     + [Datum im Kalender angeben](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md)
     + [Ein Trenddiagramm ein- und ausblenden](/help/search-social-commerce/common-tasks/navigation-editing-selection/trend-chard-show-hide.md)
     + [Aktualisieren von Daten in Verwaltungsansichten](/help/search-social-commerce/common-tasks/navigation-editing-selection/refresh.md)
     + Herunterladen von Daten in Verwaltungsansichten {#download-data-views}
       + [Herunterladen von Daten aus einer Kampagnenverwaltungsansicht](/help/search-social-commerce/common-tasks/navigation-editing-selection/download.md)
-      + [Löschen eines Leistungsdatenberichts oder einer Bulksheet-Datei aus dem [!UICONTROL Downloads]](/help/search-social-commerce/common-tasks/navigation-editing-selection/download-delete-data.md)
+      + [Löschen eines Leistungsdatenberichts oder einer Bulksheet-Datei aus dem Menü [!UICONTROL Downloads]](/help/search-social-commerce/common-tasks/navigation-editing-selection/download-delete-data.md)
   + [Verwalten benutzerdefinierter Warnhinweise](/help/search-social-commerce/common-tasks/alerts-manage.md)
   + [Verwalten von Benachrichtigungen](/help/search-social-commerce/common-tasks/notifications-manage.md)
 + Dashboard {#dashboard}
@@ -88,11 +88,11 @@ ht-degree: 2%
     + [Portfolio umbenennen](/help/search-social-commerce/manage/portfolios/portfolio-rename.md)
     + [Ändern des Status eines Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
     + [Portfolio-Einstellungen](/help/search-social-commerce/manage/portfolios/portfolio-settings.md)
-    + [Ausführen und Herunterladen von Simulationen aus der [!UICONTROL Portfolios]](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
-    + [Anzeigen eines Leistungsdiagramms in der [!UICONTROL Portfolios]](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
+    + [Simulationen von der Ansicht [!UICONTROL Portfolios] ausführen und herunterladen](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
+    + [Anzeigen eines Leistungsdiagramms in der Ansicht [!UICONTROL Portfolios]](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
     + [Anzeigen von Portfolioleistungsdetails](/help/search-social-commerce/manage/portfolios/portfolio-details.md)
     + [Anzeigen des Portfolioänderungsverlaufs und des Angebotsänderungsverlaufs](/help/search-social-commerce/manage/portfolios/portfolio-view-change-history.md)
-    + [Verwalten von Datenansichtsberichten aus der [!UICONTROL Portfolios]](/help/search-social-commerce/manage/portfolios/portfolio-view-report.md)
+    + [Verwalten von Datenansichtsberichten aus der Ansicht [!UICONTROL Portfolios]](/help/search-social-commerce/manage/portfolios/portfolio-view-report.md)
   + Konten {#accounts}
     + [Über Anzeigennetzwerkkonten](/help/search-social-commerce/manage/accounts/ad-network-account-about.md)
     + API-Verbindungskonten {#api}
@@ -100,10 +100,10 @@ ht-degree: 2%
       + [Manuelles Synchronisieren von Werbenetzwerkdaten über API-Verbindung](/help/search-social-commerce/manage/accounts/api-accounts/sync-api-accounts.md)
     + Daten-Upload-Konten {#data-upload}
       + [Verwalten von Anzeigen-Netzwerkkonten für Daten-Uploads](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
-    + [&#x200B; [!DNL Naver]  nur für Tracking verwalten](/help/search-social-commerce/manage/accounts/template-account-manage.md)
+    + [&#x200B; [!DNL Naver] Konten nur für Tracking verwalten](/help/search-social-commerce/manage/accounts/template-account-manage.md)
   + Kampagnen {#campaigns}
     + [Verwalten von Kampagnen](/help/search-social-commerce/manage/campaigns/campaign-manage.md)
-    + [Replizieren  [!DNL Google Ads]  Kampagnen in [!DNL Microsoft Advertising]](/help/search-social-commerce/manage/campaigns/google-campaign-replication-in-microsoft.md)
+    + [&#x200B; [!DNL Google Ads] Kampagnen in [!DNL Microsoft Advertising] replizieren](/help/search-social-commerce/manage/campaigns/google-campaign-replication-in-microsoft.md)
     + Kampagneneinstellungen nach Anzeigennetzwerk {#campaign-settings-by-network}
       + [[!DNL Baidu] Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md)
       + [[!DNL ChatGPT Ads] Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)
@@ -119,33 +119,33 @@ ht-degree: 2%
   + Anzeigengruppen {#ad-groups}
     + [Anzeigengruppen verwalten](/help/search-social-commerce/manage/ad-groups/ad-group-manage.md)
     + Anzeigengruppeneinstellungen nach Anzeigennetzwerk {#ad-group-settings-by-network}
-      + [Einstellungen für Anzeigengruppen [!DNL Baidu]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-baidu.md)
-      + [Einstellungen für Anzeigengruppen [!DNL ChatGPT Ads]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)
-      + [Einstellungen für Anzeigengruppen [!DNL Google Ads]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-google.md)
-      + [Einstellungen für Anzeigengruppen [!DNL LY Ads]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-ly.md)
-      + [Einstellungen für Anzeigengruppen [!DNL Microsoft Advertising]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-microsoft.md)
-      + [Einstellungen für Anzeigengruppen [!DNL Yandex]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-yandex.md)
+      + [[!DNL Baidu] Anzeigengruppeneinstellungen](/help/search-social-commerce/manage/ad-groups/ad-group-settings-baidu.md)
+      + [[!DNL ChatGPT Ads] Anzeigengruppeneinstellungen](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)
+      + [[!DNL Google Ads] Anzeigengruppeneinstellungen](/help/search-social-commerce/manage/ad-groups/ad-group-settings-google.md)
+      + [[!DNL LY Ads] Anzeigengruppeneinstellungen](/help/search-social-commerce/manage/ad-groups/ad-group-settings-ly.md)
+      + [[!DNL Microsoft Advertising] Anzeigengruppeneinstellungen](/help/search-social-commerce/manage/ad-groups/ad-group-settings-microsoft.md)
+      + [[!DNL Yandex] Anzeigengruppeneinstellungen](/help/search-social-commerce/manage/ad-groups/ad-group-settings-yandex.md)
   + Anzeigen {#ads}
     + [Anzeigen verwalten](/help/search-social-commerce/manage/ads/ad-manage.md)
     + Anzeigeneinstellungen nach Anzeigennetzwerk {#ad-settings-by-network}
       + [[!DNL Baidu] Einstellungen für Textanzeigen](/help/search-social-commerce/manage/ads/ad-settings-baidu-text.md)
-      + [Einstellungen für [!DNL ChatGPT Ads]-Chat-Karte](/help/search-social-commerce/manage/ads/ad-settings-chatgpt.md)
-      + [Erweiterte Einstellungen für dynamische Suchanzeigen [!DNL Google Ads]](/help/search-social-commerce/manage/ads/ad-settings-google-dsa.md)
-      + [Einstellungen für responsive Suchanzeigen [!DNL Google Ads]](/help/search-social-commerce/manage/ads/ad-settings-google-rsa.md)
-      + [Erweiterte Einstellungen für dynamische Suchanzeigen [!DNL Microsoft Advertising]](/help/search-social-commerce/manage/ads/ad-settings-microsoft-dsa.md)
+      + [Einstellungen für [!DNL ChatGPT Ads] Chat-Karte](/help/search-social-commerce/manage/ads/ad-settings-chatgpt.md)
+      + [[!DNL Google Ads] Erweiterte Einstellungen für dynamische Suchanzeigen](/help/search-social-commerce/manage/ads/ad-settings-google-dsa.md)
+      + [Einstellungen für responsive Suchanzeigen in [!DNL Google Ads]](/help/search-social-commerce/manage/ads/ad-settings-google-rsa.md)
+      + [[!DNL Microsoft Advertising] Erweiterte Einstellungen für dynamische Suchanzeigen](/help/search-social-commerce/manage/ads/ad-settings-microsoft-dsa.md)
       + [[!DNL Microsoft Advertising] Multimedia-Anzeigeneinstellungen](/help/search-social-commerce/manage/ads/ad-settings-microsoft-multimedia.md)
-      + [Einstellungen für [!DNL Microsoft Advertising]-Produktanzeigen](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md)
-      + [Einstellungen für responsive Anzeigen (Zielgruppe) [!DNL Microsoft Advertising]](/help/search-social-commerce/manage/ads/ad-settings-microsoft-responsive.md)
-      + [Einstellungen für responsive Suchanzeigen [!DNL Microsoft Advertising]](/help/search-social-commerce/manage/ads/ad-settings-microsoft-rsa.md)
+      + [[!DNL Microsoft Advertising] Einstellungen für Produktanzeigen](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md)
+      + [Einstellungen für responsive Anzeigen (Zielgruppe) von [!DNL Microsoft Advertising]](/help/search-social-commerce/manage/ads/ad-settings-microsoft-responsive.md)
+      + [Einstellungen für responsive Suchanzeigen in [!DNL Microsoft Advertising]](/help/search-social-commerce/manage/ads/ad-settings-microsoft-rsa.md)
       + [[!DNL Yandex] Einstellungen für Textanzeigen](/help/search-social-commerce/manage/ads/ad-settings-yandex-text.md)
   + Schlüsselwörter {#keywords}
     + [Schlüsselwörter verwalten](/help/search-social-commerce/manage/keywords/keyword-manage.md)
     + Keyword-Einstellungen nach Anzeigennetzwerk {#keyword-settings-by-network}
-      + [[!DNL Baidu] Schlüsselworteinstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-baidu.md)
-      + [[!DNL Google Ads] Schlüsselworteinstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-google.md)
-      + [[!DNL LY Ads] Schlüsselworteinstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-yahoo-japan.md)
-      + [[!DNL Microsoft Advertising] Schlüsselworteinstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
-      + [[!DNL Yandex] Schlüsselworteinstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
+      + [[!DNL Baidu] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-baidu.md)
+      + [[!DNL Google Ads] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-google.md)
+      + [[!DNL LY Ads] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-yahoo-japan.md)
+      + [[!DNL Microsoft Advertising] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
+      + [[!DNL Yandex] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [Verwalten von Einkaufsproduktgruppen](/help/search-social-commerce/manage/product-groups-manage.md)
 + Berichte {#reports}
   + [Advertising Insights](/help/search-social-commerce/reports/insights.md)
@@ -226,7 +226,7 @@ ht-degree: 2%
     + [Benutzerdefinierte Simulation ausführen oder erneut ausführen](/help/search-social-commerce/plan/simulations/simulation-create.md)
     + [Anzeigen von Simulationsdetails](/help/search-social-commerce/plan/simulations/simulation-view.md)
     + [Simulationen herunterladen](/help/search-social-commerce/plan/simulations/simulation-download.md)
-  + [Verwenden der [!UICONTROL Spend Planner]](/help/search-social-commerce/plan/spend-planner.md)
+  + [Verwenden von [!UICONTROL Spend Planner]](/help/search-social-commerce/plan/spend-planner.md)
 + Setup {#setup}
   + Bulksheets {#bulksheets}
     + [Über die Verwaltung von Kampagnendaten mithilfe von Bulksheets](/help/search-social-commerce/set-up/bulksheets/about.md)
@@ -240,7 +240,7 @@ ht-degree: 2%
     + [Hochgeladene Bulksheets und Fehlerdateien löschen](/help/search-social-commerce/set-up/bulksheets/delete.md)
     + [Anhalten eines laufenden Bulksheet-Vorgangs](/help/search-social-commerce/set-up/bulksheets/stop-job.md)
   + [Verwalten von Kennzeichnungsklassifizierungen](/help/search-social-commerce/set-up/label-classifications-manage.md)
-  + [Verwalten von Anmeldeinformationen für  [!DNL Google Ads] -Manager-Konten](/help/search-social-commerce/set-up/manager-account-manage.md)
+  + [Anmeldedaten für  [!DNL Google Ads] Manager-Konten verwalten](/help/search-social-commerce/set-up/manager-account-manage.md)
 + Ziele {#goals}
   + Ziele {#objectives}
     + [Über Ziele](/help/search-social-commerce/goals/objectives/objective-about.md)
@@ -256,23 +256,25 @@ ht-degree: 2%
     + [Verfügbare Funktionen zum Verwalten von Konversionsmetriken](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [Generieren und Implementieren eines Adobe Advertising-Konversionsverfolgungs-Tags](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [Konversionsmetriken eines Werbetreibenden verwalten](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [&#x200B; [!DNL ChatGPT Ads]  Pixel erstellen](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [&#x200B; [!DNL ChatGPT Ads] Konversionsereignis erstellen](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + Erweiterte Konvertierungen {#enhanced-conversions}
-      + [Erstellen einer Konvertierungsaktion für eine  [!DNL Google Ads]  Konversion für Leads](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+      + [Erstellen einer Konvertierungsaktion für eine  [!DNL Google Ads] erweiterte Konversion für Leads](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [Hochladen von Offline-Konversionsdaten für erweiterte Konversionen](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
-  + [Verwalten [!DNL Google Ads] Konversionswertregeln](/help/search-social-commerce/goals/conversion-value-rules-manage.md)
+  + [&#x200B; [!DNL Google Ads] Konversionswertregeln verwalten](/help/search-social-commerce/goals/conversion-value-rules-manage.md)
   + [Verwalten von Einschränkungen für Suchangebotseinheiten](/help/search-social-commerce/goals/constraints-manage.md)
 + Targeting {#targeting}
   + Zielgruppen {#audiences-new-ui}
     + [Verwalten von Audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [Verwalten von Zielgruppenzielen für Kampagnen und Anzeigengruppen](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [Verwalten von Zielgruppenausschlüssen für Kampagnen und Anzeigengruppen](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
-  + [Verwalten [!DNL Google Ads] dynamischer Suchziele](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
+    + [Zielgruppenziele für [!DNL Google Ads]  und [!DNL Microsoft Advertising] verwalten](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [Verwalten von Zielgruppenausschlüssen für [!DNL Google Ads] und [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+  + [&#x200B; [!DNL Google Ads] dynamische Suchziele verwalten](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [Platzierungen verwalten](/help/search-social-commerce/targeting/placement-manage.md)
 + Bibliothek {#library}
   + [Anzeigen und Erstellen von Kreativ-Assets](/help/search-social-commerce/library/creative-asset-manage.md)
   + Erweiterungen {#extensions-new-ui}
     + [Verwalten freigegebener Sitelink-Erweiterungen](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
-    + [Verwalten  [!DNL Google Ads]  freigegebenen Legendenerweiterungen](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
+    + [&#x200B; [!DNL Google Ads] Freigegebene Callout-Erweiterungen verwalten](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [Verwalten von Anzeigenerweiterungsverknüpfungen](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
 + Tracking {#tracking}
   + [Über das Tracking](/help/search-social-commerce/tracking/tracking-about.md)
@@ -282,20 +284,20 @@ ht-degree: 2%
     + Komponenten von Klick-Tracking-URLs {#click-tracking-components}
       + Standardformate für Klick-Tracking-URLs {#click-tracking-formats}
         + [Über URL-Formate für Klick-Tracking](/help/search-social-commerce/tracking/formats-click-tracking-about.md)
-        + [Klick-Tracking-Formate für [!DNL Baidu]](/help/search-social-commerce/tracking/formats-click-tracking-baidu.md)
-        + [Klick-Tracking-Formate für [!DNL Google Ads]](/help/search-social-commerce/tracking/formats-click-tracking-google.md)
-        + [Klick-Tracking-Formate für [!DNL LY Ads]](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-japan.md)
-        + [Klick-Tracking-Formate für [!DNL Microsoft Advertising]](/help/search-social-commerce/tracking/formats-click-tracking-microsoft.md)
-        + [Klick-Tracking-Formate für [!DNL Naver]](/help/search-social-commerce/tracking/formats-click-tracking-naver.md)
-        + [Klick-Tracking-Formate für [!DNL Yahoo DSP]](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
-        + [Klick-Tracking-Formate für [!DNL Yandex]](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
+        + [Klick-Tracking-Formate für  [!DNL Baidu]](/help/search-social-commerce/tracking/formats-click-tracking-baidu.md)
+        + [Klick-Tracking-Formate für  [!DNL Google Ads]](/help/search-social-commerce/tracking/formats-click-tracking-google.md)
+        + [Klick-Tracking-Formate für  [!DNL LY Ads]](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-japan.md)
+        + [Klick-Tracking-Formate für  [!DNL Microsoft Advertising]](/help/search-social-commerce/tracking/formats-click-tracking-microsoft.md)
+        + [Klick-Tracking-Formate für  [!DNL Naver]](/help/search-social-commerce/tracking/formats-click-tracking-naver.md)
+        + [Klick-Tracking-Formate für  [!DNL Yahoo DSP]](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
+        + [Klick-Tracking-Formate für  [!DNL Yandex]](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
       + [Optionale Tracking-Parameter für Klick-Tracking-URLs](/help/search-social-commerce/tracking/click-tracking-urls-optional-parameters.md)
     + [Adobe Advertising-Cookies (Link)](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html?lang=de){target="_blank"}
     + [Der Tracking-Parameter der AMO-ID (s_kwcid)](/help/search-social-commerce/tracking/amo-id-tracking-parameter.md)
   + Konversionsverfolgung {#conversion-tracking}
     + [Konversionsverfolgungs-Optionen](/help/search-social-commerce/tracking/conversion-tracking-about.md)
-    + [[!DNL Google Ads] von Konversionsdaten in Search, Social und Commerce](/help/search-social-commerce/tracking/google-conversion-data.md)
-    + [[!DNL Microsoft Advertising] von Konversionsdaten in Search, Social und Commerce](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
+    + [[!DNL Google Ads]-Konversionsdaten in Search, Social und Commerce](/help/search-social-commerce/tracking/google-conversion-data.md)
+    + [[!DNL Microsoft Advertising]-Konversionsdaten in Search, Social und Commerce](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertising-Konversionsverfolgung {#advertising-conversion-tracking}
       + [Über Konversionsverfolgungs-Tags in Adobe Advertising](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
       + [Erstellen und Implementieren eines Adobe Advertising-Konvertierungs-Tags](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
@@ -324,12 +326,12 @@ ht-degree: 2%
       + Anzeigen von Netzwerkkonten {#ad-network-accounts}
         + [Über Anzeigennetzwerkkonten](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-about.md)
         + [Verwalten von Anzeigennetzwerkkonten](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-manage.md)
-        + [AMO-ID-Trackingcode für ein Konto  [!DNL Google Ads] &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/accounts/update-amo-id-google.md)
+        + [AMO-ID-Trackingcode für ein  [!DNL Google Ads] -Konto aktualisieren](/help/search-social-commerce/legacy-ui/campaign-management/accounts/update-amo-id-google.md)
       + [Händlercenter-Konten verwalten](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
-    + [Nur [!DNL Naver] Tracking-Konten implementieren](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
+    + [&#x200B; [!DNL Naver] Nur-Tracking-Konten implementieren](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
     + Verwalten von Kampagnen {#management}
       + [Optionen für die Verwaltung von Werbenetzwerkkampagnen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-management-options.md)
-      + Verwalten von Daten in der [!UICONTROL Campaigns] > [!UICONTROL Campaigns] {#campaigns}
+      + Verwalten von Daten in den Ansichten [!UICONTROL Campaigns] > [!UICONTROL Campaigns] {#campaigns}
         + [Erstellen und Bearbeiten von Kampagnendaten in großen Mengen mithilfe von Kopieren und Einfügen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)
         + Kampagnen {#campaigns}
           + [Verwalten von Kampagnen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-manage.md)
@@ -343,35 +345,35 @@ ht-degree: 2%
         + Anzeigengruppen {#ad-groups}
           + [Anzeigengruppen verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-manage.md)
           + Anzeigengruppeneinstellungen nach Anzeigennetzwerk {#ad-group-settings-by-network}
-            + [Einstellungen für Anzeigengruppen [!DNL Baidu]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-baidu.md)
-            + [Einstellungen für Anzeigengruppen [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-google.md)
-            + [Einstellungen für Anzeigengruppen [!DNL LY Ads]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-yahoo-japan.md)
-            + [Einstellungen für Anzeigengruppen [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-microsoft.md)
-            + [Einstellungen für Anzeigengruppen [!DNL Yandex]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-yandex.md)
+            + [[!DNL Baidu] Anzeigengruppeneinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-baidu.md)
+            + [[!DNL Google Ads] Anzeigengruppeneinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-google.md)
+            + [[!DNL LY Ads] Anzeigengruppeneinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-yahoo-japan.md)
+            + [[!DNL Microsoft Advertising] Anzeigengruppeneinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-microsoft.md)
+            + [[!DNL Yandex] Anzeigengruppeneinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-group-settings-yandex.md)
         + Schlüsselwörter {#keywords}
           + [Über Schlüsselwörter](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-about.md)
           + [Angebotsfähige Schlüsselwörter verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-manage.md)
           + [Negative Keywords erstellen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-negative-create.md)
           + [Status von Keywords und negativen Keywords ändern](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-status-edit.md)
           + Keyword-Einstellungen nach Anzeigennetzwerk {#keyword-settings-by-network}
-            + [[!DNL Baidu] Schlüsselworteinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-baidu.md)
-            + [[!DNL Google Ads] Schlüsselworteinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-google.md)
-            + [[!DNL LY Ads] Schlüsselworteinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-yahoo-japan.md)
-            + [[!DNL Microsoft Advertising] Schlüsselworteinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-microsoft.md)
-            + [[!DNL Yandex] Schlüsselworteinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-yandex.md)
+            + [[!DNL Baidu] Keyword-Einstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-baidu.md)
+            + [[!DNL Google Ads] Keyword-Einstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-google.md)
+            + [[!DNL LY Ads] Keyword-Einstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-yahoo-japan.md)
+            + [[!DNL Microsoft Advertising] Keyword-Einstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-microsoft.md)
+            + [[!DNL Yandex] Keyword-Einstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/keyword-settings-yandex.md)
         + Anzeigen {#ads}
           + [Über Anzeigen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-about.md)
           + [Anzeigen verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-manage.md)
           + Anzeigeneinstellungen nach Anzeigennetzwerk {#ad-settings-by-network}
             + [[!DNL Baidu] Einstellungen für Textanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-baidu-text.md)
             + [[!DNL Google Ads] Anzeigeneinstellungen nur für Aufrufe](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-google-call.md)
-            + [Erweiterte Einstellungen für dynamische Suchanzeigen [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-google-dsa.md)
-            + [Einstellungen für responsive Suchanzeigen [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-google-rsa.md)
-            + [Erweiterte Einstellungen für dynamische Suchanzeigen [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-dsa.md)
+            + [[!DNL Google Ads] Erweiterte Einstellungen für dynamische Suchanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-google-dsa.md)
+            + [Einstellungen für responsive Suchanzeigen in [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-google-rsa.md)
+            + [[!DNL Microsoft Advertising] Erweiterte Einstellungen für dynamische Suchanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-dsa.md)
             + [[!DNL Microsoft Advertising] Multimedia-Anzeigeneinstellungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-multimedia.md)
-            + [Einstellungen für [!DNL Microsoft Advertising]-Produktanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-product.md)
-            + [Einstellungen für responsive Anzeigen (Zielgruppe) [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-responsive.md)
-            + [Einstellungen für responsive Suchanzeigen [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-rsa.md)
+            + [[!DNL Microsoft Advertising] Einstellungen für Produktanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-product.md)
+            + [Einstellungen für responsive Anzeigen (Zielgruppe) von [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-responsive.md)
+            + [Einstellungen für responsive Suchanzeigen in [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-microsoft-rsa.md)
             + [[!DNL Yandex] Einstellungen für Textanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/ad-settings-yandex-text.md)
         + Produktgruppen {#product-groups}
           + [Über Produktgruppen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/product-group-about.md)
@@ -385,23 +387,23 @@ ht-degree: 2%
           + [Erstellen negativer Platzierungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/placement-negative-create.md)
           + [Status von Platzierungen und negativen Platzierungen ändern](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/placement-status-edit.md)
         + Automatisches Targeting {#auto-targets}
-          + [Über  [!DNL Google Ads]  dynamische Suchziele](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/dynamic-search-target-about.md)
-          + [Verwalten [!DNL Google Ads] dynamischer Suchziele](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/dynamic-search-target-manage.md)
+          + [Über [!DNL Google Ads] dynamische Suchziele](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/dynamic-search-target-about.md)
+          + [&#x200B; [!DNL Google Ads] dynamische Suchziele verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/dynamic-search-target-manage.md)
         + Zielgruppen und Zielgruppenziele {#audiences-and-targets}
           + Zielgruppen {#audiences}
             + [Info über Zielgruppen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-about.md)
-            + [Zielgruppen  [!DNL Google Ads]  Kundenabgleich aus Zielgruppen  [!DNL Adobe]  Zielgruppen erstellen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-adobe-audience.md)
-            + [Erstellen einer  [!DNL Google Ads] -Zielgruppe aus einer Adobe Campaign-E-Mail-Liste](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)
+            + [&#x200B; [!DNL Google Ads] Zielgruppen für Kundenabgleich aus [!DNL Adobe] Zielgruppen erstellen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-adobe-audience.md)
+            + [Erstellen einer Zielgruppe für den  [!DNL Google Ads] Kundenabgleich aus einer Adobe Campaign-E-Mail-Liste](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)
             + [Verwalten von Zielgruppen für den Kundenabgleich mithilfe von Kundendatenlisten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-from-customer-data-list.md)
             + [Verwalten dynamischer Remarketing-Audiences](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-dynamic-remarketing-manage.md)
           + Zielgruppenziele und -ausschlüsse {#audience-targets}
             + [Verwalten von Zielgruppenzielen für Kampagnen und Anzeigengruppen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-targets-manage.md)
             + [Verwalten von Zielgruppenausschlüssen für Kampagnen und Anzeigengruppen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-exclusions-manage.md)
         + Anzeigenerweiterungen {#ad-extensions}
-          + [!DNL Google Ads] Callout-Erweiterungen {#callouts}
-            + [Über  [!DNL Google Ads] -Erweiterungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-about.md)
-            + [&#x200B; [!DNL Google Ads]  verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-manage.md)
-            + [Verknüpfen  [!DNL Google Ads]  freigegebenen Callout-Erweiterungen mit Kampagnen oder Anzeigengruppen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-associate.md)
+          + [!DNL Google Ads] Legendenerweiterungen {#callouts}
+            + [Über [!DNL Google Ads] Callout-Erweiterungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-about.md)
+            + [&#x200B; [!DNL Google Ads] Callout-Erweiterungen verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-manage.md)
+            + [&#x200B; [!DNL Google Ads] Freigegebene Callout-Erweiterungen mit Kampagnen oder Anzeigengruppen verknüpfen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-associate.md)
           + Sitelink-Erweiterungen {#sitelinks}
             + [Über Sitelink-Erweiterungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sitelink-extension-about.md)
             + [Verwalten von freigegebenen Sitelinks](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sitelink-extension-manage.md)
@@ -421,13 +423,13 @@ ht-degree: 2%
         + Erforderliche/eingeschlossene Daten in Bulksheets{#bulksheet-data-formats}
           + [Unterstützte Bulksheet-Dateiformate](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-file-formats.md)
           + [Vorgänge, die Sie in Bulksheets ausführen können](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-operations.md)
-          + [Erforderliche Bulksheet-Daten für  [!DNL Baidu] &#x200B;](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-baidu.md)
-          + [Erforderliche Bulksheet-Daten für  [!DNL Google Ads] &#x200B;](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)
-          + [Bulksheet-Daten für  [!DNL LY Ads] &#x200B;](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-japan.md)
-          + [Erforderliche Bulksheet-Daten für  [!DNL Microsoft Advertising] &#x200B;](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)
-          + [Erforderliche Bulksheet-Daten für  [!DNL Naver] &#x200B;](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-naver.md)
-          + [Bulksheet-Daten für  [!DNL Yahoo DSP] &#x200B;](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-display-network.md)
-          + [Erforderliche Bulksheet-Daten für  [!DNL Yandex] &#x200B;](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yandex.md)
+          + [Erforderliche Bulksheet-Daten für  [!DNL Baidu] Konten](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-baidu.md)
+          + [Erforderliche Bulksheet-Daten für  [!DNL Google Ads] Konten](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)
+          + [Bulksheet-Daten für  [!DNL LY Ads] Konten](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-japan.md)
+          + [Erforderliche Bulksheet-Daten für  [!DNL Microsoft Advertising] Konten](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)
+          + [Erforderliche Bulksheet-Daten für  [!DNL Naver] Konten](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-naver.md)
+          + [Bulksheet-Daten für  [!DNL Yahoo DSP] Konten](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-display-network.md)
+          + [Erforderliche Bulksheet-Daten für  [!DNL Yandex] Konten](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yandex.md)
       + Automatisieren von Kampagnendaten mithilfe von Inventar-Feeds {#inventory-feeds}
         + [Automatisieren der Anzeigenverwaltung mithilfe von Inventar-Feeds](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/inventory-feeds-about.md)
         + [Wann werden Kontokomponenten von Inventar-Feeds erstellt oder gelöscht?](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/when-are-components-created-deleted.md)
@@ -437,8 +439,8 @@ ht-degree: 2%
         + Vorlagen {#feed-templates}
           + [Anzeigenvorlagen verwalten](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/ad-template-manage.md)
           + [Einstellungen für Textanzeigen und responsive Suchanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-text-rsa.md)
-          + [Einstellungen für Shopping-Anzeigen-Vorlagen [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-google-shopping.md)
-          + [Einstellungen für Shopping-Anzeigen-Vorlagen [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-microsoft-shopping.md)
+          + [[!DNL Google Ads] Einstellungen für Shopping-Anzeigenvorlagen](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-google-shopping.md)
+          + [[!DNL Microsoft Advertising] Einstellungen für Shopping-Anzeigenvorlagen](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-microsoft-shopping.md)
         + [Verbreiten von Feed-Daten durch Vorlagen](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/feed-data-propagate.md)
         + Arbeiten mit Kampagnendaten, die aus -Feeds erstellt wurden {#propagated-data}
           + [Anzeigen der von Feeds generierten Daten](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-view.md)
@@ -447,12 +449,12 @@ ht-degree: 2%
           + [Buchungsvorgang für Inventar-Feed-Daten anhalten](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [Status der von Feeds generierten Daten](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
       + Implementieren von Kampagnen, Anzeigen und Konversionen mit eindeutigen Workflows{#special-workflows}
-        + [Implementieren  [!DNL Google Ads]  erweiterten Konversionen für Leads](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [Implementieren  [!DNL Google Ads]  dynamischen Suchanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [Implementieren  [!DNL Google Ads]  Kampagnen mit maximaler Leistung](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [Implementieren  [!DNL Google Ads]  Einkaufskampagnen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [Implementieren  [!DNL Microsoft Advertising]  erweiterten Konversionen für Offline-Konversionen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [Implementieren  [!DNL Microsoft Advertising]  Einkaufskampagnen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+        + [&#x200B; [!DNL Google Ads] Erweiterte Konversionen für Leads implementieren](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
+        + [Implementieren [!DNL Google Ads] dynamischer Suchanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
+        + [Implementieren von  [!DNL Google Ads] Kampagnen mit maximaler Leistung](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
+        + [&#x200B; [!DNL Google Ads] Einkaufskampagnen implementieren](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
+        + [Implementieren von  [!DNL Microsoft Advertising] erweiterten Konversionen für Offline-Konversionen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+        + [&#x200B; [!DNL Microsoft Advertising] Einkaufskampagnen implementieren](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [Manuelles Synchronisieren von Werbenetzwerkdaten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [Zuweisen von Kampagnen zu einem Portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [Entfernen von Kampagnen aus einem Portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -470,9 +472,9 @@ ht-degree: 2%
   + Insights und Berichte {#insights-reports}
     + Advertising Insights {#insights}
       + [Über [!UICONTROL Advertising Insights]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md)
-      + [Generieren eines [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-generate.md)
-      + [Anzeigen oder Speichern eines  [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-view-save.md)
-      + [Löschen eines [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-delete.md)
+      + [&#x200B; [!DNL Advertising Insight] generieren](/help/search-social-commerce/legacy-ui/advertising-insights/insight-generate.md)
+      + [Anzeigen oder Speichern einer  [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-view-save.md)
+      + [Löschen von  [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-delete.md)
     + Berichte {#reports}
       + [Über Berichte](/help/search-social-commerce/legacy-ui/reports/report-about.md)
       + [Ersteinrichtung von Berichten](/help/search-social-commerce/legacy-ui/reports/initial-setup.md)
@@ -553,7 +555,7 @@ ht-degree: 2%
           + [Löschen von Berichtsvorlagen](/help/search-social-commerce/legacy-ui/reports/automation/templates/template-delete.md)
         + Tabellen-Feeds {#spreadsheet-feeds}
           + [Über Tabellenbericht-Feeds](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-about.md)
-          + [Erstellen  [!DNL Excel]  Vorlage für einen Tabellenbericht-Feed](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-create-excel-template.md)
+          + [Erstellen einer  [!DNL Excel] Vorlage für einen Tabellenbericht-Feed](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-create-excel-template.md)
           + [Erstellen eines Tabellenbericht-Feeds](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-create.md)
           + [Bearbeiten von Tabellenbericht-Feed-Einstellungen](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)
           + [Tabellenbericht-Feeds manuell aktualisieren](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-refresh.md)
@@ -569,7 +571,7 @@ ht-degree: 2%
       + [Markieren einer Benachrichtigung als gelesen oder ungelesen](/help/search-social-commerce/legacy-ui/notifications/notification-mark-read-unread.md)
       + [Löschen einer Benachrichtigung](/help/search-social-commerce/legacy-ui/notifications/notification-delete.md)
       + [Benachrichtigungseinstellungen bearbeiten](/help/search-social-commerce/legacy-ui/notifications/notification-edit.md)
-      + [Aktivieren und Deaktivieren von Push-Benachrichtigungen über [!UICONTROL Notification Center]](/help/search-social-commerce/legacy-ui/notifications/notifications-push-enable-disable.md)
+      + [Push-Benachrichtigungen von [!UICONTROL Notification Center] aktivieren und deaktivieren](/help/search-social-commerce/legacy-ui/notifications/notifications-push-enable-disable.md)
       + [Installieren und Deinstallieren der [!UICONTROL Notification Center]-Webanwendung](/help/search-social-commerce/legacy-ui/notifications/notification-app-install-uninstall.md)
     + Benutzerdefinierte Warnhinweise {#alerts}
       + [Über benutzerdefinierte Warnhinweise](/help/search-social-commerce/legacy-ui/alerts/alert-about.md)
@@ -597,35 +599,35 @@ ht-degree: 2%
       + [Decodieren einer Klick-Tracking-URL](/help/search-social-commerce/legacy-ui/tools/click-tracking-url-decode.md)
       + [Erstellen und Implementieren eines Adobe Advertising-Konvertierungs-Tags](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)
     + Hochladen von Konversionsdaten in Werbenetzwerke {#upload-ad-networks}
-      + [Upload-Konversionsmetriken für Suche, Social und Commerce [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)
+      + [Konversionsmetriken für Suche, Social Media und Commerce-Tracking in  [!DNL Google Ads] hochladen](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)
       + [Hochladen von Zielen in Werbenetzwerke aktivieren](/help/search-social-commerce/legacy-ui/tools/objective-upload-to-networks.md)
-    + Hochladen von Metriken für Nur-[!DNL Naver]-Konten {#generic-tracking}
-      + [Hochladen von Traffic- und Konversionsmetriken  [!DNL Naver]  Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-upload-metrics.md)
-      + [Anforderungen an Metrikdaten  [!DNL Naver]  Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-data-requirements.md)
+    + Metriken für [!DNL Naver] Nur-Tracking-Konten werden hochgeladen {#generic-tracking}
+      + [Traffic- und Konversionsmetriken für  [!DNL Naver] Nur-Tracking-Konten hochladen](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-upload-metrics.md)
+      + [Anforderungen an Metrikdaten für  [!DNL Naver] Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-data-requirements.md)
     + [Aktivieren der zusätzlichen Inventarsynchronisierung](/help/search-social-commerce/legacy-ui/tools/sync-inventory.md)
-    + [Replizieren  [!DNL Google Ads]  Kampagnen in [!DNL Microsoft Advertising]](/help/search-social-commerce/legacy-ui/tools/google-campaign-replication-in-microsoft.md)
+    + [&#x200B; [!DNL Google Ads] Kampagnen in [!DNL Microsoft Advertising] replizieren](/help/search-social-commerce/legacy-ui/tools/google-campaign-replication-in-microsoft.md)
   + Administration {#admin}
     + [Über Rollen](/help/search-social-commerce/legacy-ui/admin/role-about.md)
     + [Verwalten von Anmeldeinformationen für Ad Network Manager-Konten](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md)
-    + [&#x200B; [!DNL Adobe]  Zielgruppen](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)
+    + [&#x200B; [!DNL Adobe] Audiences synchronisieren](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)
     + Konfigurieren von Datenquellen {#data-sources}
-      + [Über Synchronisierungs [!DNL Google Analytics] Konversionsmetriken](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)
-      + [Voraussetzungen für die Konfiguration  [!DNL Google Analytics]  Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
-      + [Konfigurieren einer  [!DNL Google Analytics] -Ansicht als Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-configure.md)
-      + [Datenquelle  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
+      + [Über die Synchronisierung von  [!DNL Google Analytics] Konversionsmetriken](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)
+      + [Voraussetzungen für die Konfiguration einer  [!DNL Google Analytics] Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
+      + [Konfigurieren einer  [!DNL Google Analytics] Ansicht als Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-configure.md)
+      + [Datenquelle  [!DNL Google Analytics]  bearbeiten](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
       + [Synchronisierung einer Datenquelle anhalten](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-pause.md)
-      + [Erneutes Authentifizieren  [!DNL Google Analytics]  Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)
-      + [[!DNL Google Analytics] Datenquelleneinstellungen](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-settings.md)
-      + [Anhang - Verfügbare  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-ga-metrics.md)
+      + [Erneutes Authentifizieren einer  [!DNL Google Analytics] Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)
+      + [Einstellungen für [!DNL Google Analytics] Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-settings.md)
+      + [Anhang - Verfügbare  [!DNL Google Analytics] Metriken](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-ga-metrics.md)
     + Konversionsmetriken eines Werbetreibenden verwalten{#conversion-metrics}
       + [Über die Verwaltung der Konversionsmetriken eines Werbetreibenden](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-about.md)
       + [Anzeigen der für einen Advertiser verfolgten Konversionsmetriken](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-view-tracked.md)
       + [Ändern der Konversionsmetriken, die in Verwaltungsansichten und -berichten verfügbar sind](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)
       + [Anzeigenamen für eine Konversionsmetrik ändern](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-display-name.md)
       + Verwalten von Anzeigennetzwerk-spezifischen Konversions-Tags und Konversionsaktionen/-zielen {#network-conversions}
-        + [Erstellen Sie ein Konvertierungs-Tag für [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-tag-google.md)
+        + [Konvertierungs-Tag für  [!DNL Google Ads] erstellen](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-tag-google.md)
         + Verwalten von Konversionsaktionen und -zielen {#conversion-actions}
-          + [Erstellen einer Konvertierungsaktion für eine  [!DNL Google Ads]  Konversion für Leads](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
+          + [Erstellen einer Konvertierungsaktion für eine  [!DNL Google Ads] erweiterte Konversion für Leads](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
           + [Hochladen von Offline-Konversionsdaten für erweiterte Konversionen](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
 + [Benutzerverwaltung](/help/search-social-commerce/user-administration.md)
 + [Hilfe erhalten](get-help.md)
