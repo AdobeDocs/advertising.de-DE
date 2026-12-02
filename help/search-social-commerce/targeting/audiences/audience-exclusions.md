@@ -1,5 +1,5 @@
 ---
-title: Verwalten von Zielgruppenausschlüssen für Kampagnen und Anzeigengruppen
+title: Verwalten von Zielgruppenausschlüssen für [!DNL Google Ads] und [!DNL Microsoft Advertising]
 description: Erfahren Sie mehr über Google Ads und Microsoft Advertising-Zielgruppenausschlüsse, einschließlich der Löschung von Google Ads-Ausschlüssen.
 feature: Search Campaign Management
 product_v2:
@@ -16,28 +16,32 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# Verwalten von Zielgruppenausschlüssen für Kampagnen und Anzeigengruppen
+# Verwalten von Zielgruppenausschlüssen für [!DNL Google Ads] und [!DNL Microsoft Advertising]
 
-Nur *[!DNL Google Ads]und [!DNL Microsoft Advertising] Konten*
+Nur *[!DNL Google Ads]- und [!DNL Microsoft Advertising]-Konten*
 
-Ein Zielgruppenausschluss verhindert, dass Anzeigen in einer Kampagne oder Anzeigengruppe Benutzern in einer bestimmten [Zielgruppe“ angezeigt &#x200B;](audience-manage.md).
+>[!NOTE]
+>
+>Die Verfahren auf dieser Seite gelten nicht für [!DNL ChatGPT Ads]. Um benutzerdefinierte Zielgruppen aus einer [!DNL ChatGPT Ads]-Kampagne auszuschließen, wählen Sie sie in der Einstellung &quot;[!UICONTROL Exclude audience]&quot; in den [Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) und nicht in der Ansicht [!UICONTROL Exclusions] aus.
 
-Bei [!DNL Google Ads]-Konten können Sie jeden Zielgruppentyp ausschließen. Bei [!DNL Microsoft Advertising]-Konten können Sie nur dynamische Remarketing-Audiences ausschließen.
+Ein Zielgruppenausschluss verhindert, dass Anzeigen in einer Kampagne oder Anzeigengruppe Benutzern in einer bestimmten [Zielgruppe](audience-manage.md) angezeigt werden.
+
+Für [!DNL Google Ads] Konten können Sie jeden Zielgruppentyp ausschließen. Bei [!DNL Microsoft Advertising] Konten können Sie nur dynamische Remarketing-Zielgruppen ausschließen.
 
 >[!NOTE]
 >
 >Ausschlüsse überschreiben immer [Zielgruppenziele](audience-targets-manage.md).
 
-## Über die [!UICONTROL Exclusions] {#audience-exclusions-view-about}
+## Über die Ansicht [!UICONTROL Exclusions] {#audience-exclusions-view-about}
 
 Die Ansicht [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Exclusions] listet die Zielgruppenausschlüsse in der gefilterten Ansicht für den ausgewählten Advertiser auf.
 
-Zum Anzeigen der Daten ist die Berechtigung [!UICONTROL View Audiences] erforderlich. Das Auswählen von Zeilen und das Löschen unterstützter Ausschlüsse erfordert die Berechtigung [!UICONTROL Edit Audience Exclusions] .
+Zum Anzeigen der Daten ist die Berechtigung [!UICONTROL View Audiences] erforderlich. Das Auswählen von Zeilen und das Löschen unterstützter Ausschlüsse erfordert die Berechtigung [!UICONTROL Edit Audience Exclusions].
 
 ### Verfügbare Aktionen
 
@@ -87,29 +91,29 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
 Nur *[!DNL Google Ads]Ausschlüsse*
 
-Sie können einen oder mehrere [!DNL Google Ads] Zielgruppenausschlüsse löschen. Das Löschen [!DNL Microsoft Advertising] Ausschlüsse wird in dieser Ansicht nicht unterstützt.
+Sie können einen oder mehrere [!DNL Google Ads] Zielgruppenausschlüsse löschen. Das Löschen von [!DNL Microsoft Advertising] Ausschlüssen wird in dieser Ansicht nicht unterstützt.
 
-1. Klicken Sie im Hauptmenü auf **[!UICONTROL Targeting]>[!UICONTROL Audiences]**, und klicken Sie dann auf die Registerkarte **[!UICONTROL Exclusions]** .
+1. Klicken Sie im Hauptmenü auf **[!UICONTROL Targeting]>[!UICONTROL Audiences]** und dann auf die Registerkarte **[!UICONTROL Exclusions]**.
 
 1. (Optional) Filtern Sie die Liste, um bestimmte Zielgruppenausschlüsse einzuschließen.
 
-1. Aktivieren Sie das Kontrollkästchen neben jedem zu löschenden [!DNL Google Ads]. Schließen Sie keine Ausschlüsse aus einem anderen Werbenetzwerk in die Auswahl ein.
+1. Aktivieren Sie in Select das Kontrollkästchen neben jedem [!DNL Google Ads]-Ausschluss, der gelöscht werden soll. Schließen Sie keine Ausschlüsse aus einem anderen Werbenetzwerk in die Auswahl ein.
 
-   Tipps zum Auswählen mehrerer Zeilen finden Sie unter [Mehrere Zeilen auswählen](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md).
+   Tipps zum Auswählen mehrerer Zeilen finden Sie unter &quot;[Mehrere Zeilen in Select](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Klicken Sie in der Symbolleiste für Massenaktionen auf **[!UICONTROL Delete]**.
 
-1. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Confirm]**.
+1. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Confirm]**.
 
 ## Alle Daten in ausgewählten Zeilen in die Zwischenablage kopieren {#copy-to-clipboard}
 
 Kopieren Sie die sichtbaren Informationen in die ausgewählten Zeilen entsprechend den angewendeten Filtern und Spalten, die in der Ansicht sichtbar sind. Die Informationen werden als tabulatorgetrennte Werte (TSV) gespeichert.
 
-1. Aktivieren Sie das Kontrollkästchen neben jeder Zeile, deren Daten Sie kopieren möchten.
+1. Aktivieren Sie in Select das Kontrollkästchen neben jeder Zeile, deren Daten Sie kopieren möchten.
 
 1. Klicken Sie in der Symbolleiste für Massenaktionen auf **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
->* [Verwalten von Zielgruppen](audience-manage.md)
->* [Verwalten von Zielgruppenzielen für Kampagnen und Anzeigengruppen](audience-targets-manage.md)
+>* [Zielgruppen verwalten](audience-manage.md)
+>* [Verwalten von Zielgruppenzielen für [!DNL Google Ads] und [!DNL Microsoft Advertising]](audience-targets-manage.md)
