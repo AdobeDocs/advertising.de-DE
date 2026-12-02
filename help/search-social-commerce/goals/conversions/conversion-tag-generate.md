@@ -79,13 +79,13 @@ Wenn mehrere Metriken verfolgt werden, werden sie durch ein kaufmännisches Und-
 
 Sie können das Konversions-Tracking für Search, Social und Commerce mithilfe von Tags in Adobe Experience Platform einrichten. Tags stehen Adobe CX Enterprise-Kunden als integrierte Mehrwertfunktion zur Verfügung.
 
-Die folgenden Aufgaben sind erforderlich, um Konversionsverfolgungstags für Suche, Social und Commerce über die Experience Platform-Benutzeroberfläche oder die Experience Platform-Datenerfassungs-Benutzeroberfläche zu konfigurieren. Vollständige Informationen und Anweisungen zum Konfigurieren von Tags finden Sie im Experience Platform Tags-Handbuch, beginnend mit der &quot;[Übersicht über Tags](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)&quot; und &quot;[Schnellstartanleitung](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start)&quot;.
+Die folgenden Aufgaben sind erforderlich, um Konversionsverfolgungstags für Suche, Social und Commerce über die Experience Platform-Benutzeroberfläche oder die Experience Platform-Datenerfassungs-Benutzeroberfläche zu konfigurieren. Vollständige Informationen und Anweisungen zum Konfigurieren von Tags finden Sie im Experience Platform Tags-Handbuch, beginnend mit der &quot;[Übersicht über Tags](https://experienceleague.adobe.com/de/docs/experience-platform/tags/home)&quot; und &quot;[Schnellstartanleitung](https://experienceleague.adobe.com/de/docs/experience-platform/tags/get-started/quick-start)&quot;.
 
 >[!PREREQUISITES]
 >
 >Um die erforderliche Tag-Erweiterung zu installieren, fragen Sie Ihren Organisationsadministrator nach dem Zugriff auf Datenerfassungsfunktionen in der Benutzeroberfläche, einschließlich der Berechtigung `manage_properties`.
 
-1. Installieren Sie in der Datenerfassungs-UI [&#128279;](https://experience.adobe.com/#/data-collection/) von Adobe Advertising die Erweiterung [&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview):
+1. Installieren Sie in der Datenerfassungs-UI [&#128279;](https://experience.adobe.com/#/data-collection/) von Adobe Advertising die Erweiterung [&#128279;](https://experienceleague.adobe.com/de/docs/experience-platform/tags/ui/extensions/overview):
 
    1. Öffnen Sie in der entsprechenden Eigenschaft den Erweiterungskatalog und wählen Sie **Adobe Advertising** aus.
 
@@ -133,7 +133,7 @@ Die folgenden Aufgaben sind erforderlich, um Konversionsverfolgungstags für Suc
 
          **Name der Konversionseigenschaft:** Der Name der Konversionseigenschaft (z. B. `form_completes`).
 
-         **Wert:** Der numerische Wert der Konversionseigenschaft (z. B. `1` zum Nachverfolgen von ausgefüllten Formularen) oder ein vorhandenes [Datenelement](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements) auswählen.
+         **Wert:** Der numerische Wert der Konversionseigenschaft (z. B. `1` zum Nachverfolgen von ausgefüllten Formularen) oder ein vorhandenes [Datenelement](https://experienceleague.adobe.com/de/docs/experience-platform/tags/ui/data-elements) auswählen.
 
       1. Klicken Sie auf **Änderungen beibehalten**.
 
