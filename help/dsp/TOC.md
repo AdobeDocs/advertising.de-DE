@@ -4,9 +4,9 @@ user-guide-title: Handbuch zu Advertising DSP
 user-guide-description: Erfahren Sie mehr über die wichtigsten Funktionen, Aufgaben, Einstellungen und andere Ressourcen, die für die Verwaltung, Optimierung und Berichterstellung für Ihre Strategien rund um Display-Anzeigen mit Advertising DSP erforderlich sind.
 breadcrumb-title: Handbuch zu DSP
 index: true
-source-git-commit: bb51f0b99f757eb01d3132c1c998479600f3f487
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1116'
+source-wordcount: '1135'
 ht-degree: 3%
 ---
 
@@ -22,8 +22,8 @@ ht-degree: 3%
     + [Geräteübergreifende Lösungen](/help/dsp/introduction/features/cross-device-solutions.md)
   + [Kontofinanzierung](/help/dsp/introduction/billing/account-funding.md)
   + [Unterstützte Währungen](/help/dsp/currency.md)
-  + [Unterstützung für den Datenschutz von Privatkund*innen](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=de)
-  + [Richtlinien und Richtlinien](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=de)
+  + [Unterstützung für den Datenschutz von Privatkund*innen](https://experienceleague.adobe.com/docs/advertising/privacy/home.html)
+  + [Richtlinien und Richtlinien](https://experienceleague.adobe.com/docs/advertising/privacy/home.html)
   + [Erweiterte Messlösungen](/help/dsp/introduction/advanced-measurement-services.md)
 + KI-Assistent in Advertising DSP {#ai-assistant}
   + [Über den KI-Assistenten in Advertising DSP](/help/dsp/ai-assistant/ai-assistant-about.md)
@@ -77,11 +77,11 @@ ht-degree: 3%
     + [Zertifizierte Werbepartner](/help/dsp/campaign-management/ads/certified-ad-servers.md)
     + [Erstellen einer einzelnen Anzeige](/help/dsp/campaign-management/ads/ad-create.md)
     + [Erstellen mehrerer Anzeigen von Drittanbietern](/help/dsp/campaign-management/ads/ad-create-multiple.md)
-    + [Erstellen von Anzeigen mit [!DNL Flashtalking]](/help/dsp/campaign-management/ads/ad-create-flashtalking.md)
+    + [Erstellen von Anzeigen mit  [!DNL Flashtalking]](/help/dsp/campaign-management/ads/ad-create-flashtalking.md)
     + [Anzeigen-Details mithilfe von Bulksheets überprüfen und bearbeiten](/help/dsp/campaign-management/ads/ad-qa.md)
     + [Bearbeiten einer Anzeige](/help/dsp/campaign-management/ads/ad-edit.md)
     + [Duplizieren einer Anzeige](/help/dsp/campaign-management/ads/ad-duplicate.md)
-    + [Hinzufügen und Entfernen von Anzeigen aus Platzierungen](https://experienceleague.adobe.com/docs/advertising/dsp/campaign-management/placements/ad-attach-to-placement.html?lang=de)
+    + [Hinzufügen und Entfernen von Anzeigen aus Platzierungen](https://experienceleague.adobe.com/docs/advertising/dsp/campaign-management/placements/ad-attach-to-placement.html)
     + [Auflisten der mit einer Anzeige verknüpften Platzierungen](/help/dsp/campaign-management/ads/ad-list-placements.md)
     + [Anzeigen eines detaillierten Berichts für eine Anzeige](/help/dsp/campaign-management/ads/ad-view-report.md)
     + [Anhalten oder Aktivieren einer Anzeige](/help/dsp/campaign-management/ads/ad-pause-activate.md)
@@ -110,8 +110,12 @@ ht-degree: 3%
   + [Häufig gestellte Fragen zur Kampagnenverwaltung](/help/dsp/campaign-management/faq-campaign-management.md)
   + [Häufig gestellte Fragen zum universellen Video](/help/dsp/campaign-management/faq-universal-video.md)
 + Conversational Ads (Beta) {#conversational-ads}
-  + [&#x200B; [!DNL ChatGPT]  Werbekonten verwalten](/help/dsp/campaign-management/conversational-ads/account-manage.md)
-  + [&#x200B; [!DNL ChatGPT] , konversative Anzeigenkampagnen, Anzeigengruppen und Anzeigen verwalten](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [ [!DNL ChatGPT] Konversative Werbekonten verwalten](/help/dsp/campaign-management/conversational-ads/account-manage.md)
+  + [ [!DNL ChatGPT] Konversative Anzeigenkampagnen, Anzeigengruppen und Anzeigen verwalten](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [Tracking-Pixel für  [!DNL ChatGPT Ads] erstellen](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
+  + [Konversionsereignis für  [!DNL ChatGPT Ads] erstellen](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)
+  + [Benutzerdefinierte Zielgruppen für [!DNL ChatGPT Ads] verwalten](/help/dsp/campaign-management/conversational-ads/audience-manage.md)
+  + [Änderungsverlauf für  [!DNL ChatGPT Ads] anzeigen](/help/dsp/campaign-management/conversational-ads/change-history-view.md)
 + Optimierung {#optimization}
   + [Optimieren von Kampagnen mit Advertising DSP](/help/dsp/optimization/optimization-how-dsp-optimizes-campaigns.md)
   + [Optimierungsziele und ihre Verwendung](/help/dsp/optimization/optimization-goals.md)
@@ -135,10 +139,10 @@ ht-degree: 3%
     + [Syntax für die Logik von Zielgruppensegmenten](/help/dsp/audiences/audience-segment-logic-syntax.md)
   + Segmente {#segments}
     + [Erstellen und Implementieren eines benutzerdefinierten Segments](/help/dsp/audiences/custom-segment-create.md)
-    + Segmente [!UICONTROL CCPA Opt-out-of-Sale] {#ccpa-opt-out-of-sale-segments}
+    + [!UICONTROL CCPA Opt-out-of-Sale] Segmente {#ccpa-opt-out-of-sale-segments}
       + [Über [!UICONTROL CCPA Opt-out-of-Sale] Segmente und Berichte](/help/dsp/audiences/ccpa-opt-out-about.md)
-      + [Erstellen und Implementieren eines [!UICONTROL CCPA Opt-out-of-Sale]](/help/dsp/audiences/ccpa-opt-out-segment-create.md)
-      + [[!UICONTROL Consumer Opt-Out-of-Sale] abrufen](/help/dsp/audiences/ccpa-opt-out-segment-report-retrieve.md)
+      + [Erstellen und Implementieren eines [!UICONTROL CCPA Opt-out-of-Sale]-Segments](/help/dsp/audiences/ccpa-opt-out-segment-create.md)
+      + [[!UICONTROL Consumer Opt-Out-of-Sale] Berichte abrufen](/help/dsp/audiences/ccpa-opt-out-segment-report-retrieve.md)
     + [Segmentinformationen bearbeiten](/help/dsp/audiences/segment-edit.md)
     + [Freigeben oder Beenden der Freigabe eines Segments](/help/dsp/audiences/segment-share.md)
     + [Anzeigen der Tracking-Pixel für ein Segment](/help/dsp/audiences/segment-view-pixels.md)
@@ -146,34 +150,34 @@ ht-degree: 3%
   + Quellen {#sources}
     + [Über First-Party-Zielgruppenquellen](/help/dsp/audiences/sources/source-about.md)
     + Workflows nach Kundendatenplattform {#sources-workflows}
-      + [Konvertieren von Benutzer-IDs  [!DNL Adobe Real-Time CDP]  universellen IDs](/help/dsp/audiences/sources/source-adobe-rtcdp.md)
-      + [Konvertieren von Benutzer-IDs  [!DNL Amperity]  universellen IDs](/help/dsp/audiences/sources/source-amperity.md)
-      + [Konvertieren von Benutzer-IDs  [!DNL Optimizely]  universellen IDs](/help/dsp/audiences/sources/source-optimizely.md)
-      + [Konvertieren von Benutzer-IDs  [!DNL Tealium]  universellen IDs](/help/dsp/audiences/sources/source-tealium.md)
-      + [Erstanbietersegmente importieren aus [!DNL AdFixus]](/help/dsp/audiences/sources/source-adfixus.md)
+      + [Konvertieren von Benutzer-IDs von [!DNL Adobe Real-Time CDP]  in universelle IDs](/help/dsp/audiences/sources/source-adobe-rtcdp.md)
+      + [Konvertieren von Benutzer-IDs von [!DNL Amperity]  in universelle IDs](/help/dsp/audiences/sources/source-amperity.md)
+      + [Konvertieren von Benutzer-IDs von [!DNL Optimizely]  in universelle IDs](/help/dsp/audiences/sources/source-optimizely.md)
+      + [Konvertieren von Benutzer-IDs von [!DNL Tealium]  in universelle IDs](/help/dsp/audiences/sources/source-tealium.md)
+      + [Erstanbietersegmente aus  [!DNL AdFixus] importieren](/help/dsp/audiences/sources/source-adfixus.md)
     + [Verwalten von Zielgruppenquellen zum Aktivieren universeller ID-Zielgruppen](/help/dsp/audiences/sources/source-manage.md)
-  + [Manuelles Importieren authentifizierter Segmente aus [!DNL LiveRamp]](/help/dsp/audiences/sources/source-import-liveramp-segments.md)
+  + [Manueller Import authentifizierter Segmente aus  [!DNL LiveRamp]](/help/dsp/audiences/sources/source-import-liveramp-segments.md)
   + [Verfügbare Datenanbieter von Drittanbietern](/help/dsp/audiences/third-party-data-providers.md)
 + Inventar {#inventory}
   + [Übersicht über Inventarfunktionen in Advertising DSP](/help/dsp/inventory/inventory-overview.md)
-  + [Verwenden von [!DNL Roku Inventory]](/help/dsp/inventory/roku-inventory.md)
+  + [Verwendet  [!DNL Roku Inventory]](/help/dsp/inventory/roku-inventory.md)
   + [SSP-Partner](/help/dsp/inventory/ssp-partners.md)
-  + [!DNL On Demand] {#on-demand}
+  + [!DNL On Demand] Inventar {#on-demand}
     + [Über [!DNL On Demand] Premium-Inventar](/help/dsp/inventory/on-demand-inventory-about.md)
-    + Verfügbar [!DNL On Demand] Premium-Inventarherausgeber {#publishers}
-      + [[!DNL On Demand] Premium-Inventarverlage in Asien/Pazifik](/help/dsp/inventory/on-demand-inventory-publishers-apac.md)
+    + Verfügbare [!DNL On Demand] Premium-Inventarherausgeber {#publishers}
+      + [[!DNL On Demand] Premium-Inventarbenutzer in Asien/Pazifik](/help/dsp/inventory/on-demand-inventory-publishers-apac.md)
       + [[!DNL On Demand] Premium-Inventarverlage in Australien und Neuseeland](/help/dsp/inventory/on-demand-inventory-publishers-anz.md)
-      + [[!DNL On Demand] Premium-Inventarverlage in Europa, dem Nahen Osten und Afrika](/help/dsp/inventory/on-demand-inventory-publishers-emea.md)
-      + [[!DNL On Demand] Premium-Inventarverlage in Nordamerika](/help/dsp/inventory/on-demand-inventory-publishers-na.md)
-    + [Abonnieren und Anfordern des Zugriffs auf  [!DNL On Demand] /Premium-Inventarangebote](/help/dsp/inventory/on-demand-inventory-subscribe.md)
-    + [Inventarangebote erneut  [!DNL On Demand] /Premium anfordern](/help/dsp/inventory/on-demand-inventory-rerequest.md)
-    + [Status Ihrer Deal [!DNL On Demand] Anfragen und Abonnements anzeigen](/help/dsp/inventory/on-demand-inventory-view-status.md)
+      + [[!DNL On Demand] Premium-Inventarbenutzer in Europa, dem Nahen Osten und Afrika](/help/dsp/inventory/on-demand-inventory-publishers-emea.md)
+      + [[!DNL On Demand] Premium-Inventarbenutzer in Nordamerika](/help/dsp/inventory/on-demand-inventory-publishers-na.md)
+    + [Abonnieren und Anfordern des Zugriffs auf  [!DNL On Demand] Premium-Inventarangebote](/help/dsp/inventory/on-demand-inventory-subscribe.md)
+    + [ [!DNL On Demand] Premium-Inventarangebote erneut anfordern](/help/dsp/inventory/on-demand-inventory-rerequest.md)
+    + [Status Ihrer  [!DNL On Demand] Deal-Anfragen und -Abonnements anzeigen](/help/dsp/inventory/on-demand-inventory-view-status.md)
   + Privater Bestand {#private-inventory}
     + [Über die private Inventarisierung](/help/dsp/inventory/private-inventory-about.md)
     + Angebots-IDs {#deal-ids}
       + [!UICONTROL Deal ID inbox] {#inbox}
-        + [Über die [!UICONTROL Deal ID Inbox]](/help/dsp/inventory/deal-id-inbox-about.md)
-        + [Akzeptieren eines Deals im [!UICONTROL Deal ID Inbox]](/help/dsp/inventory/deal-id-inbox-accept.md)
+        + [Über [!UICONTROL Deal ID Inbox]](/help/dsp/inventory/deal-id-inbox-about.md)
+        + [Akzeptieren eines Angebots in der [!UICONTROL Deal ID Inbox]](/help/dsp/inventory/deal-id-inbox-accept.md)
       + Manuell eingegebene Angebots-IDs {#manual}
         + [Details zur Angebots-ID manuell erstellen](/help/dsp/inventory/deal-id-create.md)
         + [Manuelle Deal ID-Einstellungen](/help/dsp/inventory/deal-id-settings.md)
@@ -181,10 +185,10 @@ ht-degree: 3%
         + [Überblick über programmgesteuerte garantierte -Angebote](/help/dsp/inventory/programmatic-guaranteed-about.md)
         + [Tipps für die Aushandlung eines programmgesteuert garantierten Deals](/help/dsp/inventory/programmatic-guaranteed-tips.md)
         + [Programmgesteuertes garantiertes Angebot einrichten](/help/dsp/inventory/programmatic-guaranteed-set-up.md)
-        + Programmgesteuerte garantierte [!DNL FreeWheel] {#freewheel}
-          + [Überblick über die Einrichtung von programmgesteuerten garantierten Angeboten in [!DNL FreeWheel]](/help/dsp/inventory/freewheel-overview.md)
-          + [Senden einer Anzeige für einen programmgesteuerten garantierten Abschluss an [!DNL FreeWheel]](/help/dsp/inventory/freewheel-submit.md)
-          + [Überprüfen Sie den Status der Anzeigen für ein [!DNL FreeWheel] PG-Angebot](/help/dsp/inventory/freewheel-check-status.md)
+        + [!DNL FreeWheel] programmgesteuerte garantierte Angebote {#freewheel}
+          + [Überblick über das Einrichten programmgesteuerter garantierter Angebote in  [!DNL FreeWheel]](/help/dsp/inventory/freewheel-overview.md)
+          + [Senden einer Anzeige für einen programmgesteuerten garantierten Abschluss an  [!DNL FreeWheel]](/help/dsp/inventory/freewheel-submit.md)
+          + [Überprüfen des Status der Anzeigen für ein  [!DNL FreeWheel] PG-Angebot](/help/dsp/inventory/freewheel-check-status.md)
           + [Fehlercodes für FreeWheel-Anzeigeneinreichungen](/help/dsp/inventory/freewheel-error-codes.md)
     + [Private Deal-Einstellungen bearbeiten](/help/dsp/inventory/deal-id-edit.md)
     + [Angeben von Platzierungen und Anzeigen für ein privates Angebot](/help/dsp/inventory/deal-id-attach-placements.md)
@@ -195,9 +199,9 @@ ht-degree: 3%
     + [Archivieren oder Aufheben der Archivierung eines privaten Angebots](/help/dsp/inventory/private-deal-archive-unarchive.md)
   + [!UICONTROL Simple Ad Serving] Angebote {#sas}
     + [Über [!UICONTROL Simple Ad Serving]](/help/dsp/inventory/simple-deal-about.md)
-    + [[!UICONTROL Simple Ad Serving] erstellen](/help/dsp/inventory/simple-deal-create.md)
-    + [Bearbeiten [!UICONTROL Simple Ad Serving] Angebotseinstellungen](/help/dsp/inventory/simple-deal-edit.md)
-    + [[!UICONTROL Simple Ad Serving] Abschlusseinstellungen](/help/dsp/inventory/simple-deal-settings.md)
+    + [[!UICONTROL Simple Ad Serving]-Angebot erstellen](/help/dsp/inventory/simple-deal-create.md)
+    + [[!UICONTROL Simple Ad Serving] Deal-Einstellungen bearbeiten](/help/dsp/inventory/simple-deal-edit.md)
+    + [[!UICONTROL Simple Ad Serving] Deal-Einstellungen](/help/dsp/inventory/simple-deal-settings.md)
   + [Anzeigen eines detaillierten Berichts für ein Angebot](/help/dsp/inventory/deal-view-report.md)
   + [Verwalten von Deal-Listen](/help/dsp/inventory/lists-deals-manage.md)
 + Benutzerdefinierte Berichte {#custom-reports}
@@ -218,7 +222,7 @@ ht-degree: 3%
     + [Löschen eines Berichtsziels](/help/dsp/reports/report-destinations/report-destination-delete.md)
     + [Berichtszieleinstellungen](/help/dsp/reports/report-destinations/report-destination-settings.md)
 + Planer {#planner}
-  + [Über das DSP [!UICONTROL Planner] Tool](/help/dsp/planner/planner-about.md)
+  + [Über das Tool DSP [!UICONTROL Planner]](/help/dsp/planner/planner-about.md)
   + [Erstellen eines vernetzten TV-Reach-Plans](/help/dsp/planner/planner-create.md)
   + [Duplizieren eines verbundenen TV-Reach-Plans](/help/dsp/planner/planner-duplicate.md)
   + [Bearbeiten eines verbundenen TV-Reichweitenplans](/help/dsp/planner/planner-edit.md)
@@ -243,9 +247,9 @@ ht-degree: 3%
   + Benachrichtigungen {#notifications}
     + [Über Warnhinweis-Abonnements](/help/dsp/admin/alerts-about.md)
     + [Verwalten von Warnhinweis-Abonnements](/help/dsp/admin/alerts-manage.md)
-+ [Integrationen mit Adobe CX Enterprise](https://experienceleague.adobe.com/docs/advertising/integrations/home.html?lang=de)
++ [Integrationen mit Adobe CX Enterprise](https://experienceleague.adobe.com/docs/advertising/integrations/home.html)
 + [Hilfe erhalten](/help/dsp/get-help.md)
-+ [Versionshinweise zu Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=de)
++ [Versionshinweise zu Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html)
 
 
 <!--
