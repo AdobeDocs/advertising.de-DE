@@ -110,8 +110,8 @@ ht-degree: 3%
   + [Häufig gestellte Fragen zur Kampagnenverwaltung](/help/dsp/campaign-management/faq-campaign-management.md)
   + [Häufig gestellte Fragen zum universellen Video](/help/dsp/campaign-management/faq-universal-video.md)
 + Conversational Ads (Beta) {#conversational-ads}
-  + [ [!DNL ChatGPT] Konversative Werbekonten verwalten](/help/dsp/campaign-management/conversational-ads/account-manage.md)
-  + [ [!DNL ChatGPT] Konversative Anzeigenkampagnen, Anzeigengruppen und Anzeigen verwalten](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [&#x200B; [!DNL ChatGPT] Konversative Werbekonten verwalten](/help/dsp/campaign-management/conversational-ads/account-manage.md)
+  + [&#x200B; [!DNL ChatGPT] Konversative Anzeigenkampagnen, Anzeigengruppen und Anzeigen verwalten](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
   + [Tracking-Pixel für  [!DNL ChatGPT Ads] erstellen](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
   + [Konversionsereignis für  [!DNL ChatGPT Ads] erstellen](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)
   + [Benutzerdefinierte Zielgruppen für [!DNL ChatGPT Ads] verwalten](/help/dsp/campaign-management/conversational-ads/audience-manage.md)
@@ -170,7 +170,7 @@ ht-degree: 3%
       + [[!DNL On Demand] Premium-Inventarbenutzer in Europa, dem Nahen Osten und Afrika](/help/dsp/inventory/on-demand-inventory-publishers-emea.md)
       + [[!DNL On Demand] Premium-Inventarbenutzer in Nordamerika](/help/dsp/inventory/on-demand-inventory-publishers-na.md)
     + [Abonnieren und Anfordern des Zugriffs auf  [!DNL On Demand] Premium-Inventarangebote](/help/dsp/inventory/on-demand-inventory-subscribe.md)
-    + [ [!DNL On Demand] Premium-Inventarangebote erneut anfordern](/help/dsp/inventory/on-demand-inventory-rerequest.md)
+    + [&#x200B; [!DNL On Demand] Premium-Inventarangebote erneut anfordern](/help/dsp/inventory/on-demand-inventory-rerequest.md)
     + [Status Ihrer  [!DNL On Demand] Deal-Anfragen und -Abonnements anzeigen](/help/dsp/inventory/on-demand-inventory-view-status.md)
   + Privater Bestand {#private-inventory}
     + [Über die private Inventarisierung](/help/dsp/inventory/private-inventory-about.md)
