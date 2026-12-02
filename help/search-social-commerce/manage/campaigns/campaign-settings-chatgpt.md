@@ -95,4 +95,4 @@ Um Kampagnendaten an [!DNL Adobe Analytics] zu senden, wählen Sie auch die Repo
 >
 >* [Kampagnen verwalten](campaign-manage.md)
 >* [Erstellen eines [!DNL ChatGPT Ads] Pixels](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
->* [Konversionsereignis erstellen [!DNL ChatGPT Ads] ](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
+>* [Konversionsereignis erstellen [!DNL ChatGPT Ads] &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)

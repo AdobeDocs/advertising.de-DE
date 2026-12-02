@@ -40,9 +40,9 @@ Weitere Informationen zur Funktionsweise der Konversionsmessung in [!DNL ChatGPT
 
 1. Klicken Sie auf **[!UICONTROL Create pixel]**.
 
-1. Klicken Sie im Dialogfeld **[!UICONTROL Copy Pixel Code]** auf ![Pixelcode kopieren](/help/search-social-commerce/assets/clone-new.png "Pixelcode kopieren ")**[!UICONTROL Copy pixel code]**neben dem Code.
+1. Klicken Sie im Dialogfeld **[!UICONTROL Copy Pixel Code]** auf ![Pixelcode kopieren](/help/search-social-commerce/assets/clone-new.png "Pixelcode kopieren ")**[!UICONTROL Copy pixel code]**&#x200B;neben dem Code.
 
-   Um **[!UICONTROL Pixel ID]** separat zu kopieren, klicken Sie auf ![Pixel-ID kopieren](/help/search-social-commerce/assets/clone-new.png "Pixel-ID kopieren ")**[!UICONTROL Copy pixel ID]**neben der ID.
+   Um **[!UICONTROL Pixel ID]** separat zu kopieren, klicken Sie auf ![Pixel-ID kopieren](/help/search-social-commerce/assets/clone-new.png "Pixel-ID kopieren ")**[!UICONTROL Copy pixel ID]**&#x200B;neben der ID.
 
 1. Fügen Sie den kopierten Code zu jeder Seite Ihrer Website hinzu, auf der Sie die Aktivität und Konversionen messen möchten. Befolgen Sie die [!DNL OpenAI] [Anweisungen zur Konversionsmessung](https://help.openai.com/en/articles/20001409-conversion-measurement), um das Pixel und die Ereignisse zu implementieren, die Sie verfolgen möchten.
 
@@ -50,5 +50,5 @@ Als Nächstes erstellen [Sie ein Konversionsereignis](conversion-event-chatgpt-c
 
 >[!MORELIKETHIS]
 >
->* [Konversionsereignis erstellen [!DNL ChatGPT Ads] ](conversion-event-chatgpt-create.md)
+>* [Konversionsereignis erstellen [!DNL ChatGPT Ads] &#x200B;](conversion-event-chatgpt-create.md)
 >* [[!DNL ChatGPT Ads] Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)

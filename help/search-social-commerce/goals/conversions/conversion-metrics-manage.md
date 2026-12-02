@@ -79,7 +79,7 @@ Ein vorhandener Anzeigename kann nicht gelöscht werden.
 
 1. Klicken Sie auf die Registerkarte **[!UICONTROL Other Networks]**.
 
-1. Die Liste [ aus der Symbolleiste ](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) oder aus einer [Spaltenüberschrift](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md) filtern.
+1. Die Liste [&#x200B; aus der Symbolleiste &#x200B;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) oder aus einer [Spaltenüberschrift](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md) filtern.
 
 1. Halten Sie in der Spalte **[!UICONTROL Conversion Display Name]** für die Metrik den Cursor über den Metriknamen und klicken Sie auf **…** > **[!UICONTROL Rename]**.
 
@@ -99,7 +99,7 @@ Ein vorhandener Anzeigename kann nicht gelöscht werden.
 
    Es werden alle Konversionsmetriken aufgelistet, die für den Advertiser erfasst wurden, sowie alle anderen Namen, die für die Anzeige angegeben wurden.
 
-1. (Optional) Filtern Sie die Liste [ aus der Symbolleiste](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) oder aus einer [Spaltenüberschrift](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
+1. (Optional) Filtern Sie die Liste [&#x200B; aus der Symbolleiste](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) oder aus einer [Spaltenüberschrift](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
 
 1. Ändern der Konversionsmetriken, die für Verwaltungsansichten und -berichte verfügbar sind:
 
