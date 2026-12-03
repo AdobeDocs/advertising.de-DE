@@ -82,7 +82,7 @@ Sie können Audiences verwenden, die auf den folgenden Datenquellen basieren:
 
   * Für Werbetreibende mit Audience Manager-Konten verwenden die Zielgruppen Benutzer-IDs aus Audience Manager-Segmenten, die Search, Social und Commerce als Ziel haben. Dazu können [!DNL Analytics] in Adobe CX Enterprise veröffentlichte Segmente und Segmente gehören, die mit der Adobe CX Enterprise-Zielgruppenbibliothek erstellt wurden.
 
-  Das [!DNL Google Ads]-Konto muss [ für den Kundenabgleich](https://support.google.com/adspolicy/answer/6299717) geeignet sein und für [ Benutzer-ID-Segmente](https://support.google.com/google-ads/answer/9199250) angemeldet sein. Das Advertiser-Konto in Search, Social und Commerce muss ebenfalls so konfiguriert sein, dass Zielgruppen für den Kundenabgleich erstellt werden können. Wenden Sie sich an Ihr Adobe-Accountteam , um die Funktion zu aktivieren.
+  Das [!DNL Google Ads]-Konto muss [&#x200B; für den Kundenabgleich](https://support.google.com/adspolicy/answer/6299717) geeignet sein und für [&#x200B; Benutzer-ID-Segmente](https://support.google.com/google-ads/answer/9199250) angemeldet sein. Das Advertiser-Konto in Search, Social und Commerce muss ebenfalls so konfiguriert sein, dass Zielgruppen für den Kundenabgleich erstellt werden können. Wenden Sie sich an Ihr Adobe-Accountteam , um die Funktion zu aktivieren.
 
   [!DNL Adobe] Segmentdaten und Cookie-Synchronisierungsdateien für kundendatenbasierte Zielgruppen werden täglich mit [!DNL Google Ads] synchronisiert.
 
