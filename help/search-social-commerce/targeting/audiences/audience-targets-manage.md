@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '787'
 ht-degree: 0%
 ---
 # Verwalten von Zielgruppenzielen für [!DNL Google Ads] und [!DNL Microsoft Advertising]
@@ -41,15 +41,11 @@ Eine Audience-Zielgruppe verknüpft eine bestehende Audience mit einer Kampagne 
 
 Die Ansicht [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets] listet die Zielgruppenziele in der gefilterten Ansicht für den ausgewählten Advertiser auf.
 
-Zum Anzeigen der Daten ist die Berechtigung [!UICONTROL View Audiences] erforderlich. Zum Bearbeiten, Ändern des Status von und Löschen von Zielen ist die Berechtigung [!UICONTROL Edit Audience Targets] erforderlich.
+Zum Anzeigen der Daten ist die Berechtigung [!UICONTROL View Audiences] erforderlich. Das Erstellen, Bearbeiten, Ändern des Status von und das Löschen von Zielen erfordern die Berechtigung [!UICONTROL Edit Audience Targets].
 
 ### Verfügbare Aktionen
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [Zielgruppenziele konfigurieren](#audience-targets-create)
 
 * [Bearbeiten der Zielgruppen-Bid-Anpassungen und des Status](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [Alle Daten in ausgewählten Zeilen in die Zwischenablage kopieren](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## Zielgruppenziele konfigurieren {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+Zum Erstellen von Zielen ist die Berechtigung [!UICONTROL Edit Audience Targets] erforderlich.
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. Klicken Sie im Hauptmenü auf **[!UICONTROL Targeting]>[!UICONTROL Audiences]** und dann auf die Registerkarte **[!UICONTROL Targets]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. Klicken Sie auf **[!UICONTROL Create Target]**.
 
-1. Click **[!UICONTROL Create Target]**.
+1. Wählen Sie in **[!UICONTROL Basic Settings]** das Anzeigennetzwerk und das Konto aus.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. Select - mindestens eine Zielgruppe aus dem Konto. Sie können die Liste durchsuchen.
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads] Zielgruppen für den Kundenabgleich sind nur für Such- und Shopping-Kampagnen verfügbar.
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Mindestens eine Kampagne oder Anzeigengruppe in Select, die angesprochen werden soll:
 
-1. Select the campaigns or ad groups to target:
+   * Um eine Kampagne auszuwählen, klicken Sie auf den Auswahlkreis daneben in der Spalte **[!UICONTROL Campaigns]**.
 
-   * Select each applicable campaign or ad group for inclusion.
+   * Um einzelne Anzeigengruppen auszuwählen, klicken Sie auf den Pfeil neben einer Kampagne, um die Spalte **[!UICONTROL Adgroups]** anzuzeigen, und klicken Sie dann auf den Auswahlkreis neben jeder entsprechenden Anzeigengruppe.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * Um bestimmte Kampagnen oder Anzeigengruppen zu finden, klicken Sie auf das Filtersymbol in der entsprechenden Spaltenüberschrift und geben Sie den Suchtext ein.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   Ihre Auswahl wird unter **[!UICONTROL Included]** im Bereich **[!UICONTROL Selection]** angezeigt. Sie können Kampagnen und deren Anzeigengruppen unabhängig voneinander auswählen.
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. Klicken Sie auf **[!UICONTROL Review and Save]**.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. Überprüfen Sie die Auswahl. Um Änderungen vorzunehmen, klicken Sie im entsprechenden Abschnitt auf **[!UICONTROL Edit]**.
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. Klicken Sie auf **[!UICONTROL Create]**.
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+Um nach dem Erstellen der Ziele optional eine Angebotsanpassung festzulegen, [bearbeiten Sie die Ziele](#audience-targets-edit).
 
 ## Bearbeiten der Zielgruppen-Bid-Anpassungen und des Status {#audience-targets-edit}
 
 Sie können jeweils ein oder mehrere Zielgruppenziele bearbeiten. Ihre Änderungen gelten für alle ausgewählten Ziele.
+
+Sie können die Bid-Anpassung eines einzelnen Ziels auch direkt in der Datentabelle bearbeiten, indem Sie in der Spalte **[!UICONTROL Bid Adjustment]** auf seinen Wert klicken.
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Sie können jeweils ein oder mehrere Zielgruppenziele bearbeiten. Ihre Änderung
 
 1. Klicken Sie in der Symbolleiste für Massenaktionen auf **[!UICONTROL Edit]**.
 
-1. **[!UICONTROL Bid Modifier]** oder **[!UICONTROL Status]** oder beide bearbeiten. Siehe [Bearbeitungseinstellungen](#audience-targets-edit-settings).
+1. Bearbeiten Sie die [Audience-Zieleinstellungen](#audience-targets-edit-settings).
 
    Lassen Sie ein Feld unverändert, um den vorhandenen Wert beizubehalten.
 
-1. (Optional) Erweitern Sie **[!UICONTROL ADDITIONAL DETAILS]** und geben Sie **[!UICONTROL Project Name]** und **[!UICONTROL Description]** ein.
-
 1. Klicken Sie auf **[!UICONTROL Save]**.
-
-Sie können die Bid-Anpassung eines einzelnen Ziels auch direkt in der Datentabelle bearbeiten, indem Sie in der Spalte **[!UICONTROL Bid Adjustment]** auf seinen Wert klicken.
 
 ## Ändern des Status von Audience-Zielen oder Löschen von Audience-Zielen {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Kopieren Sie die sichtbaren Informationen in die ausgewählten Zeilen entspreche
 
 1. Klicken Sie in der Symbolleiste für Massenaktionen auf **[!UICONTROL Copy]**.
 
-## Bearbeiten von Audience Target-Einstellungen {#audience-targets-edit-settings}
+## Audience-Zielgruppeneinstellungen {#audience-targets-edit-settings}
+
+*Vorhandene Zielgruppenziele*
 
 **[!UICONTROL Bid Modifier]:** Ändern der Anpassung des Zielgruppen-Angebots:
 
@@ -162,6 +154,12 @@ Geben Sie für [!UICONTROL Increase] und [!UICONTROL Decrease] einen nicht negat
 Bei einem festgelegten Wert wird das Gebot bei 0 % nicht angepasst. Andere unterstützte Werte liegen zwischen -90 % und 900 %. Wenn beispielsweise das Gebot auf Keyword-Ebene 1 USD und die Anpassung der Zielgruppengebote 50 % beträgt, erhöht sich das Gebot für diese Zielgruppe auf 1,50 USD.
 
 **[!UICONTROL Status]:** Select **[!UICONTROL Active]**, um Gebote zu aktivieren, oder **[!UICONTROL Paused]**, um Gebote für die Zielgruppe zu deaktivieren.
+
+Wenn Sie eine einzelne Zielgruppe bearbeiten, wird ihr aktueller Status ausgewählt. Beim Bearbeiten mehrerer Ziele zeigt das Feld zunächst **[!UICONTROL No change]** an.
+
+**[!UICONTROL Project Name]:** Ein optionaler Name für den Bearbeitungsauftrag, der in **[!UICONTROL ADDITIONAL DETAILS]** verfügbar ist. Es wird automatisch ein Name generiert, den Sie ändern können.
+
+**[!UICONTROL Description]:** Eine optionale Beschreibung des Bearbeitungsvorgangs, verfügbar in **[!UICONTROL ADDITIONAL DETAILS]**.
 
 >[!MORELIKETHIS]
 >
