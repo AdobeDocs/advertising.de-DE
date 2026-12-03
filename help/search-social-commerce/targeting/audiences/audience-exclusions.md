@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '288'
+source-wordcount: '458'
 ht-degree: 0%
 ---
 # Verwalten von Zielgruppenausschlüssen für [!DNL Google Ads] und [!DNL Microsoft Advertising]
@@ -31,6 +31,8 @@ Nur *[!DNL Google Ads]- und [!DNL Microsoft Advertising]-Konten*
 
 Ein Zielgruppenausschluss verhindert, dass Anzeigen in einer Kampagne oder Anzeigengruppe Benutzern in einer bestimmten [Zielgruppe](audience-manage.md) angezeigt werden.
 
+Ein vorhandener Zielgruppenausschluss kann in dieser Ansicht nicht bearbeitet werden.
+
 Für [!DNL Google Ads] Konten können Sie jeden Zielgruppentyp ausschließen. Bei [!DNL Microsoft Advertising] Konten können Sie nur dynamische Remarketing-Zielgruppen ausschließen.
 
 >[!NOTE]
@@ -41,51 +43,45 @@ Für [!DNL Google Ads] Konten können Sie jeden Zielgruppentyp ausschließen. Be
 
 Die Ansicht [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Exclusions] listet die Zielgruppenausschlüsse in der gefilterten Ansicht für den ausgewählten Advertiser auf.
 
-Zum Anzeigen der Daten ist die Berechtigung [!UICONTROL View Audiences] erforderlich. Das Auswählen von Zeilen und das Löschen unterstützter Ausschlüsse erfordert die Berechtigung [!UICONTROL Edit Audience Exclusions].
+Zum Anzeigen der Daten ist die Berechtigung [!UICONTROL View Audiences] erforderlich. Das Erstellen von Ausschlüssen, das Auswählen von Zeilen und das Löschen unterstützter Ausschlüsse erfordern die Berechtigung [!UICONTROL Edit Audience Exclusions].
 
 ### Verfügbare Aktionen
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience exclusions](#audience-exclusions-create)
--->
+* [Konfigurieren von Zielgruppenausschlüssen](#audience-exclusions-create)
 
 * [Zielgruppenausschlüsse löschen](#audience-exclusions-delete)
 
 * [Alle Daten in ausgewählten Zeilen in die Zwischenablage kopieren](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience exclusion creation.
+## Konfigurieren von Zielgruppenausschlüssen {#audience-exclusions-create}
 
-## Configure audience exclusions {#audience-exclusions-create}
+Zum Erstellen von Ausschlüssen ist die Berechtigung [!UICONTROL Edit Audience Exclusions] erforderlich.
 
-Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permission in addition to internal beta access.
+1. Klicken Sie im Hauptmenü auf **[!UICONTROL Targeting]>[!UICONTROL Audiences]** und dann auf die Registerkarte **[!UICONTROL Exclusions]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Exclusions]** tab.
+1. Klicken Sie auf **[!UICONTROL Create Exclusion]**.
 
-1. Click **[!UICONTROL Create Exclusion]**.
+1. Wählen Sie in **[!UICONTROL Basic Settings]** das Anzeigennetzwerk und das Konto aus.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. Select - mindestens eine Zielgruppe aus dem Konto. Sie können die Liste durchsuchen.
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads] Zielgruppen für den Kundenabgleich sind nur für Such- und Shopping-Kampagnen verfügbar.
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Select : Mindestens eine Kampagne oder Anzeigengruppe, aus der bzw. der die Zielgruppen ausgeschlossen werden sollen:
 
-1. Select the campaigns or ad groups from which to exclude the audiences:
+   * Um eine Kampagne auszuwählen, klicken Sie auf den Auswahlkreis daneben in der Spalte **[!UICONTROL Campaigns]**.
 
-   * Select each applicable campaign or ad group for exclusion.
+   * Um einzelne Anzeigengruppen auszuwählen, klicken Sie auf den Pfeil neben einer Kampagne, um die Spalte **[!UICONTROL Adgroups]** anzuzeigen, und klicken Sie dann auf den Auswahlkreis neben jeder entsprechenden Anzeigengruppe.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * Um bestimmte Kampagnen oder Anzeigengruppen zu finden, klicken Sie auf das Filtersymbol in der entsprechenden Spaltenüberschrift und geben Sie den Suchtext ein.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   Ihre Auswahl wird unter **[!UICONTROL Excluded]** im Bereich **[!UICONTROL Selection]** angezeigt. Sie können Kampagnen und deren Anzeigengruppen unabhängig voneinander auswählen.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. Klicken Sie auf **[!UICONTROL Review and Save]**.
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. Überprüfen Sie die Auswahl. Um Änderungen vorzunehmen, klicken Sie im entsprechenden Abschnitt auf **[!UICONTROL Edit]**.
 
-1. Click **[!UICONTROL Create]**.
--->
+1. Klicken Sie auf **[!UICONTROL Create]**.
 
 ## Zielgruppenausschlüsse löschen {#audience-exclusions-delete}
 
