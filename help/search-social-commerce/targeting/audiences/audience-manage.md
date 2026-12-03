@@ -212,7 +212,7 @@ Für jedes ausgewählte Segment [!DNL Adobe] wird eine separate Zielgruppe [!DNL
 
    1. Bitten Sie einen [!DNL Adobe]-Administrator oder Account Manager, Zielgruppen für den Advertiser für den Kundenabgleich zu aktivieren.
 
-   1. Implementieren Sie [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} Version 2.0 oder höher.
+   1. Implementieren Sie [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=de){target="_blank"} Version 2.0 oder höher.
 
    1. Stellen Sie das folgende Tag so hoch wie möglich auf den Web-Seiten des Werbetreibenden bereit, von denen aus die Zielgruppe verfolgt werden soll:
 
