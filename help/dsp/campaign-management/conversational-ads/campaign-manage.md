@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1539'
+source-wordcount: '1660'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads] konversative Anzeigenkampagnen, Anzeigengruppen und Anzeigen verwalten
@@ -120,6 +120,14 @@ Für eine Kampagne mit dem Ziel [!UICONTROL Conversions] erstellen Sie zunächst
 * Kampagnen mit dem Ziel [!UICONTROL Conversions] erfordern ein Ereignis für die Optimierung. Sie können das Ereignis nach dem Erstellen der Kampagne nicht mehr ändern.
 
 * Kampagnen mit dem Ziel [!UICONTROL Reach] oder [!UICONTROL Clicks] können optional mehrere Ereignisse verfolgen. Sie können die ausgewählten Ereignisse später ändern.
+
+**[!UICONTROL Enable Tracking]:** Ob die auf Landingpages-Suffixen basierende Verfolgung für die Kampagne aktiviert werden soll. Für neue Kampagnen wird standardmäßig die Tracking-Einstellung[&#128279;](account-manage.md#account-settings) des Kontos verwendet. Sie können die Tracking-Einstellung für eine einzelne Kampagne ändern.
+
+Wenn Sie das Tracking aktivieren, verwaltet DSP den Tracking-Parameter `ef_id` im Suffix der Landingpage, das an [!DNL OpenAI] gesendet wird. Für Konten mit einer Adobe Analytics-Integration verwaltet DSP auch den AMO-ID-Parameter (`s_kwcid`). Für die Adobe Analytics-Messung können Sie die [!DNL Analytics] Report Suites bestätigen, an die die [!DNL ChatGPT Ads]-Kontodaten in [&#x200B; den Kontoeinstellungen &#x200B;](account-manage.md#account-settings) gesendet werden.
+
+Die Einstellung [!UICONTROL Enable Tracking] ist getrennt von den Tracking-Pixeln [!DNL OpenAI] und Konversionsereignissen.
+
+**[!UICONTROL Landing page suffix]:** (Optional) Zusätzliche Parameter, die an die Landingpage-URL angehängt werden können, z. B. `utm_source=chatgpt&utm_medium=cpc`. Geben Sie die Parameter als `key=value` Paare ein, die durch `&` getrennt sind, ohne führende `?` oder `&` und ohne Leerzeichen.
 
 **[!UICONTROL Locations]:** (Optional) Ein oder mehrere Länder, Bundesstaaten oder Städte als Ziel. Um alle unterstützten Speicherorte mit Ausnahme von Ausschlüssen auszuwählen, lassen Sie diese Einstellung leer. Um einen Speicherort zu finden, geben Sie mindestens zwei Zeichen in den Namen ein und wählen Sie dann den Speicherort in den Suchergebnissen aus.
 
@@ -285,6 +293,7 @@ Zeigen Sie erneut die Liste der Kampagnen, Anzeigengruppen oder Anzeigen an, wen
 
 >[!MORELIKETHIS]
 >
+>* [Über [!DNL ChatGPT Ads] in DSP](about.md)
 >* [Konversative Werbekonten verwalten](account-manage.md)
 >* [Konversionsereignis erstellen](conversion-event-create.md)
 >* [Benutzerdefinierte Zielgruppen verwalten](audience-manage.md)
