@@ -19,7 +19,7 @@ ht-degree: 0%
 
 *Beta-Funktion*
 
-Erstellen Sie ein Tracking-Pixel, um die Website-Aktivität an [!DNL ChatGPT Ads] zu senden. Ein Pixel gehört zu einem [Werbekonto für Konversationen](account-manage.md) und kann nicht für mehrere Konten freigegeben werden. Nach dem Erstellen des Pixels [erstellen Sie ein Konversionsereignis, das das Pixel ](conversion-event-create.md) verwendet. Jede Kampagne kann Konversionsereignisse angeben, die für optimiert oder verfolgt werden sollen.
+Erstellen Sie ein Tracking-Pixel, um die Website-Aktivität an [!DNL ChatGPT Ads] zu senden. Ein Pixel gehört zu einem [Werbekonto für Konversationen](account-manage.md) und kann nicht für mehrere Konten freigegeben werden. Nach dem Erstellen des Pixels [erstellen Sie ein Konversionsereignis, das das Pixel &#x200B;](conversion-event-create.md) verwendet. Jede Kampagne kann Konversionsereignisse angeben, die für optimiert oder verfolgt werden sollen.
 
 Diese Tracking-Pixel werden getrennt von den Konversionsmetriken in der Ansicht [!UICONTROL Settings] > [!UICONTROL Conversions] von DSP verwaltet.
 
@@ -47,7 +47,7 @@ Diese Tracking-Pixel werden getrennt von den Konversionsmetriken in der Ansicht 
 
 Informationen zur Implementierung des Pixels und zum Senden von Ereignissen finden Sie in der Dokumentation zur [!DNL OpenAI] [Konversionsmessung](https://help.openai.com/en/articles/20001409-conversion-measurement){target="_blank"}.
 
-Als Nächstes erstellen [Sie ein Konversionsereignis, das das Pixel ](conversion-event-create.md) verwendet.
+Als Nächstes erstellen [Sie ein Konversionsereignis, das das Pixel &#x200B;](conversion-event-create.md) verwendet.
 
 >[!MORELIKETHIS]
 >

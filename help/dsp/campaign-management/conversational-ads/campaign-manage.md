@@ -121,9 +121,9 @@ Für eine Kampagne mit dem Ziel [!UICONTROL Conversions] erstellen Sie zunächst
 
 * Kampagnen mit dem Ziel [!UICONTROL Reach] oder [!UICONTROL Clicks] können optional mehrere Ereignisse verfolgen. Sie können die ausgewählten Ereignisse später ändern.
 
-**[!UICONTROL Enable Tracking]:** Ob die auf Landingpages-Suffixen basierende Verfolgung für die Kampagne aktiviert werden soll. Für neue Kampagnen wird standardmäßig die Tracking-Einstellung](account-manage.md#account-settings) des [Kontos verwendet. Sie können die Tracking-Einstellung für eine einzelne Kampagne ändern.
+**[!UICONTROL Enable Tracking]:** Ob die auf Landingpages-Suffixen basierende Verfolgung für die Kampagne aktiviert werden soll. Für neue Kampagnen wird standardmäßig die Tracking-Einstellung[&#128279;](account-manage.md#account-settings) des Kontos verwendet. Sie können die Tracking-Einstellung für eine einzelne Kampagne ändern.
 
-Wenn Sie das Tracking aktivieren, verwaltet DSP den Tracking-Parameter `ef_id` im Suffix der Landingpage, das an [!DNL OpenAI] gesendet wird. Für Konten mit einer Adobe Analytics-Integration verwaltet DSP auch den AMO-ID-Parameter (`s_kwcid`). Für die Adobe Analytics-Messung können Sie die [!DNL Analytics] Report Suites bestätigen, an die die [!DNL ChatGPT Ads]-Kontodaten in [ den Kontoeinstellungen ](account-manage.md#account-settings) gesendet werden.
+Wenn Sie das Tracking aktivieren, verwaltet DSP den Tracking-Parameter `ef_id` im Suffix der Landingpage, das an [!DNL OpenAI] gesendet wird. Für Konten mit einer Adobe Analytics-Integration verwaltet DSP auch den AMO-ID-Parameter (`s_kwcid`). Für die Adobe Analytics-Messung können Sie die [!DNL Analytics] Report Suites bestätigen, an die die [!DNL ChatGPT Ads]-Kontodaten in [&#x200B; den Kontoeinstellungen &#x200B;](account-manage.md#account-settings) gesendet werden.
 
 Die Einstellung [!UICONTROL Enable Tracking] ist getrennt von den Tracking-Pixeln [!DNL OpenAI] und Konversionsereignissen.
 
