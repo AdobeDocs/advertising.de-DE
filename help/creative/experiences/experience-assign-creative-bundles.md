@@ -50,7 +50,7 @@ Während Sie [das Erlebnis erstellen](experience-create-targeting.md#ai-editor) 
 
    Es werden nur Bundles des für das Erlebnis relevanten Typs (Standard oder dynamisch) aufgelistet.
 
-1. (Optional) Öffnen Sie die Registerkarte **[!UICONTROL Creative optimisation]**, um die Rotation und Planung [ anzupassen.](experience-optimization-scheduling-targeting.md)
+1. (Optional) Öffnen Sie die Registerkarte **[!UICONTROL Creative optimisation]**, um die Rotation und Planung [&#x200B; anzupassen.](experience-optimization-scheduling-targeting.md)
 
 1. Klicken Sie im Dialogfeld auf **[!UICONTROL Save]**, um die Arbeitsstruktur zu aktualisieren.
 

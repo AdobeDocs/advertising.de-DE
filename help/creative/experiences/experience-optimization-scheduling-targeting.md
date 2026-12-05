@@ -44,7 +44,7 @@ Sie können diese Einstellungen direkt auf der Arbeitsfläche des KI-gesteuerten
 
 * **[!UICONTROL Algorithmic]:** Zeigt die effektivsten Anzeigenvarianten öfter an, basierend auf einem angegebenen Optimierungsziel, z. B. Clickthrough-Rate oder einem benutzerdefinierten Advertising DSP-Ziel.
 
-* **[!UICONTROL Sequence](KI-gesteuerter Editor) oder [!UICONTROL Sequencing] (manueller Editor):** Zeigt die zugehörigen Kreativ-Bundles in einer bestimmten Reihenfolge mit einer angegebenen Anzahl von Impressionen für jedes Bundle in der Sequenz an. Standardmäßig werden Bundles in der Reihenfolge sortiert, in der sie zum Erlebnis hinzugefügt wurden. Die Anzeigengrößen, die bereitgestellt werden, werden durch den verfügbaren Bestand bestimmt. Das endgültige Bundle kann unbegrenzt bereitstellen (Standard), oder die Sequenz kann zum ersten Bundle zurückkehren.
+* **[!UICONTROL Sequence] (KI-gesteuerter Editor) oder [!UICONTROL Sequencing] (manueller Editor):** Zeigt die zugehörigen Kreativ-Bundles in einer bestimmten Reihenfolge mit einer angegebenen Anzahl von Impressionen für jedes Bundle in der Sequenz an. Standardmäßig werden Bundles in der Reihenfolge sortiert, in der sie zum Erlebnis hinzugefügt wurden. Die Anzeigengrößen, die bereitgestellt werden, werden durch den verfügbaren Bestand bestimmt. Das endgültige Bundle kann unbegrenzt bereitstellen (Standard), oder die Sequenz kann zum ersten Bundle zurückkehren.
 
   Beispielsweise könnte eine Sequenz Anzeigenvarianten von Bundle 1 für drei Impressionen, Bundle 2 für eine Impression und Bundle 3 für zwei Impressionen bereitstellen und dann wiederholen. Ohne Schleife dient Bundle 3 weiterhin auf unbestimmte Zeit.
 
