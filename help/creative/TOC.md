@@ -3,9 +3,9 @@ role: User
 user-guide-title: Handbuch zu Advertising Creative
 user-guide-description: Erfahren Sie mehr über die wichtigsten Funktionen, Aufgaben, Einstellungen und andere Ressourcen, die für die Verwendung von Advertising Creative erforderlich sind.
 breadcrumb-title: Handbuch zu Creative
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -16,8 +16,8 @@ ht-degree: 4%
   + [Über Adobe Advertising Creative](/help/creative/introduction/creative-about.md)
   + [Anpassen von Datenansichten](/help/creative/introduction/customize-data-views.md)
   + [Workflows für dynamische Anzeigen](/help/creative/introduction/workflow-dynamic-ads.md)
-  + [Unterstützung für den Datenschutz von Privatkund*innen](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=de){target="_blank"}
-  + [Richtlinien und Richtlinien](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=de){target="_blank"}
+  + [Unterstützung für den Datenschutz von Privatkund*innen](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
+  + [Richtlinien und Richtlinien](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
 + Creative Studio {#creative-studio}
   + [Über Creative Studio](/help/creative/creative-studio/creative-studio-about.md)
   + [C2PA-Metadaten in [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [Verwalten von kreativen Bundles](/help/creative/creative-libraries/bundle-manage.md)
 + Anzeigen-Erlebnisse {#creative-experiences}
   + [Über Erlebnisse in Advertising Creative](/help/creative/experiences/experience-about.md)
+  + [Leistungsbasierte Empfehlungen für Standardanzeigen](/help/creative/experiences/experience-performance-based-recommendations.md)
   + Erlebnisse beim Targeting {#experience-targeted}
     + [Das Layout des Entscheidungsbaums](/help/creative/experiences/experience-decision-tree.md)
     + [Erstellen eines Erlebnisses mit Targeting](/help/creative/experiences/experience-create-targeting.md)
@@ -81,7 +82,7 @@ ht-degree: 4%
   + [Anpassen der Transkodierungsoptionen für ein Video- und Erlebnis-Tag](/help/creative/experiences/experience-tag-video-transcoding.md)
   + [Exportieren und Implementieren eines Anzeigen-Erlebnis-Tags für ein Live-Erlebnis](/help/creative/experiences/experience-tag-export.md)
   + [Freigeben einer Demo-URL für ein Erlebnis](/help/creative/experiences/experience-share-demo-url.md)
-  + [Herunterladen von Daten aus der [!UICONTROL Experiences]](/help/creative/experiences/experience-download-view.md)
+  + [Daten aus der Ansicht [!UICONTROL Experiences] herunterladen](/help/creative/experiences/experience-download-view.md)
   + [Umbenennen eines Anzeigen-Tags](/help/creative/experiences/experience-tag-rename.md)
   + [Anzeigen des Änderungsprotokolls für ein Erlebnis](/help/creative/experiences/experience-view-change-log.md)
   + [Erlebnis löschen](/help/creative/experiences/experience-delete.md)
@@ -102,4 +103,4 @@ ht-degree: 4%
 + [Retargeting von Pixeln](/help/creative/pixels/retargeting-pixel-manage.md)
 + [Verfügbare Makros zum Tracking von URLs](/help/creative/creative-macros.md)
 + [Hilfe erhalten](/help/creative/get-help.md)
-+ [Versionshinweise zu Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=de){target="_blank"}
++ [Versionshinweise zu Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html){target="_blank"}

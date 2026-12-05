@@ -19,22 +19,22 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '272'
+source-wordcount: '279'
 ht-degree: 0%
 ---
 # Zuweisen von Kreativen zu einem Anzeigen-Tag für Erlebnisse ohne Targeting
 
-*Erlebnisse ohne Targeting mit Entscheidungsbäumen*
+*Erlebnisse ohne ausschließliches Targeting mit Entscheidungsbäumen*
 
 Sie können einem für ein Erlebnis verwendeten Anzeigen-Tag Kreative in den entsprechenden Kreativgrößen zuweisen. Sie können Kreative aus der in den Erlebniseinstellungen angegebenen Kreativbibliothek verwenden. Für Standard-Werbeerlebnisse können Sie nur Standard-Kreative zuweisen. Für dynamische Werbeerlebnisse können Sie nur dynamische Kreative zuweisen.<!-- Clarify what this does. It adds the image to the experience, but how does optimization work with multiple ad tags? -->
 
-Sie können später [Tracking-URLs anpassen](experience-tracking-urls-no-targeting.md) und [Kreative Optimierung und Planung anpassen](experience-optimization-scheduling-no-targeting.md) für die Kreativen anpassen, die für das Anzeigen-Tag verwendet werden.
+Sie können später die Tracking-URLs [anpassen](experience-tracking-urls-no-targeting.md) und [die kreative Optimierung und Planung](experience-optimization-scheduling-no-targeting.md) für die Kreativen anpassen, die für das Anzeigen-Tag verwendet werden.
 
 >[!NOTE]
 >
->Für Erlebnisse mit Entscheidungsbaum-Targeting weisen Sie dem Erlebnis innerhalb des Entscheidungsbaums Kreative zu. [!DNL Creative] erstellt automatisch ein Tag für jede anwendbare Kreativgröße.
+>Für Erlebnisse mit Entscheidungsbaum-Targeting weisen Sie dem Erlebnis innerhalb der Entscheidungsstruktur Kreative zu[!DNL Creative] erstellt automatisch ein Tag für jede anwendbare Kreativgröße.
 
 1. Klicken Sie im Hauptmenü auf **[!UICONTROL Creative]** > **[!UICONTROL Experiences]**.
 
@@ -46,7 +46,7 @@ Sie können später [Tracking-URLs anpassen](experience-tracking-urls-no-targeti
 
 1. Halten Sie den Cursor über die Zeile für das entsprechende Anzeigen-Tag und klicken Sie auf **[!UICONTROL + Add Creatives]**. <!-- Tag Manager has only a list view, but no card view, as of 2/2. -->
 
-1. Aktivieren Sie die Kontrollkästchen neben den einzelnen hinzuzufügenden Kreativen.
+1. Aktivieren Sie das Kontrollkästchen neben den einzelnen hinzuzufügenden Kreativen in Select.
 
    Es werden nur Kreative des entsprechenden Kreativtyps für das Erlebnis (Standard oder dynamisch) aufgelistet.
 
@@ -57,8 +57,9 @@ Sie können später [Tracking-URLs anpassen](experience-tracking-urls-no-targeti
 1. (Optional) [Passen Sie die kreative Optimierung und Planung für die Kreativen an](experience-optimization-scheduling-no-targeting.md).
 
 >[!MORELIKETHIS]
+>* [Aus Empfehlungen generierte Anzeigen speichern und zuweisen](experience-performance-based-recommendations.md#save-nontargeted)
 >* [Manuelles Erstellen eines Anzeigen-Tags für eine entsprechende Kreativgröße](experience-tag-create-manually.md)
->* [Passen Sie die Tracking-URLs für die Kreativen &#x200B;](experience-tracking-urls-no-targeting.md).
->* [Passen Sie die kreative Optimierung und Planung für die Kreativen an](experience-optimization-scheduling-no-targeting.md)
->* [Anpassen der Transkodierungsoptionen für ein Video- und Erlebnis-Tag](experience-tag-video-transcoding.md)
+>* [Tracking-URLs für Kreative anpassen](experience-tracking-urls-no-targeting.md).
+>* [Kreative Optimierung und Planung für die Kreativen anpassen](experience-optimization-scheduling-no-targeting.md)
+>* [Anpassen der Transkodierungsoptionen für ein Video-Anzeigenerlebnis-Tag](experience-tag-video-transcoding.md)
 >* [Exportieren und Implementieren eines Anzeigen-Erlebnis-Tags für ein Live-Erlebnis](experience-tag-export.md)
