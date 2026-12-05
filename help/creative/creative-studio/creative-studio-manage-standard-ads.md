@@ -11,18 +11,20 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
-# Verwalten von Standardanzeigen in [!UICONTROL Creative Studio]
+# Standardanzeigen in [!UICONTROL Creative Studio] verwalten
 
-Die Registerkarte **[!UICONTROL Creatives]** in [!UICONTROL Creative Studio] ist Ihre Bibliothek mit standardmäßigen Display-Anzeigen, die aus Vorlagen generiert wurden. Von hier aus können Sie Anzeigen mit dem [!UICONTROL Ad Variations Generator] erstellen, gespeicherte Anzeigen bearbeiten, neue Varianten aus einer vorhandenen Anzeige generieren, das Änderungsprotokoll anzeigen, duplizieren, herunterladen und löschen.
+Die Registerkarte **[!UICONTROL Creatives]** in [!UICONTROL Creative Studio] ist Ihre Bibliothek mit Standardanzeigenanzeigen, die aus Vorlagen generiert wurden. Von hier aus können Sie Anzeigen mit dem [!UICONTROL Ad Variations Generator] erstellen, gespeicherte Anzeigen bearbeiten, neue Varianten aus einer vorhandenen Anzeige generieren, das Änderungsprotokoll anzeigen, duplizieren, herunterladen und löschen.
+
+Die folgenden Workflows verwenden Ihre Chat-Anfragen zum Generieren von Anzeigeninhalten. Informationen zum Generieren von Varianten basierend auf leistungsbasierten Ad-Element-Empfehlungen, die einen anderen Workflow verwenden, finden Sie unter [Leistungsbasierte Empfehlungen für Standardanzeigen](/help/creative/experiences/experience-performance-based-recommendations.md).
 
 ## Standardanzeigen erstellen {#create-standard-ads}
 
-Verwenden Sie die [!UICONTROL Ad Variations Generator], um Anzeigeninhalte aus einer Vorlage zu generieren. Der KI-Assistent generiert und verfeinert Überschriften, CTAs, Bilder, Farben und mehr und kann in einer einzigen Sitzung neue Größenvarianten erstellen.
+Verwenden Sie [!UICONTROL Ad Variations Generator], um Anzeigeninhalte aus einer Vorlage zu generieren. Der KI-Assistent generiert und verfeinert Überschriften, CTAs, Bilder, Farben und mehr und kann in einer einzigen Sitzung neue Größenvarianten erstellen.
 
 >[!NOTE]
 >
@@ -34,31 +36,31 @@ In Ihrer Vorlagenbibliothek muss mindestens eine Anzeige und Vorlage vorhanden s
 
 ### Standardanzeigen generieren
 
-1. Öffnen Sie die [!UICONTROL Ad Variations Generator] auf eine der folgenden Arten:
+1. Öffnen Sie [!UICONTROL Ad Variations Generator] auf eine der folgenden Arten:
 
    * **Auf der Registerkarte [!UICONTROL Creatives]:**
 
      1. Klicken Sie im Hauptmenü auf **[!UICONTROL Creative Studio]**.
 
-     1. Klicken Sie auf der Registerkarte **[!UICONTROL Creatives]** auf **[!UICONTROL Generate]** auf der Karte Schnellaktion **[!UICONTROL Generate standard ads from templates]** .
+     1. Klicken Sie auf der Registerkarte **[!UICONTROL Creatives]** auf **[!UICONTROL Generate]** auf der Karte **[!UICONTROL Generate standard ads from templates]** „Schnellaktion“.
 
      1. Klicken Sie im Dialogfeld zur Vorlagenauswahl auf eine Vorlage, um sie auszuwählen, und klicken Sie dann auf **[!UICONTROL Use this template]**.
 
-   * (Nur Anzeigen anzeigen) **Auf der Registerkarte &quot;[!UICONTROL Templates]&quot;:**
+   * (Nur Anzeigen anzeigen) **Auf der Registerkarte [!UICONTROL Templates]:**
 
      1. Klicken Sie im Hauptmenü auf **[!UICONTROL Creative Studio]**.
 
-     1. Klicken Sie auf die Registerkarte **[!UICONTROL Templates]** .
+     1. Klicken Sie auf die Registerkarte **[!UICONTROL Templates]**.
 
      1. Halten Sie den Cursor über eine Vorlagenkarte und klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Generate ad variations]**.
 
-   Die [!UICONTROL Ad Variations Generator] wird geöffnet. Auf der Arbeitsfläche wird der Abschnitt **[!UICONTROL Template Sizes]** mit den verfügbaren Anzeigenformaten der Vorlage und ein **[!UICONTROL Ad Concepts]** Abschnitt mit den generierten Inhalten angezeigt.
+   [!UICONTROL Ad Variations Generator] wird geöffnet. Auf der Arbeitsfläche wird der Abschnitt **[!UICONTROL Template Sizes]** mit den verfügbaren Anzeigenformaten der Vorlage und ein Abschnitt **[!UICONTROL Ad Concepts]** angezeigt, in dem generierte Inhalte angezeigt werden.
 
-1. (Optional) Um ein Markenprofil auf die Anzeigen anzuwenden, wählen Sie ein **[!UICONTROL Brand Profile]** in der Symbolleiste der Arbeitsfläche aus.
+1. (Optional) Um ein Markenprofil auf die Anzeigen anzuwenden, wählen Sie in der Symbolleiste der Arbeitsfläche einen **[!UICONTROL Brand Profile]** aus.
 
    Der KI-Assistent verwendet beim Generieren von Inhalten das Logo Ihrer Marke, die Farbpalette, die Sprachrichtlinien, Bildstandards und Kanalrichtlinien.
 
-1. Erstellen Sie Anzeigenvarianten mit dem [!UICONTROL AI Assistant]:
+1. Anzeigenvarianten mit [!UICONTROL AI Assistant] erstellen:
 
    1. Geben Sie im Feld **[!UICONTROL Ask AI to generate ad variations…]** eine Anfrage ein und drücken Sie **[!UICONTROL Enter]**, oder klicken Sie auf eine der angezeigten Eingabeaufforderungen:
 
@@ -66,7 +68,7 @@ In Ihrer Vorlagenbibliothek muss mindestens eine Anzeige und Vorlage vorhanden s
       * **[!UICONTROL Generate 3 versions of this ad that will help with performance]**
       * **[!UICONTROL Create a new size template]**
 
-      Die KI generiert Ergebnisse auf der Arbeitsfläche und organisiert sie in *Konzepte* die jeweils eine eigene Inhaltsvariante darstellen. Der Konzeptzähler im **[!UICONTROL Ad Concepts]** Abschnitt verfolgt, wie viele Konzepte vorhanden sind (z. B. **(2/10)**. Pro Sitzung sind bis zu 10 Konzepte zulässig.
+      Die KI generiert Ergebnisse auf der Arbeitsfläche und organisiert sie in *Konzepte*, die jeweils eine eigene Inhaltsvariante darstellen. Der Konzeptzähler im Abschnitt **[!UICONTROL Ad Concepts]** verfolgt, wie viele Konzepte vorhanden sind (z. B. **(2/10)**). Pro Sitzung sind bis zu 10 Konzepte zulässig.
 
    1. Fahren Sie mit der Verfeinerung fort, indem Sie Folgenachrichten senden. Beispiele:
 
@@ -78,47 +80,47 @@ In Ihrer Vorlagenbibliothek muss mindestens eine Anzeige und Vorlage vorhanden s
 
       >[!NOTE]
       >
-      >Der KI-Assistent kann Text generieren und ändern (Überschriften, Unterüberschriften, CTAs, Textkörper), Hintergrundbilder austauschen, Markenfarben anwenden, Logo-Versionen wechseln und neue Größenvorlagen erstellen. Die Vorlagenstruktur kann nicht geändert werden: Elementpositionen, Layout, Abstand, Abstand, Schriftfamilie, Schriftgröße oder Rahmen. Nehmen Sie vor Beginn der Sitzung strukturelle Änderungen im Vorlageneditor vor. Siehe [Bearbeiten einer Vorlage](creative-studio-manage-templates.md#edit-template).
+      >Der KI-Assistent kann Text generieren und ändern (Überschriften, Unterüberschriften, CTAs, Textkörper), Hintergrundbilder austauschen, Markenfarben anwenden, Logo-Versionen wechseln und neue Größenvorlagen erstellen. Die Vorlagenstruktur kann nicht geändert werden: Elementpositionen, Layout, Abstand, Abstand, Schriftfamilie, Schriftgröße oder Rahmen. Nehmen Sie vor Beginn der Sitzung strukturelle Änderungen im Vorlageneditor vor. Siehe [Vorlage bearbeiten](creative-studio-manage-templates.md#edit-template).
 
-   1. (Optional) Um einen visuellen Verweis in eine Anfrage aufzunehmen, klicken Sie auf die Schaltfläche &quot;**[!UICONTROL +]**&quot; im Chat-Eingabebereich. Im Dialogfeld **[!UICONTROL Select from Asset Library]** :
+   1. (Optional) Um einen visuellen Verweis in eine Anfrage aufzunehmen, klicken Sie auf die Schaltfläche **[!UICONTROL +]** im Chat-Eingabebereich. Im Dialogfeld **[!UICONTROL Select from Asset Library]**:
 
       * Um ein Asset in Ihrer Asset-Bibliothek zu verwenden, klicken Sie auf das Asset und dann auf **[!UICONTROL Add to chat]**. Senden Sie die Nachricht, um das Asset als Kontext einzuschließen.
 
-      * Um ein oder mehrere Assets hochzuladen, klicken Sie auf **[!UICONTROL Upload Assets]** und wählen Sie die Dateien auf Ihrem Gerät oder Netzwerk aus.
+      * Um mindestens ein Asset hochzuladen, klicken Sie auf **[!UICONTROL Upload Assets]** und wählen Sie die Dateien auf Ihrem Gerät oder Netzwerk aus.
 
 1. (Optional) Verwenden Sie die Symbolleiste der Arbeitsfläche, um die generierten Anzeigen zu überprüfen:
 
-   * **[!UICONTROL Brand]:** Wählen Sie das auf die Sitzung angewendete Markenprofil aus oder ändern Sie es.
-   * **[!UICONTROL Zoom in]**/**[!UICONTROL Zoom out]:** Passen Sie den Zoom-Faktor der Arbeitsfläche an.
-   * **[!UICONTROL Fit to screen]:** Die Ansicht zurücksetzen, um alle Größen anzuzeigen.
-   * **[!UICONTROL Replay animations]:** Animationen von Vorlagen wiedergeben.
+   * **[!UICONTROL Brand]:** Select oder ändern Sie das auf die Sitzung angewendete Markenprofil.
+   * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** Passen Sie den Zoomfaktor der Arbeitsfläche an.
+   * **[!UICONTROL Fit to screen]:** Ansicht zurücksetzen, um alle Größen anzuzeigen.
+   * **[!UICONTROL Replay animations]:** Animationen der Wiederholungsvorlage.
 
-   Wenn die KI eine neue Größe erstellt, werden auf der neuen Größenkarte die Steuerelemente **[!UICONTROL Adjust]**, **[!UICONTROL Keep]** und Löschen angezeigt. Klicken Sie auf **[!UICONTROL Keep]**, um die Größe unverändert zu übernehmen, klicken Sie auf **[!UICONTROL Adjust]**, um die Vorlage im Anzeigeeditor zu öffnen, wo Sie strukturelle Änderungen vornehmen können, und klicken Sie dann auf **[!UICONTROL Update Ad Format]**, um sie zu speichern, oder klicken Sie auf das Löschsymbol, um die neue Größe zu entfernen.
+   Wenn die KI eine neue Größe erstellt, werden die Steuerelemente **[!UICONTROL Adjust]**, **[!UICONTROL Keep]** und Löschen auf der neuen Größenkarte angezeigt. Klicken Sie auf **[!UICONTROL Keep]**, um die Größe unverändert zu übernehmen, klicken Sie auf **[!UICONTROL Adjust]**, um die Vorlage im Anzeigeeditor zu öffnen, wo Sie strukturelle Änderungen vornehmen können, und klicken Sie dann auf **[!UICONTROL Update Ad Format]**, um sie zu speichern, oder klicken Sie auf das Löschsymbol, um die neue Größe zu entfernen.
 
 1. (Optional) Verwalten von Konzepten und Varianten:
 
-   * Um ein Konzept zu verwalten, halten Sie den Cursor über die Konzeptbeschriftung (z. B. **[!UICONTROL Concept 3]**), klicken Sie auf **[!UICONTROL ...]** und wählen Sie dann eine Option aus:
+   * Um ein Konzept zu verwalten, halten Sie den Cursor über dem Konzept-Titel (z. B. **[!UICONTROL Concept 3]**) und klicken Sie auf **[!UICONTROL ...]**. Wählen Sie dann eine Option aus:
 
-     * **[!UICONTROL Add to chat]:** Verweist auf das Konzept in der nächsten Eingabeaufforderung.
+     * **[!UICONTROL Add to chat]:** verweist auf das Konzept in Ihrer nächsten Eingabeaufforderung.
      * **[!UICONTROL Delete]:** Entfernt das Konzept.
 
-   * Um eine einzelne Variante zu verwalten, halten Sie den Cursor über die Variantenkarte und klicken Sie auf **[!UICONTROL ...]** und wählen Sie dann eine Option aus:
+   * Um eine einzelne Variante zu verwalten, halten Sie den Cursor über die Variantenkarte und klicken Sie auf **[!UICONTROL ...]**. Wählen Sie dann eine Option aus:
 
-     * **[!UICONTROL Add to Chat]:** Verweist auf die Variante in Ihrer nächsten Eingabeaufforderung. Sie können auch direkt auf den Kartenhauptteil der Variante klicken, um die Erwähnung umzuschalten.
-     * **[!UICONTROL Edit Data]:** Öffnet ein Dialogfeld, in dem Sie die **[!UICONTROL Name]** und die Clickthrough-URL für jedes in der Vorlage definierte Clicktag aktualisieren können. Zum Anwenden auf **[!UICONTROL Save]** klicken.
+     * **[!UICONTROL Add to Chat]:** verweist auf die Variante in Ihrer nächsten Eingabeaufforderung. Sie können auch direkt auf den Kartenhauptteil der Variante klicken, um die Erwähnung umzuschalten.
+     * **[!UICONTROL Edit Data]:** Öffnet ein Dialogfeld, in dem Sie die Variante **[!UICONTROL Name]** und die Clickthrough-URL für jedes in der Vorlage definierte Clicktag aktualisieren können. Zum Anwenden auf **[!UICONTROL Save]** klicken.
      * **[!UICONTROL Delete]:** Entfernt die Variante.
 
-1. Wenn Sie mit den generierten Konzepten zufrieden sind, klicken Sie in der Kopfzeile auf **[!UICONTROL Save Standard Ads]** .
+1. Wenn Sie mit den generierten Konzepten zufrieden sind, klicken Sie auf **[!UICONTROL Save Standard Ads]** in der Kopfzeile.
 
    Die Schaltfläche wird deaktiviert, bis mindestens ein Konzept vorhanden ist.
 
 1. Geben Sie im Dialogfeld **[!UICONTROL Save Standard Ads]** die folgenden Einstellungen an und klicken Sie dann auf **[!UICONTROL Save Standard Ads]**.
 
-   **[!UICONTROL Advertiser]:** (erforderlich) Der Werbetreibende, unter dem die Kreativen gespeichert werden sollen.
+   **[!UICONTROL Advertiser]:** (erforderlich) Der Advertiser, unter dem die Kreativen gespeichert werden sollen.
 
-   **[!UICONTROL Creative Library]:** (Erforderlich) Die Kreativbibliothek zum Speichern der Kreativen. Die Bibliotheksauswahl wird aktiviert, nachdem Sie einen Advertiser ausgewählt haben.
+   **[!UICONTROL Creative Library]:** (Erforderlich) Die Kreativbibliothek zum Speichern der Kreativen unter. Die Bibliotheksauswahl wird aktiviert, nachdem Sie einen Advertiser ausgewählt haben.
 
-   **[!UICONTROL Attach to Bundles]:** (Optional) Wenn diese Option aktiviert ist, werden die gespeicherten Kreativen an ein oder mehrere Bundles angehängt. Wählen Sie für jede Anzeigenvariante ein Bundle aus oder geben Sie einen neuen Bundle-Namen ein.
+   **[!UICONTROL Attach to Bundles]:** (Optional) Nach der Aktivierung werden die gespeicherten Kreativen an ein oder mehrere Bundles angehängt. Wählen Sie für jede Anzeigenvariante ein Bundle aus oder geben Sie einen neuen Bundle-Namen ein.
 
    **\[Einstellungen für jede Anzeige\]:** Für jede Anzeigenvariante können Sie die **[!UICONTROL Name],** **[!UICONTROL Language],** und **[!UICONTROL click URL]anzeigen und optional ändern.**
 
@@ -130,32 +132,32 @@ In Ihrer Vorlagenbibliothek muss mindestens eine Anzeige und Vorlage vorhanden s
 
    Ein Vollbild-Editor wird mit einer Live-Anzeigenvorschau auf der linken Seite und einem Einstellungsbedienfeld auf der rechten Seite geöffnet.
 
-1. Bearbeiten Sie die Anzeigeneinstellungen über die Registerkarten **[!UICONTROL Details]** und **[!UICONTROL Attributes]** :
+1. Bearbeiten Sie die Anzeigeneinstellungen mithilfe der Registerkarten **[!UICONTROL Details]** und **[!UICONTROL Attributes]**:
 
    Registerkarte **[!UICONTROL Details]**:
 
-   * **[!UICONTROL Creative Name]:** (Erforderlich) Der Anzeigename für den Kreativen.
+   * **[!UICONTROL Creative Name]:** (erforderlich) Der Anzeigename für den Kreativen.
    * **[!UICONTROL Language]:** (Erforderlich) Die Sprache des Anzeigeninhalts.
-   * **[!UICONTROL Creative Size]:** (Schreibgeschützt) Die Dimensionen der Anzeige.
-   * **Auf Tags klicken** Wenn die Vorlage Klick-Tags definiert, wird jedes Klick-Tag als erforderliches Feld mit der Bezeichnung „Tag“ angezeigt. Geben Sie die Clickthrough-Ziel-URL für jedes Tag ein.
-   * **[!UICONTROL Label]:** (Optional) Beschriftungen für die Organisation von Kreativen. Wählen Sie vorhandene Beschriftungen aus, oder geben Sie einen neuen Tag ein und klicken Sie auf **[!UICONTROL Add tag].**
+   * **[!UICONTROL Creative Size]:** (Schreibgeschützt) Die Anzeigendimensionen.
+   * **Tags klicken:** Wenn die Vorlage Klick-Tags definiert, wird jedes Klick-Tag als erforderliches Feld mit der Bezeichnung „Tag“ angezeigt. Geben Sie die Clickthrough-Ziel-URL für jedes Tag ein.
+   * **[!UICONTROL Label]:** (Optional) Beschriftungen für das Organisieren von Kreativen. Bestehende Kennzeichnungen Select, oder geben Sie einen neuen Tag ein und klicken Sie auf **[!UICONTROL Add tag].**
 
    Registerkarte **[!UICONTROL Attributes]**:
 
    Die Live-Vorschau wird bei der Bearbeitung in Echtzeit aktualisiert. Die Registerkarte **[!UICONTROL Attributes]** ist nicht verfügbar, während die Vorschau geladen wird.
 
    * **Textattribute:** Geben Sie den Textwert für jede bearbeitbare Textebene ein, die in der Vorlage definiert ist.
-   * **Bildattribute:** Zeigt eine Miniaturansicht des aktuellen Bildes an. Klicken Sie auf **[!UICONTROL Replace Image]** , um einen Ersatz (PNG, JPEG, GIF, WebP oder SVG) hochzuladen.
+   * **Bildattribute:** Zeigt eine Miniaturansicht des aktuellen Bildes an. Klicken Sie auf **[!UICONTROL Replace Image]**, um eine Ersetzung (PNG, JPEG, GIF, WebP oder SVG) hochzuladen.
 
 1. Klicken Sie auf **[!UICONTROL Update Creative]**.
 
 ## Erstellen von Anzeigenvarianten für ein flexibles HTML5-Kreativprojekt {#generate-ad-variations}
 
-Die **[!UICONTROL Generate Variations]** Aktion steht nur flexiblen HTML5-Kreativen zur Verfügung. Sie ist deaktiviert, wenn der Kreative nicht über die interne Referenz der übergeordneten Anzeigenvorlage verfügt, die vom Generator benötigt wird, oder wenn eine andere Anfrage zur Variantengenerierung gestartet wird. Der Verweis auf die übergeordnete Anzeigenvorlage ist keine Einstellung, die Sie bearbeiten können.
+Die Aktion **[!UICONTROL Generate Variations]** ist nur für flexible HTML5-Kreative verfügbar. Sie ist deaktiviert, wenn der Kreative nicht über die interne Referenz der übergeordneten Anzeigenvorlage verfügt, die vom Generator benötigt wird, oder wenn eine andere Anfrage zur Variantengenerierung gestartet wird. Der Verweis auf die übergeordnete Anzeigenvorlage ist keine Einstellung, die Sie bearbeiten können.
 
 >[!NOTE]
 >
->Sie können auch Varianten von geeigneten flexiblen HTML5-Kreativen aus [!UICONTROL Creative Libraries] generieren. Beide Einstiegspunkte öffnen denselben [!UICONTROL Ad Variations Generator]. Siehe [Generieren von Varianten flexibler HTML5-](/help/creative/creative-libraries/creative-generate-variations.md)&quot; für die anderen Einstiegspunkt- und Verfügbarkeitsanforderungen.
+>Sie können auch Varianten von geeigneten flexiblen HTML5-Kreativen aus [!UICONTROL Creative Libraries] generieren. Beide Einstiegspunkte öffnen dasselbe [!UICONTROL Ad Variations Generator]. Siehe &quot;[Generieren von Varianten flexibler HTML5-Kreativer](/help/creative/creative-libraries/creative-generate-variations.md)&quot; für die anderen Einstiegspunkt- und Verfügbarkeitsanforderungen.
 
 1. Klicken Sie im Hauptmenü auf **[!UICONTROL Creative Studio]**.
 
@@ -163,7 +165,7 @@ Die **[!UICONTROL Generate Variations]** Aktion steht nur flexiblen HTML5-Kreati
 
    Die [!UICONTROL Ad Variations Generator] wird geöffnet, wobei die ausgewählte Anzeige vorgeladen ist.
 
-1. Verwenden Sie die KI-Chat-Oberfläche, um zusätzliche Varianten zu generieren und zu verfeinern. Siehe &quot;[&#x200B; von Standardanzeigen](#create-standard-ads) für den vollständigen Workflow.
+1. Verwenden Sie die KI-Chat-Oberfläche, um zusätzliche Varianten zu generieren und zu verfeinern. Siehe &quot;[Standardanzeigen erstellen](#create-standard-ads)&quot; für den vollständigen Workflow.
 
 ## Duplizieren einer Standardanzeige {#duplicate-standard-ad}
 
@@ -201,12 +203,12 @@ Duplizieren Sie eine Standardanzeige, um eine neue Kreative mit denselben Einste
 
 1. Halten Sie auf der Registerkarte **[!UICONTROL Creatives]** den Cursor über die Kreativkarte und klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Delete]**.
 
-1. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Delete]**.
+1. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Delete]**.
 
 >[!MORELIKETHIS]
 >
 >* [Über Creative Studio in Advertising Creative](creative-studio-about.md)
->* [Verwalten von dynamischen Kreativen in Creative Studio](creative-studio-manage-dynamic-ads.md)
->* [Verwalten von Vorlagen in Creative Studio](creative-studio-manage-templates.md)
->* [Verwalten von Markenprofilen in Advertising Creative](/help/creative/brands/brand-manage.md)
+>* [Dynamische Kreative in Creative Studio verwalten](creative-studio-manage-dynamic-ads.md)
+>* [Vorlagen in Creative Studio verwalten](creative-studio-manage-templates.md)
+>* [Markenprofile in Advertising Creative verwalten](/help/creative/brands/brand-manage.md)
 >* [C2PA-Metadaten in [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)
