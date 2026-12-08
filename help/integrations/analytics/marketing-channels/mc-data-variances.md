@@ -27,33 +27,33 @@ topic_v2:
     internal-label: Data and analytics
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 56eaf612b54359ef000577c2e0744d5a94d96345
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 # Warum Kanaldaten zwischen Adobe Advertising und [!DNL Marketing Channels] variieren können
 
-*Werbetreibende mit einer Adobe Advertising-Adobe Analytics-Integration*
+*Nur Werbetreibende mit einer Adobe Advertising-Adobe Analytics-Integration*
 
-Eine häufige Frage von Benutzenden, die mehr über die Integration der Adobe Advertising- und [!DNL Marketing Channels]-Datensätze erfahren, lautet: „Was verursacht die Datenabweichung zwischen der AMO-ID und der [!DNL Marketing Channels]?“ Oder, manchmal, „Warum sind die Daten beschädigt? Ich brauche alle Metriken, die in allen Berichten übereinstimmen.“ Glücklicherweise zeigen Diskrepanzen nicht an, dass die Daten „beschädigt“ sind, und Diskrepanzen werden erwartet und sogar gewünscht. Sehen wir uns an, warum die Integration so konzipiert wurde.
+Es werden Unterschiede zwischen den Datensätzen erwartet, die nicht unbedingt auf ein Datenproblem hindeuten.
 
 Die beiden Datensätze haben unterschiedliche primäre Anwendungsfälle:
 
 * [!DNL Marketing Channels]: Der primäre Anwendungsfall für [!DNL Marketing Channels] besteht darin, Daten über mehrere Kanäle hinweg mit einem gemeinsamen Attributionsmodell zu vergleichen. Analysten können die Dimension [!UICONTROL Marketing Channel] verwenden, um mehr Einblicke in die Interaktion zwischen Kanälen zu erhalten. Diese insight kann Entscheidungen auf Makroebene über Investitionen in die einzelnen Kanäle anregen und zu Einblicken in die Interaktion der Besucher der einzelnen Kanäle mit der Website führen.
 
-  Die Dimension [!DNL Analytics] [!UICONTROL Marketing Channel] ist daher so konfiguriert, dass alle Kanäle erfasst und verfolgt werden. [!DNL Marketing Channels] kann auch so konfiguriert werden, dass die Viewthroughs und Clickthroughs von Advertising DSP erfasst werden, und zwar in Bezug auf die anderen Marketing-Kanäle.
+  Die Dimension [!DNL Analytics] [!UICONTROL Marketing Channel] ist daher so konfiguriert, dass sie alle Kanäle erfasst und verfolgt. [!DNL Marketing Channels] kann auch so konfiguriert werden, dass die Viewthroughs und Clickthroughs von Advertising DSP erfasst werden, und zwar in Bezug auf die anderen Marketing-Kanäle.
 
-* Adobe Advertising-AMO-ID: Der Hauptanwendungsfall der Adobe Advertising-AMO-ID-Daten ist die Einspeisung der erweiterten [!DNL Adobe AI] Angebotsalgorithmen. Die Algorithmen treffen automatisch tausende von Bid-Entscheidungen auf Mikroebene, die täglich getroffen werden, um die Werbeausgaben zu maximieren und die Ziele der [!DNL DSP] Kampagne oder des [!DNL Search, Social, & Commerce] Portfolios zu erreichen. Je mehr Konversionsdaten die Algorithmen mit Kampagnen verbinden können, desto besser können die Algorithmen diese Angebotsentscheidungen treffen.
+* Adobe Advertising-AMO-ID: Der primäre Anwendungsfall der Adobe Advertising-AMO-ID-Daten besteht darin, die erweiterten [!DNL Adobe AI]-gestützten Angebotsalgorithmen zu befüllen. Die Algorithmen treffen automatisch Tausende von Angebotsentscheidungen auf Mikroebene, die täglich getroffen werden, um die Werbeausgaben zu maximieren und die Ziele der [!DNL DSP]-Kampagne oder des [!DNL Search, Social, & Commerce]-Portfolios zu erreichen. Je mehr Konversionsdaten die Algorithmen mit Kampagnen verbinden können, desto besser können die Algorithmen diese Angebotsentscheidungen treffen.
 
-  Um diese Daten zu erfassen, übergibt die [!DNL Analytics for Advertising]-Integration rohe AMO-IDs, die als Clickthrough- und View-Through-Trackingcodes in der AMO-ID-Dimension von Adobe Analytics übersetzt werden können. Diese werden entweder als benutzerdefinierte Variable (eVar) oder als reservierte Variable (rVar) gespeichert. Clickthroughs für andere Kanäle sind in der AMO-ID-Dimension nicht festgelegt, sodass die AMO-ID-Dimension den Eintrag aus diesen anderen Kanälen nicht verfolgen kann. Dies hat zur Folge, dass die AMO-ID über [!DNL Marketing Channels] Einstiegspunkte bestehen bleibt.
+  Um diese Daten zu erfassen, übergibt die [!DNL Analytics for Advertising]-Integration unformatierte AMO-IDs, die als Clickthrough- und View-Through-Trackingcodes in der AMO-ID-Dimension von Adobe Analytics übersetzt werden können. Diese wird entweder als benutzerdefinierte Variable (eVar) oder als reservierte Variable (rVar) gespeichert. Clickthroughs für andere Kanäle sind in der AMO-ID-Dimension nicht festgelegt, sodass die AMO-ID-Dimension den Eintrag aus diesen anderen Kanälen nicht verfolgen kann. Dies hat zur Folge, dass die AMO-ID über [!DNL Marketing Channels] Einstiegspunkte bestehen bleibt.
 
-Weitere Informationen zu möglichen Datenabweichungen zwischen von Adobe Advertising verfolgten Daten und [!DNL Analytics] verfolgten Daten finden Sie unter [Erwartete Datenabweichungen zwischen  [!DNL Analytics]  und Adobe Advertising](../data-variances.md).
+Weitere Informationen zu möglichen Datenabweichungen zwischen von Adobe Advertising verfolgten Daten und von [!DNL Analytics] verfolgten Daten finden Sie unter &quot;[Erwartete Datenabweichungen zwischen  [!DNL Analytics]  und Adobe Advertising](../data-variances.md)&quot;.
 
 >[!MORELIKETHIS]
 >
->* [Erwartete Datenabweichungen zwischen  [!DNL Analytics]  und Adobe Advertising](/help/integrations/analytics/data-variances.md)
+>* [Erwartete Datenabweichungen zwischen [!DNL Analytics] und Adobe Advertising](/help/integrations/analytics/data-variances.md)
 >* [Grundlagen von [!DNL Analytics Marketing Channels]](mc-overview.md)
->* [Verwenden von Adobe Advertising-IDs zum Erstellen  [!DNL Marketing Channels]  Verarbeitungsregeln](mc-ids.md)
->* [Verwenden [!DNL Analytics Marketing Channels] mit Adobe Advertising-Daten](mc-ac-data.md)
->* [Video: Verwenden von  [!DNL Marketing Channels]  für Berichte in Adobe Advertising](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html?lang=de)
+>* [Verwenden von Adobe Advertising-IDs zum Erstellen [!DNL Marketing Channels] von Verarbeitungsregeln](mc-ids.md)
+>* [Verwenden von  [!DNL Analytics Marketing Channels] mit Adobe Advertising-Daten](mc-ac-data.md)
+>* [Video: Verwendung von [!DNL Marketing Channels] für Adobe Advertising-Berichte](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html?lang=de)
