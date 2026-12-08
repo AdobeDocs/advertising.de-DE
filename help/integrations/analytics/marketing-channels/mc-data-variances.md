@@ -56,4 +56,4 @@ Weitere Informationen zu möglichen Datenabweichungen zwischen von Adobe Adverti
 >* [Grundlagen von [!DNL Analytics Marketing Channels]](mc-overview.md)
 >* [Verwenden von Adobe Advertising-IDs zum Erstellen [!DNL Marketing Channels] von Verarbeitungsregeln](mc-ids.md)
 >* [Verwenden von  [!DNL Analytics Marketing Channels] mit Adobe Advertising-Daten](mc-ac-data.md)
->* [Video: Verwendung von [!DNL Marketing Channels] für Adobe Advertising-Berichte](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html)
+>* [Video: Verwendung von [!DNL Marketing Channels] für Adobe Advertising-Berichte](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html?lang=de)
