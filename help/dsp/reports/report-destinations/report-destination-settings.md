@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -33,43 +33,19 @@ Die für Ziele ohne E-Mail-Berichte erforderlichen Details variieren je nach Zie
 >
 > Sie können Ihre benutzerdefinierten Berichte auch an E-Mail-Empfänger senden, für die kein gespeichertes Berichtsziel erforderlich ist. Sie können in den Berichtseinstellungen E-Mail-Empfänger anstelle gespeicherter Ziele angeben.
 
-## [!UICONTROL S3]
-
-**[!UICONTROL Name]:** Ein Name, der Ihnen bei der Identifizierung des Ziels hilft.
-
-**[!UICONTROL S3 Bucket URL]:** Der vollständige Pfad zum Ordner im [!DNL Amazon Simple Storage Service] (S3)-Bucket, in den der Bericht hochgeladen wird. Beispiel: `s3://dsp_account/reports`
-
-**[!UICONTROL Access Key ID]:** Die Zugriffsschlüssel-ID für den ([!DNL Amazon S3]) -Bucket (bereitgestellt von [!DNL Amazon]).
-
-**[!UICONTROL Secret Access Key]:** Der geheime Zugriffsschlüssel für den ([!DNL Amazon S3]) -Bucket (bereitgestellt von [!DNL Amazon]).
-
 ## [!UICONTROL FTP]
 
 **[!UICONTROL Name]:** Ein Name, der Ihnen bei der Identifizierung des Ziels hilft.
 
 **[!UICONTROL Server]:** Der Hostname für den Server.
 
-**[!UICONTROL Port]:** Die Port-Nummer, die auf dem Server verwendet werden soll. Der Standardwert lautet *[!UICONTROL 21]*.
+**[!UICONTROL Port]:** Die auf dem Server zu verwendende Port-Nummer. Der Standardwert lautet *[!UICONTROL 21]*.
 
 **[!UICONTROL Username]:** Der Benutzername für die Anmeldung beim Server.
 
 **[!UICONTROL Password]:** Das Kennwort für die Anmeldung beim Server.
 
-**[!UICONTROL Path (Optional)]:** Der Serverpfad, auf den die Dateien hochgeladen werden.
-
-## [!UICONTROL SFTP]
-
-**[!UICONTROL Name]:** Ein Name, der Ihnen bei der Identifizierung des Ziels hilft.
-
-**[!UICONTROL Server]:** Der Hostname für den Server.
-
-**[!UICONTROL Port]:** Die Port-Nummer, die auf dem Server verwendet werden soll. Der Standardwert lautet *[!UICONTROL 21]*.
-
-**[!UICONTROL Username]:** Der Benutzername für die Anmeldung beim Server.
-
-**[!UICONTROL Password]:** Das Kennwort für die Anmeldung beim Server.
-
-**[!UICONTROL Path (Optional)]:** Der Serverpfad, auf den die Dateien hochgeladen werden.
+**[!UICONTROL Path (Optional)]:** Der Serverpfad, in den die Dateien hochgeladen werden.
 
 ## [!UICONTROL FTP SSL]
 
@@ -77,17 +53,41 @@ Die für Ziele ohne E-Mail-Berichte erforderlichen Details variieren je nach Zie
 
 **[!UICONTROL Server]:** Der Hostname für den Server.
 
-**[!UICONTROL Port]:** Die Port-Nummer, die auf dem Server verwendet werden soll. Der Standardwert lautet *[!UICONTROL 21]*.
+**[!UICONTROL Port]:** Die auf dem Server zu verwendende Port-Nummer. Der Standardwert lautet *[!UICONTROL 21]*.
 
 **[!UICONTROL Username]:** Der Benutzername für die Anmeldung beim Server.
 
 **[!UICONTROL Password]:** Das Kennwort für die Anmeldung beim Server.
 
-**[!UICONTROL Path (Optional)]:** Der Serverpfad, auf den die Dateien hochgeladen werden.
+**[!UICONTROL Path (Optional)]:** Der Serverpfad, in den die Dateien hochgeladen werden.
+
+## [!UICONTROL S3]
+
+**[!UICONTROL Name]:** Ein Name, der Ihnen bei der Identifizierung des Ziels hilft.
+
+**[!UICONTROL S3 Bucket URL]:** Der vollständige Pfad zum Ordner auf dem [!DNL Amazon Simple Storage Service] (S3)-Bucket, in den der Bericht hochgeladen wird. Beispiel: `s3://dsp_account/reports`
+
+**[!UICONTROL Access Key ID]:** Die Zugriffsschlüssel-ID für den ([!DNL Amazon S3]) Bucket (bereitgestellt von [!DNL Amazon]).
+
+**[!UICONTROL Secret Access Key]:** Der geheime Zugriffsschlüssel für den ([!DNL Amazon S3]) Bucket (bereitgestellt von [!DNL Amazon]).
+
+## [!UICONTROL SFTP]
+
+**[!UICONTROL Name]:** Ein Name, der Ihnen bei der Identifizierung des Ziels hilft.
+
+**[!UICONTROL Server]:** Der Hostname für den Server.
+
+**[!UICONTROL Port]:** Die auf dem Server zu verwendende Port-Nummer. Der Standardwert lautet *[!UICONTROL 21]*.
+
+**[!UICONTROL Username]:** Der Benutzername für die Anmeldung beim Server.
+
+**[!UICONTROL Password]:** Das Kennwort für die Anmeldung beim Server.
+
+**[!UICONTROL Path (Optional)]:** Der Serverpfad, in den die Dateien hochgeladen werden.
 
 >[!MORELIKETHIS]
 >
 >* [Über Berichtsziele](/help/dsp/reports/report-destinations/report-destination-about.md)
->* [Erstellen eines Berichtsziels](/help/dsp/reports/report-destinations/report-destination-create.md)
->* [Bearbeiten eines [!UICONTROL Report Destination]](/help/dsp/reports/report-destinations/report-destination-edit.md)
->* [Löschen eines Berichtsziels](/help/dsp/reports/report-destinations/report-destination-delete.md)
+>* [Berichtsziel erstellen](/help/dsp/reports/report-destinations/report-destination-create.md)
+>* [Eine [!UICONTROL Report Destination]](/help/dsp/reports/report-destinations/report-destination-edit.md) bearbeiten
+>* [Berichtsziel löschen](/help/dsp/reports/report-destinations/report-destination-delete.md)
