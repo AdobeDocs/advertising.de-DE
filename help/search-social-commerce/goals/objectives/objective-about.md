@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: aadb992d932eb9229dc4f8bc6974413a4dfa8ff2
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 0%
@@ -49,39 +49,39 @@ Für jede Metrik im Ziel haben Sie folgende Möglichkeiten:
 
 * Konfigurieren Sie separate Gewichtungen für Konversionen von Mobilgeräten aus.
 
-* Kennzeichnen Sie die Metrik als [!UICONTROL Goal] Metrik oder [!UICONTROL Assist] Metrik.
+* Kennzeichnen Sie die Metrik als [!UICONTROL Goal]-Metrik oder als [!UICONTROL Assist]-Metrik.
 
 * Wenden Sie Gewichtungsempfehlungen auf die Metriken an.
 
 >[!NOTE]
->* (Suche, Social und Commerce) Sie können ein Ziel mit einem Portfolio verknüpfen, wenn Sie [das Portfolio erstellen](/help/search-social-commerce/manage/portfolios/portfolio-create.md) oder [die Portfolioeinstellungen ändern](/help/search-social-commerce/manage/portfolios/portfolio-edit.md).
+>* (Suche, Social und Commerce) Sie können ein Ziel mit einem Portfolio verknüpfen, wenn Sie [das Portfolio erstellen](/help/search-social-commerce/manage/portfolios/portfolio-create.md) oder später [die Portfolioeinstellungen ändern](/help/search-social-commerce/manage/portfolios/portfolio-edit.md).
 >* (Werbetreibende mit DSP-Konten, die mit Search-, Social- und Commerce-Konten verknüpft sind) In Advertising DSP können Sie ein Ziel als [benutzerdefiniertes Optimierungsziel](/help/dsp/campaign-management/packages/package-settings.md) für ein Paket mit Geschwindigkeit auf Paketebene auswählen.
 >* Sie können dasselbe Ziel für mehrere Search-, Social- und Commerce-Portfolios und/oder mehrere DSP-Pakete verwenden.
->* Die Metriken für die einzelnen Ziele in der [!UICONTROL Objectives] enthalten keine Daten aus DSP.
+>* Die Metriken für die einzelnen Ziele in der Ansicht [!UICONTROL Objectives] enthalten keine Daten aus DSP.
 
 ## Verfügbare Metriken
 
 Sie können eine der folgenden Komponenten in Ihre Ziele einbeziehen:
 
-* Metriken, die Adobe Advertising mithilfe des [Adobe Advertising-Konversionsverfolgungspixels](/help/search-social-commerce/tracking/conversion-tracking-advertising.md) verfolgt.
+* Metriken, die Adobe Advertising mithilfe des [Konversionsverfolgungspixels von Adobe Advertising](/help/search-social-commerce/tracking/conversion-tracking-advertising.md) verfolgt.
 
 * [Vom Advertiser verfolgte Metriken aus Konversions-Feed-Dateien](/help/search-social-commerce/tracking/conversion-tracking-about.md).<!-- Search only, or might DSP-only clients also have these? -->
 
-* (Advertisers mit [!DNL Adobe Analytics for Advertising]) [Konversions- und Site-Interaktionsmetriken wurden aus Adobe Analytics synchronisiert](/help/integrations/analytics/overview.md).
+* (Werbetreibende mit [!DNL Adobe Analytics for Advertising]) [Konversions- und Site-Interaktionsmetriken wurden aus Adobe Analytics synchronisiert](/help/integrations/analytics/analytics-data-in-advertising.md).
 
-  In Search, Social und Commerce [&#128279;](/help/integrations/analytics/analytics-data-in-advertising.md) die folgenden Metriken zur Website-Interaktion automatisch in die Angebotsalgorithmen des Portfolios einbezogen: `timespent_secs_1stvisit`, `timespent_secs_total`, `pageviews_1stvisit`, `pageviews_total` und `bounces`.
+  In Search, Social und Commerce werden die folgenden [Site-Interaktionsmetriken](/help/integrations/analytics/analytics-data-in-advertising.md) automatisch in die Portfolio-Angebotsalgorithmen einbezogen: `timespent_secs_1stvisit`, `timespent_secs_total`, `pageviews_1stvisit`, `pageviews_total` und `bounces`.
 
 * [!DNL Google] Metriken:<!-- Search only, or might DSP-only clients also have these? -->
 
-  * [[!DNL Google Ads]-getrackte Konversionen](/help/search-social-commerce/tracking/google-conversion-data.md) von synchronisierten [!DNL Google Ads].
+  * [[!DNL Google Ads] verfolgte Konversionen](/help/search-social-commerce/tracking/google-conversion-data.md) von synchronisierten [!DNL Google Ads] Konten.
 
-  * (Advertiser mit [[!DNL Google Analytics] Integrationen](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)) Seitenansichten, Sitzungen, Absprungrate (berechnet als Absprünge/Sitzungen) und Sitzungsdauer.
+  * (Werbetreibende mit [[!DNL Google Analytics] Integrationen](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)) Seitenansichten, Sitzungen, Absprungrate (berechnet als Absprünge/Sitzungen) und Sitzungsdauer.
 
     In Search, Social und Commerce werden diese Metriken automatisch in die Angebotsalgorithmen des Portfolios einbezogen.
 
 ## Option zum Hochladen von Zielen in die Werbenetzwerke
 
-Sie können [&#x200B; Ziele für die Portfolios des Kontos als Konversionen in  [!DNL Google Ads] /oder  [!DNL Microsoft Advertising]  hochladen](objective-upload-to-networks.md) sodass Sie sie für die Optimierung auf Kampagnen- oder Anzeigengruppenebene verwenden können. Wenn Sie die Option aktivieren, übergeben Search, Social und Commerce die gewichteten Umsatzdaten auf EF-ID-Ebene (Klick-ID) täglich an das Werbenetzwerk. Dabei werden alle vom Anzeigennetzwerk verfolgten Metriken weggelassen.
+Sie können optional [die Ziele für die Portfolios des Kontos als Konversionen](objective-upload-to-networks.md) in  [!DNL Google Ads]  und/oder  [!DNL Microsoft Advertising]  hochladen, damit Sie sie für die Optimierung auf Kampagnen- oder Anzeigengruppenebene verwenden können. Wenn Sie die Option aktivieren, übergeben Search, Social und Commerce die gewichteten Umsatzdaten auf EF-ID-Ebene (Klick-ID) täglich an das Werbenetzwerk. Dabei werden alle vom Anzeigennetzwerk verfolgten Metriken weggelassen.
 
 ## Verfügbare Aktionen
 
@@ -91,7 +91,7 @@ Sie können [&#x200B; Ziele für die Portfolios des Kontos als Konversionen in  
 
 * [Gewichtungsempfehlungen auf ein Ziel anwenden](objective-apply-weight-recommendations.md)
 
-* [Exportieren einer objektiven Konfiguration in ein  [!DNL Microsoft Excel] &#x200B;](objective-export.md)
+* [Exportieren einer objektiven Konfiguration in ein  [!DNL Microsoft Excel] Arbeitsblatt](objective-export.md)
 
 * [Herunterladen von Leistungsdaten für Ziele](objective-download-performance-data.md)
 
@@ -99,10 +99,10 @@ Sie können [&#x200B; Ziele für die Portfolios des Kontos als Konversionen in  
 
 >[!MORELIKETHIS]
 >
->* [Erstellen eines Ziels](objective-create.md)
->* [Bearbeiten eines Ziels](objective-edit.md)
->* [Löschen eines Ziels](objective-delete.md)
->* [Wenden Sie Gewichtungsempfehlungen auf ein Ziel an](objective-apply-weight-recommendations.md)
+>* [Ziel erstellen](objective-create.md)
+>* [Ziel bearbeiten](objective-edit.md)
+>* [Ziel löschen](objective-delete.md)
+>* [Gewichtungsempfehlungen auf ein Ziel anwenden](objective-apply-weight-recommendations.md)
 >* [Zieleinstellungen](objective-settings.md)
->* [Exportieren einer objektiven Konfiguration](objective-export.md)
+>* [Zielkonfiguration exportieren](objective-export.md)
 >* [Leistungsdaten für Ziele herunterladen](objective-download-performance-data.md)
