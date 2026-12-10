@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
+source-git-commit: d5a6146a6904947286f570f9acf0566b21d5b909
 workflow-type: tm+mt
-source-wordcount: '268'
+source-wordcount: '486'
 ht-degree: 0%
 ---
 # Berichtszieleinstellungen
@@ -60,6 +60,24 @@ Die für Ziele ohne E-Mail-Berichte erforderlichen Details variieren je nach Zie
 **[!UICONTROL Password]:** Das Kennwort für die Anmeldung beim Server.
 
 **[!UICONTROL Path (Optional)]:** Der Serverpfad, in den die Dateien hochgeladen werden.
+
+## [!UICONTROL Google Sheets] {#google-sheets}
+
+**[!UICONTROL Name]:** Ein Name, der Ihnen bei der Identifizierung des Ziels hilft.
+
+**[!UICONTROL GCP Key (JSON content)]:** Der vollständige Inhalt des JSON-Schlüssels für das [!DNL Google Cloud]-Service-Konto, das für die Berichtsbereitstellung verwendet wird, kein Dateiname oder Pfad. Der Schlüssel muss ein gültiger Service-Kontoschlüssel sein, den [!DNL Google] akzeptiert. Beim Speichern des Ziels validiert DSP den Schlüssel mit [!DNL Google], prüft jedoch nicht den Zugriff auf die Zieltabelle oder das Arbeitsblatt des Berichts.
+
+Erweitern Sie **[!UICONTROL How to create a GCP key]**, um Anweisungen zum Aktivieren von [!DNL Google Sheets API] zu erhalten, erstellen Sie ein Service-Konto, laden Sie seinen JSON-Schlüssel herunter und geben Sie die Tabelle mit dem Service-Konto als *[!UICONTROL Editor]* frei.
+
+Geben Sie jedes Ziel-Arbeitsblatt für die E-Mail-Adresse des Service-Kontos frei, für die der `client_email`-Wert im JSON-Schlüssel ist, und gewähren Sie die Berechtigung zur Bearbeitung. Wenn Sie den Schlüssel durch Anmeldeinformationen für ein anderes Service-Konto ersetzen, gewähren Sie dem neuen Service-Konto Zugriff auf alle Tabellen, die von verknüpften Berichten verwendet werden.
+
+Wenn der Schlüssel abgelehnt wird, überprüfen Sie, ob der JSON-Inhalt vollständig ist, und fragen Sie Ihren [!DNL Google Cloud]-Administrator, ob der Schlüssel deaktiviert, gelöscht oder widerrufen wurde. Wenn die [!DNL Google]-Verifizierung das Zeitlimit überschreitet oder nicht verfügbar ist, versuchen Sie erneut, zu speichern.
+
+>[!IMPORTANT]
+>
+>Der JSON-Schlüssel enthält private Anmeldeinformationen. Schließen Sie sie nicht in Berichte, Tabellen oder Screenshots ein.
+
+Das -Ziel speichert nur die Anmeldeinformationen. Geben Sie die Zieltabelle und das Arbeitsblatt in den [Berichteinstellungen](/help/dsp/reports/report-settings.md#google-sheets-delivery) an. Den vollständigen Workflow für die Verwendung der bereitgestellten Daten in [!DNL Google Data Studio] Dashboards finden Sie unter &quot;[Verwenden benutzerdefinierter Berichtsdaten in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)&quot;.
 
 ## [!UICONTROL S3]
 
