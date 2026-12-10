@@ -200,7 +200,7 @@ Siehe auch &quot;[Berechnen der Attributionsregeln für Adobe Advertising](/help
 
 * *[!UICONTROL FTP]:* Um den fertigen Bericht an einen oder mehrere FTP-Speicherorte zu senden, die Sie im Feld **[!UICONTROL Destination Name]** auswählen müssen.
 
-* *[!UICONTROL FTP SSL](derzeit in Beta):* Um den abgeschlossenen Bericht an einen oder mehrere FTP-SSL-Speicherorte zu senden, die Sie im Feld **[!UICONTROL Destination Name]** auswählen müssen.
+* *[!UICONTROL FTP SSL] (derzeit in Beta):* Um den abgeschlossenen Bericht an einen oder mehrere FTP-SSL-Speicherorte zu senden, die Sie im Feld **[!UICONTROL Destination Name]** auswählen müssen.
 
 * *[!UICONTROL Google Sheets]:* Um Berichtsdaten an eine bestimmte Tabelle und ein bestimmtes Arbeitsblatt in [!DNL Google Sheets] zu senden. Diese Option wird für [!UICONTROL Household Conversions] Berichte nicht unterstützt. Siehe [[!UICONTROL Google Sheets] Versandeinstellungen](#google-sheets-delivery) unten.
 
