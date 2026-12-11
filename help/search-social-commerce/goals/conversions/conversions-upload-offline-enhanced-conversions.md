@@ -13,7 +13,7 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 0%
@@ -46,7 +46,7 @@ Sie können Ihre Erstanbieter-Offline-Konversionsdaten - einschließlich gehasht
 
    1. Auf der Registerkarte [!UICONTROL Configure]:
 
-      1. (Optional) Um eine Vorlage mit allen [&#x200B; erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL Download Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
+      1. (Optional) Um eine Vorlage mit allen [ erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL Download Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
 
          Sie können die Datei bearbeiten, um Ihre Daten einzubeziehen und Ihre Änderungen zu speichern, und die Datei dann in das angegebene Anzeigennetzwerkkonto hochladen.
 
@@ -68,7 +68,7 @@ Sie können Ihre Erstanbieter-Offline-Konversionsdaten - einschließlich gehasht
 
 1. Select das Werbenetzwerk und dann das Konto.
 
-1. (Optional) Um eine Vorlage mit allen [&#x200B; erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL View Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
+1. (Optional) Um eine Vorlage mit allen [ erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL View Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
 
    Sie können die Datei bearbeiten, um Ihre Daten einzubeziehen und Ihre Änderungen zu speichern, und die Datei dann im nächsten Schritt hochladen.
 
@@ -110,7 +110,7 @@ Weitere Anweisungen zum Formatieren und Hashen der Daten finden Sie in der [!DNL
 
 >[!MORELIKETHIS]
 >
->* [Erweiterte Konversionen für Leads implementieren [!DNL Google Ads] 2](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [Implementieren [!DNL Microsoft Advertising] erweiterter Offline-Konversionen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [Erweiterte Konversionen für Leads implementieren [!DNL Google Ads] 2](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implementieren [!DNL Microsoft Advertising] erweiterter Offline-Konversionen](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [Konversionsaktion für eine [!DNL Google Ads] erweiterte Konversion für Leads erstellen](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [Konversionsmetriken für Suche, Social Media und Commerce hochladen nach [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

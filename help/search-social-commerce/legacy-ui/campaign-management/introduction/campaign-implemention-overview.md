@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -31,11 +31,11 @@ Adobe arbeitet mit jedem Advertiser zusammen, um seine Anzeigennetzwerkkonten un
 
 Nachdem eine Kampagne aktiviert und optional einem Portfolio hinzugefügt wurde, muss das Adobe-Kundenbetreuungsteam, das Agenturteam oder der Werbetreibende (je nach den Bedingungen des service level agreements) jede Kampagne überwachen und die relevanten Komponenten und Einstellungen nach Bedarf ändern, um die Ziele des Werbetreibenden zu erreichen.
 
-Diese Seite enthält Informationen zu allen Kontotypen, einschließlich der Einrichtung der Kampagnenstruktur für synchronisierte Konten. Weitere Anweisungen zum Einrichten von Nur-Tracking-Konten für [!DNL Naver] finden Sie unter [Implementieren [!DNL Naver] Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md).
+Diese Seite enthält Informationen zu allen Kontotypen, einschließlich der Einrichtung der Kampagnenstruktur für synchronisierte Konten. Weitere Anweisungen zum Einrichten von Nur-Tracking-Konten für [!DNL Naver] finden Sie unter &quot;[Implementieren [!DNL Naver] Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)&quot;.
 
 ## Ersteinrichtung von Aufgaben für Konten und Kampagnen
 
-[!DNL Adobe] und/oder Ihre Agentur werden mit Ihnen zusammenarbeiten, um Folgendes zu tun:
+[!DNL Adobe] und/oder Ihre Agentur arbeiten mit Ihnen zusammen, um Folgendes zu tun:
 
 1. (Neue Advertiser-Konten) Einrichten von administrativen Konten:
 
@@ -49,41 +49,41 @@ Diese Seite enthält Informationen zu allen Kontotypen, einschließlich der Einr
 
    1. (Falls erforderlich) Richten Sie das Konto im Werbenetzwerk ein.
 
-   1. Integrieren Sie ihn mit dem Konto[&#x200B; indem Sie in Search, Social &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-manage.md#create-account) Commerce einen entsprechenden Kontodatensatz erstellen, der die Anmeldedaten für den Kontozugriff und Tracking-Optionen enthält, und setzen Sie den Kontostatus auf „Aktiviert“.
+   1. Integrieren Sie ihn mit dem Konto, indem Sie [in Search, Social und Commerce einen entsprechenden Kontodatensatz](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-manage.md#create-account) erstellen, der die Anmeldeinformationen für den Kontozugriff und die Tracking-Optionen enthält, und setzen Sie den Kontostatus auf „Aktiviert“.
 
       Search, Social und Commerce werden dann mit dem Werbenetzwerk synchronisiert. Wenn das Konto bereits Kampagnendaten enthält, stehen die Daten in etwa 24 Stunden zur Verfügung.
 
-   1. ([Anzeigentypen, die Sie erstellen/bearbeiten können](/help/search-social-commerce/introduction/supported-inventory.md) in „Suche“, „Social“ und &quot;Commerce„) Wenn das Konto noch keine Kampagnendaten enthält, erstellen Sie die Kampagnenstruktur und die Kampagnenkomponenten aus „Suche“, „Social“ und &quot;Commerce&quot;, indem Sie eine der folgenden Methoden verwenden, die für den Anzeigentyp verfügbar sind:
+   1. ([Anzeigenarten, die Sie in Search, Social und Commerce erstellen/bearbeiten können](/help/search-social-commerce/introduction/supported-inventory.md)) Wenn das Konto noch keine Kampagnendaten enthält, erstellen Sie die Kampagnenstruktur und die Kampagnenkomponenten aus Search, Social und Commerce. Verwenden Sie dazu eine der folgenden Methoden, die für den Anzeigentyp verfügbar sind:
 
-      * (Google Ads, Microsoft Advertising, Yahoo! Nur Anzeigen und Yandex-Konten) Richten Sie einen [automatisierten Prozess ein, um dynamische Anzeigen und Keywords zu erstellen, die auf jedes Element in Ihrem Inventar ausgerichtet sind](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/inventory-feeds-about.md) entsprechend einer von Ihnen erstellten netzwerkspezifischen Anzeigenvorlage und dem Inhalt der Inventardatendateien, die Sie an einen FTP-Speicherort hochladen.
+      * (Google Ads, Microsoft Advertising, Yahoo! (Nur Anzeigen und Yandex-Konten) Richten Sie einen [automatisierten Prozess ein, um dynamische Anzeigen und Keywords zu erstellen, die auf jedes Element in Ihrem Inventar ausgerichtet sind](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/inventory-feeds-about.md). Dies erfolgt gemäß einer Anzeigennetzwerk-spezifischen Anzeigenvorlage, die Sie erstellen, und dem Inhalt von Inventardatendateien, die Sie an einen FTP-Speicherort hochladen.
 
-      * (Nur Baidu-, Google Ads-, [!DNL LY Ads]-, Microsoft Advertising- und Yandex-Konten) Laden Sie [Bulksheet-Dateien](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) hoch, die so viele Daten enthalten, wie Sie für ein Konto wünschen, und veröffentlichen Sie sie dann in den Werbenetzwerken.
+      * (Nur Baidu-, Google Ads-, [!DNL LY Ads]-, Microsoft Advertising- und Yandex-Konten) Laden Sie [Bulksheet-Dateien](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) hoch, die so viele Daten enthalten, wie Sie für ein Konto benötigen, und veröffentlichen Sie sie dann in den Werbenetzwerken.
 
       * (Nur Baidu-, Google Ads-, [!DNL LY Ads]-, Microsoft Advertising- und Yandex-Konten) Geben Sie Daten für einzelne Komponenten direkt in die Benutzeroberfläche ein. Für die meisten Kampagnen- und Anzeigentypen können Daten auf Kampagnenebene, Anzeigengruppenebene sowie auf Ebene einzelner Keywords, Platzierungen und Anzeigen erstellt werden.
 
-      Einige Kampagnen- und Anzeigetypen erfordern jedoch eindeutige Workflows. Siehe Anweisungen zum Einrichten [[!DNL Microsoft Advertising] Shopping-Kampagnen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] dynamische Suchanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] Performance Max-](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md) und [[!DNL Google Ads] Shopping-Kampagnen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md).
+      Einige Kampagnen- und Anzeigetypen erfordern jedoch eindeutige Workflows. Siehe Anweisungen zum Einrichten von [[!DNL Microsoft Advertising] Shopping-Kampagnen](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] dynamischen Suchanzeigen](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] Kampagnen mit maximaler Leistung](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md) und [[!DNL Google Ads] Shopping-Kampagnen](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md).
 
-   1. (Nur [!DNL Naver]-Tracking-Konten) Laden Sie [Bulksheet-Dateien](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) mit Daten hoch, um die bestehenden Kampagnen, Anzeigengruppen und Keywords in Search, Social und Commerce zu replizieren, ohne sie an [!DNL Naver] zu senden.
+   1. (Nur [!DNL Naver] Tracking-Konten) Laden Sie [Bulksheet-Dateien](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) mit Daten hoch, um die bestehenden Kampagnen, Anzeigengruppen und Keywords in Search, Social und Commerce zu replizieren, ohne sie an [!DNL Naver] zu posten.
 
 1. Richten Sie das Tracking für alle Anzeigen ein, für die Adobe Advertising Konversionen verfolgt:
 
-   1. (Werbetreibende mit dem Adobe Advertising-Konversionsverfolgungs-Service) Richten Sie bei Bedarf [Klick-Tracking ein](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) für Anzeigen und optional für Keywords, Platzierungen und Anzeigenerweiterungen, indem Sie Klick-Tracking-URLs für Search, Social und Commerce generieren und hochladen.
+   1. (Werbetreibende mit dem Adobe Advertising-Konversionsverfolgungs-Service) Richten Sie bei Bedarf [Klick-Tracking](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) für Anzeigen ein und optional für Keywords, Platzierungen und Anzeigenerweiterungen, indem Sie Klick-Tracking-URLs für Search, Social und Commerce generieren und hochladen.
 
-      Richten Sie für Kampagnen mit dem [!DNL Google Ads] „Performance Max“ das gesamte Tracking in den [Tracking-Einstellungen der Kampagne) &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-settings-google.md).
+      Richten Sie für Kampagnen mit [!DNL Google Ads] maximaler Leistung das gesamte Tracking in den Tracking-Einstellungen der [Kampagne](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-settings-google.md) ein.
 
 1. Für Kampagnen, die nur das Tracking betreffen, müssen Sie stattdessen Ziel-URLs mithilfe von Bulksheets generieren und dann die generierten Ziel-URLs mithilfe des nativen Editors des Anzeigennetzwerks zu den relevanten Entitäten hinzufügen.
 
    1. Konversionsverfolgung einrichten. Je nach Implementierung kann dies das Hinzufügen von Konversionsverfolgungs-Tags zu den Web-Seiten des Werbetreibenden und/oder die Einrichtung einer täglichen Feed-Drop für Konversionsdaten beinhalten, die der Werbetreibende separat erfasst hat.
 
-      Wenn Sie den Konversionsverfolgungs-Service von Adobe Advertising verwenden, können Sie [Konversionsverfolgungstags](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md) in Search, Social und Commerce oder mithilfe von [Tags aus Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html?lang=de) (früher Adobe Experience Platform Launch) generieren.
+      Wenn Sie den Konversionsverfolgungs-Service von Adobe Advertising verwenden, können Sie [Konversionsverfolgungs-Tags](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md) in Search, Social und Commerce generieren oder [Tags von Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html) (früher als Adobe Experience Platform Launch bezeichnet) verwenden.
 
    1. Validieren Sie die nachverfolgten Daten.
 
    Weitere Informationen zum Einrichten des Trackings finden Sie im Kapitel „Tracking“.
 
-1. (Werbetreibende mit Adobe Analytics) [Integrieren von Adobe Advertising und &#x200B;](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=de), damit sie Daten austauschen können.
+1. (Werbetreibende mit Adobe Analytics) [Integrieren von Adobe Advertising und Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html), damit sie Daten austauschen können.
 
-1. (Damit Search, Social und Commerce Angebote, Kampagnenbudgets und/oder Bid-Strategie-Ziele für Kampagnen optimieren können (nur [&#x200B; unterstützte Kampagnentypen](/help/search-social-commerce/introduction/supported-inventory.md)) [Die Kampagne einem Portfolio zuweisen](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md).
+1. (Damit Search, Social und Commerce die Ziele für Gebote, Kampagnenbudgets und/oder Kampagnen-Bid-Strategien optimieren können, [nur unterstützte Kampagnentypen](/help/search-social-commerce/introduction/supported-inventory.md)) [Die Kampagne einem Portfolio zuweisen](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md).
 
    Wenn das Portfolio noch nicht gestartet wurde (Gebote und/oder Budgets optimieren), lassen Sie die Optimierungsfunktion genügend Daten sammeln, damit sie Kosten- und Umsatzmodelle erstellen kann, damit Sie die Grundleistung für das Portfolio vor dem Start ermitteln können.
 
@@ -91,7 +91,7 @@ Diese Seite enthält Informationen zu allen Kontotypen, einschließlich der Einr
 
    Weitere Informationen zu Portfolios finden Sie im Optimierungshandbuch, das bei Search, Social und Commerce verfügbar ist.<!-- verify convention for referencing Optimization Guide here -->
 
-1. (Wenn neue Konversionen für den Advertiser verfolgt werden) [Verfügbarmachen der Konversionen](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-about.md) für Berichte, Kampagnenverwaltungsansichten und Portfolioziele.
+1. (Wenn neue Konversionen für den Advertiser verfolgt werden) [Machen Sie die Konversionen verfügbar](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-about.md) für Berichte, Kampagnenverwaltungsansichten und Portfolioziele.
 
 1. Überprüfen Sie für jede Kampagne, ob Search, Social und Commerce Klick- und Kostendaten vom Anzeigennetzwerk erhält, und validieren Sie die in Search, Social und Commerce angezeigten Umsatzdaten mit den eigenen Umsatzdaten des Werbetreibenden.
 
@@ -102,6 +102,6 @@ Diese Seite enthält Informationen zu allen Kontotypen, einschließlich der Einr
 >[!MORELIKETHIS]
 >
 >* [Über die Kampagnenverwaltung in Search, Social und Commerce](campaign-management-about.md)
->* [Überwachen und Verwalten der Leistung Ihrer Werbenetzwerk-Kampagnen](monitor-performance-campaigns.md)
+>* [Leistung Ihrer Werbenetzwerk-Kampagnen überwachen und verwalten](monitor-performance-campaigns.md)
 >* [Google Ads-Konversionsdaten in Search, Social und Commerce](/help/search-social-commerce/tracking/google-conversion-data.md)
->* [Unterstützter Bestand](/help/search-social-commerce/introduction/supported-inventory.md)
+>* [Unterstütztes Inventar](/help/search-social-commerce/introduction/supported-inventory.md)

@@ -9,7 +9,7 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -20,9 +20,9 @@ Search, Social und Commerce können jedes Konto eines Werbetreibenden in unterst
 
 ## Über APIs synchronisierte Konten
 
-*[!DNL Google Ads], [!DNL Microsoft Advertising], [!DNL LY Ads], [!DNL Yahoo DSP], [!DNL Yandex] und bestehende [!DNL Baidu] Konten*
+*[!DNL Google Ads], [!DNL Microsoft Advertising], [!DNL LY Ads], [!DNL Yahoo DSP], [!DNL Yandex] und vorhandene [!DNL Baidu] Konten*
 
-Search, Social und Commerce synchronisiert (*synchronisiert*) mit unterstützten Anzeigennetzwerkkonten, damit Sie die Leistung Ihrer Anzeigen verfolgen, Berichte dazu erstellen und visualisieren können. Für alle Werbenetzwerke außer [!DNL Yahoo DSP] können Sie optional die Kampagnen für Ihr Konto in Search, Social und Commerce verwalten. [!DNL Yahoo DSP]-Kampagnen sind schreibgeschützt. Für alle Werbenetzwerke können Sie die Optimierungsfunktion aktivieren, um Angebote, Kampagnenbudgets und Kampagnenangebotstrategie-Ziele für Kampagnen in verwalteten Konten zu optimieren, indem Sie die Kampagnen zu Portfolios hinzufügen.
+Search, Social und Commerce synchronisiert (*Synchronisierungen*) mit unterstützten Anzeigennetzwerkkonten, damit Sie die Leistung Ihrer Anzeigen verfolgen, Berichte dazu erstellen und visualisieren können. Für alle Werbenetzwerke außer [!DNL Yahoo DSP] können Sie optional die Kampagnen für Ihr Konto in Search, Social und Commerce verwalten. [!DNL Yahoo DSP] Kampagnen sind schreibgeschützt. Für alle Werbenetzwerke können Sie die Optimierungsfunktion aktivieren, um Angebote, Kampagnenbudgets und Kampagnenangebotstrategie-Ziele für Kampagnen in verwalteten Konten zu optimieren, indem Sie die Kampagnen zu Portfolios hinzufügen.
 
 Um die Synchronisierung eines Kontos zu aktivieren, muss der Kontodatensatz die Anmeldedaten für den Kontozugriff enthalten und aktiviert (aktiv) sein.
 
@@ -36,18 +36,18 @@ Bei Online-Werbenetzwerken, für die Search, Social und Commerce keine API-Unter
 
 ## Vorlagenbasierte Tracking-Konten
 
-*Nur für bestehende [!DNL Naver]-Konten verfügbar*
+*Nur für bestehende [!DNL Naver] Konten verfügbar*
 
 Mit Tracking-Kampagnen können Sie die Leistung der Anzeigen, die Sie direkt im Anzeigennetzwerk kaufen, verfolgen, in Berichten anzeigen und visualisieren. Search, Social und Commerce synchronisieren keine Daten mit dem Werbenetzwerk, bieten keine automatisierten Gebote und bieten keine Optimierungs- oder Simulationstypen.
 
-Damit Search, Social und Commerce Konversionen Klicks zuordnen können, richten Sie Tracking-Optionen im Kontodatensatz ein und aktivieren Sie den Kontodatensatz. Anschließend können Sie Bulksheets verwenden, um Tracking-URLs für Ihre Anzeigen und Keywords zu generieren, und die Tracking-URLs manuell in den [!DNL Naver] Ad Manager einfügen.
+Damit Search, Social und Commerce Konversionen Klicks zuordnen können, richten Sie Tracking-Optionen im Kontodatensatz ein und aktivieren Sie den Kontodatensatz. Anschließend können Sie Bulksheets verwenden, um Tracking-URLs für Ihre Anzeigen und Keywords zu generieren, und die Tracking-URLs manuell im [!DNL Naver]-Anzeigen-Manager hinzufügen.
 
-In Search, Social und Commerce können keine neuen [!DNL Naver] eingerichtet werden. Weitere Informationen zu [!DNL Naver] Kampagnen, die nur Tracking nutzen, finden Sie unter [Implementieren  [!DNL Naver]  Konten, die nur Tracking &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md).
+In Search, Social und Commerce können keine neuen [!DNL Naver] Konten eingerichtet werden. Weitere Informationen zu [!DNL Naver] Nur-Tracking-Kampagnen finden Sie unter &quot;[Implementieren [!DNL Naver] Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)&quot;.
 
 >[!MORELIKETHIS]
 >
->* [Verwalten von Anzeigen-Netzwerkkonten über eine API-Verbindung](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md)
->* [Verwalten von Anzeigen-Netzwerkkonten für Daten-Uploads](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
->* [Verwalten [!DNL Naver] Konten nur für Tracking](/help/search-social-commerce/manage/accounts/template-account-manage.md)
->* [Nur [!DNL Naver] Tracking-Konten implementieren](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
->* [Konten des Händlerzentrums verwalten](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
+>* [Anzeigennetzwerkkonten über API-Verbindung verwalten](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md)
+>* [Anzeigen-Netzwerkkonten für Daten-Uploads verwalten](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
+>* [Konten nur für das Tracking verwalten [!DNL Naver] ](/help/search-social-commerce/manage/accounts/template-account-manage.md)
+>* [Implementieren [!DNL Naver] Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
+>* [Konten des Händlerzentrums verwalten](/help/search-social-commerce/library/merchant-account-manage.md)
