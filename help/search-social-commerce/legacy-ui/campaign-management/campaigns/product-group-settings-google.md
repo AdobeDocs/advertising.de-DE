@@ -1,6 +1,6 @@
 ---
 title: '[!DNL Google Ads] Produktgruppeneinstellungen'
-description: Referenzieren Sie die Einstellungen für [!DNL Google Ads] Shopping-Produktgruppen.
+description: Verweisen Sie auf die Einstellungen für [!DNL Google Ads] Shopping-Produktgruppen.
 exl-id: 2cfef9de-b265-4fa5-b1bd-84e6cba79914
 feature: Search Campaign Management
 TQID: 'https://experienceleague.adobe.com/TkiKzm1sNZZdcu1ghpySElcQb7OIjnNZVqsVqzrK2uE'
@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '274'
 ht-degree: 0%
@@ -25,9 +25,9 @@ ht-degree: 0%
 
 ## „Alle Produkte“-Produktgruppen
 
-**[!UICONTROL Condition]:** (schreibgeschützt) Alle Produkte
+**[!UICONTROL Condition]:** (Schreibgeschützt) Alle Produkte
 
-**[!UICONTROL Bid]:** (Nur für Produktgruppen) Die maximalen Kosten pro Klick (CPC), die den höchsten Betrag darstellen, der für einen Anzeigenklick bezahlt werden muss. Dieser Wert wird nur für Einheiten ohne untergeordnete Produktgruppen verwendet und anstelle des Werts auf Anzeigengruppenebene.
+**[!UICONTROL Bid]:** (Nur Produktgruppen enthalten) Die maximalen Kosten pro Klick (CPC), was der höchste Betrag ist, der für einen Anzeigenklick bezahlt werden muss. Dieser Wert wird nur für Einheiten ohne untergeordnete Produktgruppen verwendet und anstelle des Werts auf Anzeigengruppenebene.
 
 <!-- **[!UICONTROL Tracking Template]:** -->
 
@@ -37,15 +37,15 @@ Diese Vorlage überschreibt Vorlagen auf höheren Ebenen und wird nur für Einhe
 
 ## Alle anderen Produktgruppen
 
-**[!UICONTROL Condition/Value]:** (Schreibgeschützt für vorhandene Produktgruppen) Die Produktdimensionen, die Sie ansprechen möchten. Geben Sie für neue Produktgruppen die Dimension ein, nach der Produkte ausgewählt werden sollen, sowie das Attribut, das für die ausgewählte Informationskategorie qualifiziert ist (z. B. „Acme“ bei der Zielgruppenbestimmung nach Marke oder „Neu“ bei der Zielgruppenbestimmung nach Bedingung).
+**[!UICONTROL Condition/Value]:** (Schreibgeschützt für vorhandene Produktgruppen) Die Zielgruppendimensionen. Geben Sie für neue Produktgruppen die Dimension ein, nach der Produkte ausgewählt werden sollen, sowie das Attribut, das für die ausgewählte Informationskategorie qualifiziert ist (z. B. „Acme“ bei der Zielgruppenbestimmung nach Marke oder „Neu“ bei der Zielgruppenbestimmung nach Bedingung).
 
 Nachdem Sie eine Produktgruppe für bestimmte Produktdimensionen (d. h. nicht für „Alle Produkte„) erstellt haben, erstellt Search, Social und Commerce automatisch eine Produktgruppe für „Alles andere“.
 
-Eine Liste der verfügbaren Produktdimensionen finden Sie unter &quot;[&#x200B; von Kampagnenproduktfiltern](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md). Die Liste der Dimensionen kann je nach [!UICONTROL Inventory Filter] der Kampagne begrenzt sein.
+Eine Liste der verfügbaren Produktdimensionen finden Sie unter &quot;[Kampagnen-Produktfilter kaufen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md)&quot;. Die Liste der Dimensionen kann je nach Einstellung der Kampagne [!UICONTROL Inventory Filter] begrenzt sein.
 
-**[!UICONTROL Excluded]:** (optional für neue Produktgruppen; schreibgeschützt für bestehende Produktgruppen) Schließt Angebote für Anzeigen für übereinstimmende Produkte aus.
+**[!UICONTROL Excluded]:** (Optional für neue Produktgruppen; schreibgeschützt für bestehende Produktgruppen) Schließt Angebote auf Anzeigen für übereinstimmende Produkte aus.
 
-**[!UICONTROL Bid]:** (Nur für Produktgruppen) Die maximalen Kosten pro Klick (CPC), die den höchsten Betrag darstellen, der für einen Anzeigenklick bezahlt werden muss. Dieser Wert wird nur für Einheiten ohne untergeordnete Produktgruppen verwendet und anstelle des Werts auf Anzeigengruppenebene.
+**[!UICONTROL Bid]:** (Nur Produktgruppen enthalten) Die maximalen Kosten pro Klick (CPC), was der höchste Betrag ist, der für einen Anzeigenklick bezahlt werden muss. Dieser Wert wird nur für Einheiten ohne untergeordnete Produktgruppen verwendet und anstelle des Werts auf Anzeigengruppenebene.
 
 <!-- **[!UICONTROL Tracking Template]:** -->
 
@@ -61,7 +61,7 @@ Diese Vorlage überschreibt Vorlagen auf höheren Ebenen und wird nur für Einhe
 
 >[!MORELIKETHIS]
 >
->* [Über Shopping-Produktgruppen](product-group-about.md)
->* [Verwalten von Shopping-Produktgruppen](product-group-manage.md)
->* [Kampagnenproduktfilter kaufen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md)
->* [Implementieren [!DNL Google Ads] Shopping-Kampagnen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
+>* [Informationen zu Warengruppen](product-group-about.md)
+>* [Warenkorbgruppen verwalten](product-group-manage.md)
+>* [Kampagnen-Produktfilter kaufen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md)
+>* [Implementieren [!DNL Google Ads] von Einkaufskampagnen](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)

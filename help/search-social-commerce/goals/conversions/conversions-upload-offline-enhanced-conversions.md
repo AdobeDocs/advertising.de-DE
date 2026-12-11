@@ -13,7 +13,7 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 0%
@@ -110,7 +110,7 @@ Weitere Anweisungen zum Formatieren und Hashen der Daten finden Sie in der [!DNL
 
 >[!MORELIKETHIS]
 >
->* [Erweiterte Konversionen für Leads implementieren [!DNL Google Ads] 2](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [Implementieren [!DNL Microsoft Advertising] erweiterter Offline-Konversionen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [Erweiterte Konversionen für Leads implementieren [!DNL Google Ads] 2](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implementieren [!DNL Microsoft Advertising] erweiterter Offline-Konversionen](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [Konversionsaktion für eine [!DNL Google Ads] erweiterte Konversion für Leads erstellen](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [Konversionsmetriken für Suche, Social Media und Commerce hochladen nach [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '179'
 ht-degree: 0%
 ---
 # Bearbeiten von Einstellungen direkt in einer Zeile
@@ -26,27 +26,24 @@ ht-degree: 0%
 
 ## (Neue Benutzeroberfläche) Bearbeiten von Einstellungen in einer Zeile
 
-1. Halten Sie den Cursor über der Zeile und wählen Sie den Wert aus. Je nach Spalte müssen Sie möglicherweise auf ![Bearbeiten](/help/search-social-commerce/assets/edit-new.png "Bearbeiten") oder **[!UICONTROL ...]** > ![Bearbeiten](/help/search-social-commerce/assets/edit-new.png "Bearbeiten") neben dem Wert klicken. Um einen Entitätsnamen umzubenennen, klicken Sie auf den Namen und wählen Sie **[!UICONTROL Rename]** aus.
+1. Halten Sie den Cursor über der Zeile und wählen Sie den Wert aus. Abhängig von der Spalte müssen Sie möglicherweise auf ![Bearbeiten](/help/search-social-commerce/assets/edit-new.png "Bearbeiten") oder **[!UICONTROL ...]** > ![Bearbeiten](/help/search-social-commerce/assets/edit-new.png "Bearbeiten") neben dem Wert klicken. Um einen Entitätsnamen umzubenennen, klicken Sie auf den Namen und wählen Sie **[!UICONTROL Rename]** aus.
 
 1. Ändern Sie den Wert:
 
-   * (Optionen in einer Liste) Wählen Sie eine neue Option aus der Liste aus.
+   * (Optionen in einer Liste) Select erstellt eine neue Option aus der Liste.
 
    * (Freiformwerte) Ändern Sie die Werte und klicken Sie dann auf **Anwenden**.
 
-
 ## (Alte Benutzeroberfläche) Bearbeiten von Einstellungen innerhalb einer Zeile
+
+Siehe auch &quot;[Erstellen und Bearbeiten von Kampagnendaten in großen Mengen mithilfe von Kopieren und Einfügen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)&quot;.
 
 1. Klicken Sie in die Zelle, um sie zu aktivieren.
 
 1. Ändern Sie den Wert:
 
-   * (Optionen in einer Liste) Wählen Sie eine neue Option aus der Liste aus.
+   * (Optionen in einer Liste) Select erstellt eine neue Option aus der Liste.
 
-   * (Datumsangaben) Geben Sie ein neues Datum ein oder klicken Sie auf ![Kalender](/help/search-social-commerce/assets/calendar.png "Kalender"), um den Kalender zu öffnen und [ein neues Datum auszuwählen](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md).
+   * (Datumsangaben) Geben Sie ein neues Datum ein oder klicken Sie auf ![Kalender](/help/search-social-commerce/assets/calendar.png "Kalender"), um den Kalender zu öffnen, und [wählen Sie ein neues Datum aus](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md).
 
-   * (Freiformwerte) Geben Sie einen neuen Wert ein, und klicken Sie dann auf ![Speichern](/help/search-social-commerce/assets/select.png "Speichern") oder drücken Sie die **Eingabetaste**.
-
-   >[!MORELIKETHIS]
-   >
-   >* [Erstellen und Bearbeiten von Kampagnendaten in großen Mengen mithilfe von Kopieren und Einfügen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)
+   * (Freiformwerte) Geben Sie einen neuen Wert ein und klicken Sie dann auf ![Speichern](/help/search-social-commerce/assets/select.png "Speichern") oder drücken Sie die **Eingabetaste**.

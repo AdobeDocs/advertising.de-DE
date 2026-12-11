@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '2449'
+source-wordcount: '2398'
 ht-degree: 2%
 ---
 # Handbuch für Advertising Search, Social und Commerce {#search-social-commerce}
@@ -147,6 +147,13 @@ ht-degree: 2%
       + [[!DNL Microsoft Advertising] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [Verwalten von Einkaufsproduktgruppen](/help/search-social-commerce/manage/product-groups-manage.md)
+  + Implementieren von Kampagnen, Anzeigen und Konversionen mit eindeutigen Workflows {#special-workflows}
+    + [&#x200B; [!DNL Google Ads] Erweiterte Konversionen für Leads implementieren](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [Implementieren [!DNL Google Ads] dynamischer Suchanzeigen](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [Implementieren von  [!DNL Google Ads] Kampagnen mit maximaler Leistung](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [&#x200B; [!DNL Google Ads] Einkaufskampagnen implementieren](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [Implementieren von  [!DNL Microsoft Advertising] erweiterten Konversionen für Offline-Konversionen](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [&#x200B; [!DNL Microsoft Advertising] Einkaufskampagnen implementieren](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + Berichte {#reports}
   + [Advertising Insights](/help/search-social-commerce/reports/insights.md)
   + Terminierte Berichte {#scheduled}
@@ -216,8 +223,8 @@ ht-degree: 2%
         + [Berichteinstellungen für die Modellgenauigkeit](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [Berichtsvorlagen verwalten](/help/search-social-commerce/reports/report-templates-manage.md)
     + [FTP-Zugriff auf Berichte](/help/search-social-commerce/reports/ftp-reports.md)
-    + [Wie Attributionsregeln berechnet werden](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [Häufig gestellte Fragen zu benutzerdefinierten Berichten](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [Wie Attributionsregeln berechnet werden](/help/search-social-commerce/reports/attribution-rules.md)
+    + [Häufig gestellte Fragen zu benutzerdefinierten Berichten](/help/search-social-commerce/reports/faqs-report.md)
   + [Verwalten von Tabellenbericht-Feeds](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [Änderungsprotokolle anzeigen](/help/search-social-commerce/reports/history-logs.md)
 + Plan {#plan}
@@ -276,6 +283,7 @@ ht-degree: 2%
     + [Verwalten freigegebener Sitelink-Erweiterungen](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [&#x200B; [!DNL Google Ads] Freigegebene Callout-Erweiterungen verwalten](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [Verwalten von Anzeigenerweiterungsverknüpfungen](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [Händlercenter-Konten verwalten](/help/search-social-commerce/library/merchant-account-manage.md)
 + Tracking {#tracking}
   + [Über das Tracking](/help/search-social-commerce/tracking/tracking-about.md)
   + Klick-Tracking {#click-tracking}
@@ -300,7 +308,6 @@ ht-degree: 2%
     + [[!DNL Microsoft Advertising]-Konversionsdaten in Search, Social und Commerce](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertising-Konversionsverfolgung {#advertising-conversion-tracking}
       + [Über Konversionsverfolgungs-Tags in Adobe Advertising](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [Erstellen und Implementieren eines Adobe Advertising-Konvertierungs-Tags](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [Format der JavaScript-Konversionsverfolgungstags Version 3](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [Format der JavaScript-Konversionsverfolgungstags, Version 2](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [Format der Tracking-Tags für die Bildkonvertierung](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -448,13 +455,6 @@ ht-degree: 2%
           + [Von Feeds generierte Kampagnendaten in Werbenetzwerke posten](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [Buchungsvorgang für Inventar-Feed-Daten anhalten](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [Status der von Feeds generierten Daten](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + Implementieren von Kampagnen, Anzeigen und Konversionen mit eindeutigen Workflows{#special-workflows}
-        + [&#x200B; [!DNL Google Ads] Erweiterte Konversionen für Leads implementieren](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [Implementieren [!DNL Google Ads] dynamischer Suchanzeigen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [Implementieren von  [!DNL Google Ads] Kampagnen mit maximaler Leistung](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [&#x200B; [!DNL Google Ads] Einkaufskampagnen implementieren](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [Implementieren von  [!DNL Microsoft Advertising] erweiterten Konversionen für Offline-Konversionen](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [&#x200B; [!DNL Microsoft Advertising] Einkaufskampagnen implementieren](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [Manuelles Synchronisieren von Werbenetzwerkdaten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [Zuweisen von Kampagnen zu einem Portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [Entfernen von Kampagnen aus einem Portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -563,8 +563,6 @@ ht-degree: 2%
           + [Tabellenbericht-Feeds löschen](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [Einstellungen für Tabellenbericht-Feeds](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [FTP-Zugriff auf Berichte](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [Wie Attributionsregeln berechnet werden](/help/search-social-commerce/reports/attribution-rules.md)
-      + [Häufig gestellte Fragen zu benutzerdefinierten Berichten](/help/search-social-commerce/reports/faqs-report.md)
     + Benachrichtigungen {#notifications}
       + [Über Benachrichtigungen](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [Anzeigen von Benachrichtigungen](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)

@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # Konversionsverfolgungsoptionen für Suche, Social und Commerce
 
 Search, Social und Commerce können Konversionsdaten verwenden, die auf folgende Weise verfolgt werden:
 
-* **Von Adobe Advertising verfolgte Konversionen:** Der Advertiser fügt auf jeder Konversionsseite ein Adobe Advertising-Tag zum Konversionstracking hinzu. Das Tag sendet die Konvertierungsdaten an einen Tracking-Server. Sie können entweder das ältere Pixel eines Drittanbieters oder das neuere Pixel eines Erstanbieters verwenden. Siehe &quot;[Vergleich der einzelnen Konversionsverfolgungsmethoden](#conversion-tracking-comparison)&quot;.
+* **Von Adobe Advertising verfolgte Konversionen:** Der Advertiser fügt auf jeder Konversionsseite ein Adobe Advertising-Tag zum Konversionstracking hinzu. Das Tag sendet die Konvertierungsdaten an einen Tracking-Server. Sie können entweder das ältere Pixel eines Drittanbieters oder das neuere Pixel eines Erstanbieters verwenden. Siehe &quot;[Vergleich jeder Konversionsverfolgungsmethode](#conversion-tracking-comparison)&quot; und &quot;[Generieren und Implementieren eines Adobe Advertising-Konversionsverfolgungstags](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)&quot;.
 
 * **Adobe Analytics-Konversionen:** Der Advertiser verwendet für alle Konversionen das Adobe Analytics-Tracking. Für diese Option ist eine Integration zwischen Adobe Advertising und Adobe Analytics erforderlich. Weitere Informationen finden Sie unter &quot;[Adobe Analytics-Konversionsverfolgung](conversion-tracking-analytics.md)&quot;.
 

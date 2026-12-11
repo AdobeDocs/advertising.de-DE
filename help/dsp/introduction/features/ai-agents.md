@@ -17,7 +17,7 @@ subfeature_v2:
     internal-label: AI features
   - id: fef5c122-6482-4d17-a8ce-4e70b906f1f4
     internal-label: Audiences
-source-git-commit: 0f6d32b5409cc95f09d0b0f28cdeee72a7861892
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '120'
 ht-degree: 0%
@@ -26,16 +26,16 @@ ht-degree: 0%
 
 DSP bietet KI-unterstützte Agenten, die Eingabeaufforderungen in natürlicher Sprache verwenden, um Sie bei mehreren Aufgaben zu unterstützen:
 
-* [Suchen nach konzeptionellen und Anleitungsinhalten](/help/dsp/agent-chat.md)
+* [Suchen nach konzeptionellen und Anleitungsinhalten](/help/dsp/ai-assistant/documentation-search.md)
 
 * Unified AI-Assistent:
 
-  * [Generieren wiederverwendbarer Zielgruppen](/help/dsp/ai-assistant/audience-builder-agent.md).
+  * [Wiederverwendbare Zielgruppen generieren](/help/dsp/ai-assistant/audience-builder-agent.md).
 
-  * [Erstellen Sie Berichte für Ihre Kampagnen, Kampagnenkomponenten, Advertising Creative-Erlebnisse, Werbetreibenden und Anzeigenziele](/help/dsp/ai-assistant/insights-agent.md).
+  * [Berichte für Kampagnen, Kampagnenkomponenten, Advertising Creative-Erlebnisse, Werbekunden und Anzeigenziele erstellen](/help/dsp/ai-assistant/insights-agent.md).
 
   * [Fehlerbehebung bei Leistungs- und Versandproblemen für Ihre Pakete und Platzierungen](/help/dsp/ai-assistant/troubleshooting-agent.md).
 
-  * [Suchen Sie nach &#x200B;](/help/dsp/ai-assistant/documentation-search.md) Produktdokumentation im [Advertising DSP-](/help/dsp/home.md) und (Werbetreibende mit Advertising Creative) im [Advertising Creative-Handbuch](/help/creative/home.md).
+  * [&#128279;](/help/dsp/ai-assistant/documentation-search.md)Suchen Sie im [Advertising DSP-Handbuch](/help/dsp/home.md) und im [Advertising Creative-Handbuch](/help/creative/home.md) nach der Produktdokumentation.
 
-* [Verwenden Sie den Agenten für generative KI-unterstützte Zielgruppen in [!UICONTROL Audiences] > [!UICONTROL All Audiences], um neue wiederverwendbare Zielgruppen zu generieren](/help/dsp/audiences/reusable-audience-create.md) die Sie als Ziele oder Ausschlüsse für Ihre Platzierungen verwenden können.
+* [Verwenden Sie den generativen KI-unterstützten Zielgruppen-Agenten in [!UICONTROL Audiences] > [!UICONTROL All Audiences], um neue wiederverwendbare Zielgruppen zu generieren](/help/dsp/audiences/reusable-audience-create.md), die Sie als Ziele oder Ausschlüsse für Ihre Platzierungen verwenden können.
