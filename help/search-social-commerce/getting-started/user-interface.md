@@ -205,7 +205,7 @@ Die Option [!UICONTROL Search] enthält die folgenden Untermenüs. Ihre Rolle be
 
 * ![Warnhinweise](/help/search-social-commerce/assets/notifications-panel.png "Warnhinweise") Ein Bedienfeld, in dem Ihre Benachrichtigungen zu Suche, Social Media und Commerce aufgelistet sind.
 
-  Wenn Sie [ über Adobe CX Enterprise](sign-in.md) angemeldet sind, werden in diesem Bedienfeld Ihre Benachrichtigungen von CX Enterprise angezeigt.
+  Wenn Sie [&#x200B; über Adobe CX Enterprise](sign-in.md) angemeldet sind, werden in diesem Bedienfeld Ihre Benachrichtigungen von CX Enterprise angezeigt.
 
 * ![Hilfemenü](/help/search-social-commerce/assets/help-main-menu.png "Hilfemenü") Ein Hilfemenü mit Links zu Dokumentationen und anderen Informationen.
 

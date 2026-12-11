@@ -238,7 +238,7 @@ Eine Beschreibung der einzelnen Datenfelder finden Sie unter &quot;[Alle verfüg
 | \[Advertiser-spezifische Label-Klassifizierung\] | optional |
 | [!UICONTROL Campaign ID] | optional |
 | [!UICONTROL Ad Group ID] | optional |
-| [!UICONTROL Ad ID] | Nur erforderlich, wenn Sie den Anzeigenstatus ändern, es sei denn, die Zeile enthält a&amp;rpar; genügend Anzeigeneigenschaftsspalten, um die Anzeige oder b&amp;rpar; eine &quot;[!UICONTROL AMO ID]&quot; zu identifizieren. Wenn Sie jedoch weder [!UICONTROL Ad ID] noch [!UICONTROL AMO ID] einbeziehen und die Anzeigeneigenschaftsspalten mit mehreren Anzeigen übereinstimmen, ändert sich der Status für nur eine der Anzeigen. |
+| [!UICONTROL Ad ID] | Nur erforderlich, wenn Sie den Anzeigenstatus ändern, es sei denn, die Zeile enthält a&rpar; genügend Anzeigeneigenschaftsspalten, um die Anzeige oder b&rpar; eine &quot;[!UICONTROL AMO ID]&quot; zu identifizieren. Wenn Sie jedoch weder [!UICONTROL Ad ID] noch [!UICONTROL AMO ID] einbeziehen und die Anzeigeneigenschaftsspalten mit mehreren Anzeigen übereinstimmen, ändert sich der Status für nur eine der Anzeigen. |
 | [!UICONTROL AMO ID] | Erforderlich zum Bearbeiten oder Löschen der Daten, es sei denn, Sie beziehen die Entitäts-ID und die ID der übergeordneten Entität ein.<br><br>Suche, Social und Commerce verwenden den Wert, um die richtige zu bearbeitende Identität zu bestimmen, senden die ID jedoch nicht an das Werbenetzwerk. |
 
 ### Produkt (Einkaufen) und Felder

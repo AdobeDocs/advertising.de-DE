@@ -48,6 +48,6 @@ In Search, Social und Commerce können keine neuen [!DNL Naver] Konten eingerich
 >
 >* [Anzeigennetzwerkkonten über API-Verbindung verwalten](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md)
 >* [Anzeigen-Netzwerkkonten für Daten-Uploads verwalten](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
->* [Konten nur für das Tracking verwalten [!DNL Naver] ](/help/search-social-commerce/manage/accounts/template-account-manage.md)
+>* [Konten nur für das Tracking verwalten [!DNL Naver] &#x200B;](/help/search-social-commerce/manage/accounts/template-account-manage.md)
 >* [Implementieren [!DNL Naver] Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
 >* [Konten des Händlerzentrums verwalten](/help/search-social-commerce/library/merchant-account-manage.md)

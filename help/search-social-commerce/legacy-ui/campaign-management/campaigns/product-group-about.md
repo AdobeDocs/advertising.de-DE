@@ -63,7 +63,7 @@ In der Ansicht [!UICONTROL Search, Social, & Commerce] > [!UICONTROL Campaigns] 
 
 * ([!DNL Microsoft Advertising] allein) Fügen Sie die Tracking-URL den Produktdaten im [!DNL Microsoft Merchant Center]-Konto hinzu. Fügen Sie dazu die Tracking-URL zusammen mit dem Wert im Feld `link` bzw. `mobile_link` in eine benutzerdefinierte Spalte mit der Bezeichnung [`bingads_redirect`](https://help.ads.microsoft.com/#apex/3/en/51084/0) im Produkt-Feed ein. Mit dieser Methode generierte URLs enthalten keine Tracking-Parameter, die in den Konto- oder Kampagneneinstellungen in Search, Social und Commerce angegeben sind.
 
-Sie können Daten zu Produktgruppen in [ im [!UICONTROL Product Group Report]](/help/search-social-commerce/legacy-ui/reports/management/basic-advanced/product-group-report.md) anzeigen.
+Sie können Daten zu Produktgruppen in [&#x200B; im [!UICONTROL Product Group Report]](/help/search-social-commerce/legacy-ui/reports/management/basic-advanced/product-group-report.md) anzeigen.
 
 >[!MORELIKETHIS]
 >

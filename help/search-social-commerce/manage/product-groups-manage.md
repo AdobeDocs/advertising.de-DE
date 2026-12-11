@@ -28,7 +28,7 @@ Nur *[!DNL Google Ads]und [!DNL Microsoft Advertising] Einkaufskampagnen*
 
 In der Ansicht [!UICONTROL Manage] > [!UICONTROL Product Groups] können Sie Produktgruppen erstellen und verwalten.
 
-Sie können Daten zu Produktgruppen in [ im [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md) anzeigen.
+Sie können Daten zu Produktgruppen in [&#x200B; im [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md) anzeigen.
 
 ## Was sind Produktgruppen?
 

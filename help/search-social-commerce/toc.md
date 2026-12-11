@@ -100,10 +100,10 @@ ht-degree: 2%
       + [Manuelles Synchronisieren von Werbenetzwerkdaten über API-Verbindung](/help/search-social-commerce/manage/accounts/api-accounts/sync-api-accounts.md)
     + Daten-Upload-Konten {#data-upload}
       + [Verwalten von Anzeigen-Netzwerkkonten für Daten-Uploads](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
-    + [ [!DNL Naver] Konten nur für Tracking verwalten](/help/search-social-commerce/manage/accounts/template-account-manage.md)
+    + [&#x200B; [!DNL Naver] Konten nur für Tracking verwalten](/help/search-social-commerce/manage/accounts/template-account-manage.md)
   + Kampagnen {#campaigns}
     + [Verwalten von Kampagnen](/help/search-social-commerce/manage/campaigns/campaign-manage.md)
-    + [ [!DNL Google Ads] Kampagnen in [!DNL Microsoft Advertising] replizieren](/help/search-social-commerce/manage/campaigns/google-campaign-replication-in-microsoft.md)
+    + [&#x200B; [!DNL Google Ads] Kampagnen in [!DNL Microsoft Advertising] replizieren](/help/search-social-commerce/manage/campaigns/google-campaign-replication-in-microsoft.md)
     + Kampagneneinstellungen nach Anzeigennetzwerk {#campaign-settings-by-network}
       + [[!DNL Baidu] Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md)
       + [[!DNL ChatGPT Ads] Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)
@@ -148,12 +148,12 @@ ht-degree: 2%
       + [[!DNL Yandex] Keyword-Einstellungen](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [Verwalten von Einkaufsproduktgruppen](/help/search-social-commerce/manage/product-groups-manage.md)
   + Implementieren von Kampagnen, Anzeigen und Konversionen mit eindeutigen Workflows {#special-workflows}
-    + [ [!DNL Google Ads] Erweiterte Konversionen für Leads implementieren](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [&#x200B; [!DNL Google Ads] Erweiterte Konversionen für Leads implementieren](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
     + [Implementieren [!DNL Google Ads] dynamischer Suchanzeigen](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
     + [Implementieren von  [!DNL Google Ads] Kampagnen mit maximaler Leistung](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
-    + [ [!DNL Google Ads] Einkaufskampagnen implementieren](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [&#x200B; [!DNL Google Ads] Einkaufskampagnen implementieren](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
     + [Implementieren von  [!DNL Microsoft Advertising] erweiterten Konversionen für Offline-Konversionen](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
-    + [ [!DNL Microsoft Advertising] Einkaufskampagnen implementieren](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
+    + [&#x200B; [!DNL Microsoft Advertising] Einkaufskampagnen implementieren](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + Berichte {#reports}
   + [Advertising Insights](/help/search-social-commerce/reports/insights.md)
   + Terminierte Berichte {#scheduled}
@@ -263,25 +263,25 @@ ht-degree: 2%
     + [Verfügbare Funktionen zum Verwalten von Konversionsmetriken](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [Generieren und Implementieren eines Adobe Advertising-Konversionsverfolgungs-Tags](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [Konversionsmetriken eines Werbetreibenden verwalten](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
-    + [ [!DNL ChatGPT Ads]  Pixel erstellen](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
-    + [ [!DNL ChatGPT Ads] Konversionsereignis erstellen](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
+    + [&#x200B; [!DNL ChatGPT Ads]  Pixel erstellen](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [&#x200B; [!DNL ChatGPT Ads] Konversionsereignis erstellen](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + Erweiterte Konvertierungen {#enhanced-conversions}
       + [Erstellen einer Konvertierungsaktion für eine  [!DNL Google Ads] erweiterte Konversion für Leads](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [Hochladen von Offline-Konversionsdaten für erweiterte Konversionen](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
-  + [ [!DNL Google Ads] Konversionswertregeln verwalten](/help/search-social-commerce/goals/conversion-value-rules-manage.md)
+  + [&#x200B; [!DNL Google Ads] Konversionswertregeln verwalten](/help/search-social-commerce/goals/conversion-value-rules-manage.md)
   + [Verwalten von Einschränkungen für Suchangebotseinheiten](/help/search-social-commerce/goals/constraints-manage.md)
 + Targeting {#targeting}
   + Zielgruppen {#audiences-new-ui}
     + [Verwalten von Audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md)
     + [Zielgruppenziele für [!DNL Google Ads]  und [!DNL Microsoft Advertising] verwalten](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
     + [Verwalten von Zielgruppenausschlüssen für [!DNL Google Ads] und [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
-  + [ [!DNL Google Ads] dynamische Suchziele verwalten](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
+  + [&#x200B; [!DNL Google Ads] dynamische Suchziele verwalten](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [Platzierungen verwalten](/help/search-social-commerce/targeting/placement-manage.md)
 + Bibliothek {#library}
   + [Anzeigen und Erstellen von Kreativ-Assets](/help/search-social-commerce/library/creative-asset-manage.md)
   + Erweiterungen {#extensions-new-ui}
     + [Verwalten freigegebener Sitelink-Erweiterungen](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
-    + [ [!DNL Google Ads] Freigegebene Callout-Erweiterungen verwalten](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
+    + [&#x200B; [!DNL Google Ads] Freigegebene Callout-Erweiterungen verwalten](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [Verwalten von Anzeigenerweiterungsverknüpfungen](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
   + [Händlercenter-Konten verwalten](/help/search-social-commerce/library/merchant-account-manage.md)
 + Tracking {#tracking}
@@ -335,7 +335,7 @@ ht-degree: 2%
         + [Verwalten von Anzeigennetzwerkkonten](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-manage.md)
         + [AMO-ID-Trackingcode für ein  [!DNL Google Ads] -Konto aktualisieren](/help/search-social-commerce/legacy-ui/campaign-management/accounts/update-amo-id-google.md)
       + [Händlercenter-Konten verwalten](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
-    + [ [!DNL Naver] Nur-Tracking-Konten implementieren](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
+    + [&#x200B; [!DNL Naver] Nur-Tracking-Konten implementieren](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
     + Verwalten von Kampagnen {#management}
       + [Optionen für die Verwaltung von Werbenetzwerkkampagnen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-management-options.md)
       + Verwalten von Daten in den Ansichten [!UICONTROL Campaigns] > [!UICONTROL Campaigns] {#campaigns}
@@ -395,11 +395,11 @@ ht-degree: 2%
           + [Status von Platzierungen und negativen Platzierungen ändern](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/placement-status-edit.md)
         + Automatisches Targeting {#auto-targets}
           + [Über [!DNL Google Ads] dynamische Suchziele](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/dynamic-search-target-about.md)
-          + [ [!DNL Google Ads] dynamische Suchziele verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/dynamic-search-target-manage.md)
+          + [&#x200B; [!DNL Google Ads] dynamische Suchziele verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/dynamic-search-target-manage.md)
         + Zielgruppen und Zielgruppenziele {#audiences-and-targets}
           + Zielgruppen {#audiences}
             + [Info über Zielgruppen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-about.md)
-            + [ [!DNL Google Ads] Zielgruppen für Kundenabgleich aus [!DNL Adobe] Zielgruppen erstellen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-adobe-audience.md)
+            + [&#x200B; [!DNL Google Ads] Zielgruppen für Kundenabgleich aus [!DNL Adobe] Zielgruppen erstellen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-adobe-audience.md)
             + [Erstellen einer Zielgruppe für den  [!DNL Google Ads] Kundenabgleich aus einer Adobe Campaign-E-Mail-Liste](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)
             + [Verwalten von Zielgruppen für den Kundenabgleich mithilfe von Kundendatenlisten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-from-customer-data-list.md)
             + [Verwalten dynamischer Remarketing-Audiences](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-dynamic-remarketing-manage.md)
@@ -409,8 +409,8 @@ ht-degree: 2%
         + Anzeigenerweiterungen {#ad-extensions}
           + [!DNL Google Ads] Legendenerweiterungen {#callouts}
             + [Über [!DNL Google Ads] Callout-Erweiterungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-about.md)
-            + [ [!DNL Google Ads] Callout-Erweiterungen verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-manage.md)
-            + [ [!DNL Google Ads] Freigegebene Callout-Erweiterungen mit Kampagnen oder Anzeigengruppen verknüpfen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-associate.md)
+            + [&#x200B; [!DNL Google Ads] Callout-Erweiterungen verwalten](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-manage.md)
+            + [&#x200B; [!DNL Google Ads] Freigegebene Callout-Erweiterungen mit Kampagnen oder Anzeigengruppen verknüpfen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/callout-extension-associate.md)
           + Sitelink-Erweiterungen {#sitelinks}
             + [Über Sitelink-Erweiterungen](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sitelink-extension-about.md)
             + [Verwalten von freigegebenen Sitelinks](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sitelink-extension-manage.md)
@@ -472,7 +472,7 @@ ht-degree: 2%
   + Insights und Berichte {#insights-reports}
     + Advertising Insights {#insights}
       + [Über [!UICONTROL Advertising Insights]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md)
-      + [ [!DNL Advertising Insight] generieren](/help/search-social-commerce/legacy-ui/advertising-insights/insight-generate.md)
+      + [&#x200B; [!DNL Advertising Insight] generieren](/help/search-social-commerce/legacy-ui/advertising-insights/insight-generate.md)
       + [Anzeigen oder Speichern einer  [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-view-save.md)
       + [Löschen von  [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-delete.md)
     + Berichte {#reports}
@@ -603,11 +603,11 @@ ht-degree: 2%
       + [Traffic- und Konversionsmetriken für  [!DNL Naver] Nur-Tracking-Konten hochladen](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-upload-metrics.md)
       + [Anforderungen an Metrikdaten für  [!DNL Naver] Nur-Tracking-Konten](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-data-requirements.md)
     + [Aktivieren der zusätzlichen Inventarsynchronisierung](/help/search-social-commerce/legacy-ui/tools/sync-inventory.md)
-    + [ [!DNL Google Ads] Kampagnen in [!DNL Microsoft Advertising] replizieren](/help/search-social-commerce/legacy-ui/tools/google-campaign-replication-in-microsoft.md)
+    + [&#x200B; [!DNL Google Ads] Kampagnen in [!DNL Microsoft Advertising] replizieren](/help/search-social-commerce/legacy-ui/tools/google-campaign-replication-in-microsoft.md)
   + Administration {#admin}
     + [Über Rollen](/help/search-social-commerce/legacy-ui/admin/role-about.md)
     + [Verwalten von Anmeldeinformationen für Ad Network Manager-Konten](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md)
-    + [ [!DNL Adobe] Audiences synchronisieren](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)
+    + [&#x200B; [!DNL Adobe] Audiences synchronisieren](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)
     + Konfigurieren von Datenquellen {#data-sources}
       + [Über die Synchronisierung von  [!DNL Google Analytics] Konversionsmetriken](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)
       + [Voraussetzungen für die Konfiguration einer  [!DNL Google Analytics] Datenquelle](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)

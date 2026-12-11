@@ -70,4 +70,4 @@ Sie können dynamische Suchanzeigen entweder einzeln oder mithilfe von Bulksheet
 
    Die Ziele definieren, ob das Anzeigennetzwerk alle oder eine Teilmenge der Seiten auf Ihrer Website verwendet, um Ihre dynamischen Suchanzeigen gezielt anzusprechen. Um die Leistung optimal zu verfolgen, konfigurieren Sie Ihre Kampagne mit einer Anzeigengruppe pro dynamischem Suchziel und schließen Sie eine Anzeigengruppe ein, die alle Kriterien berücksichtigt.
 
-1. Bearbeiten Sie bei Bedarf die Kampagneneinstellungen](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-edit), um das Kampagnenbudget anzupassen und den Traffic zu verfeinern, indem Sie zusätzliche Keywords aus der Kampagne ausschließen.[
+1. Bearbeiten Sie bei Bedarf die Kampagneneinstellungen[&#128279;](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-edit), um das Kampagnenbudget anzupassen und den Traffic zu verfeinern, indem Sie zusätzliche Keywords aus der Kampagne ausschließen.

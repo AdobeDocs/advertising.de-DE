@@ -46,7 +46,7 @@ Sie können Ihre Erstanbieter-Offline-Konversionsdaten - einschließlich gehasht
 
    1. Auf der Registerkarte [!UICONTROL Configure]:
 
-      1. (Optional) Um eine Vorlage mit allen [ erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL Download Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
+      1. (Optional) Um eine Vorlage mit allen [&#x200B; erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL Download Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
 
          Sie können die Datei bearbeiten, um Ihre Daten einzubeziehen und Ihre Änderungen zu speichern, und die Datei dann in das angegebene Anzeigennetzwerkkonto hochladen.
 
@@ -68,7 +68,7 @@ Sie können Ihre Erstanbieter-Offline-Konversionsdaten - einschließlich gehasht
 
 1. Select das Werbenetzwerk und dann das Konto.
 
-1. (Optional) Um eine Vorlage mit allen [ erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL View Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
+1. (Optional) Um eine Vorlage mit allen [&#x200B; erforderlichen Datenfeldern](#enhanced-conversions-leads-data) im Format [!DNL Microsoft Excel] herunterzuladen, klicken Sie auf **[!UICONTROL View Template]** und laden Sie dann die Datei gemäß dem normalen Verfahren Ihres Browsers herunter.
 
    Sie können die Datei bearbeiten, um Ihre Daten einzubeziehen und Ihre Änderungen zu speichern, und die Datei dann im nächsten Schritt hochladen.
 
