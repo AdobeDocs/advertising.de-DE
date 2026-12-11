@@ -142,7 +142,7 @@ Die folgenden Aufgaben sind erforderlich, um Konversionsverfolgungstags für Suc
 >
 >Um die erforderliche Tag-Erweiterung zu installieren, fragen Sie Ihren Organisationsadministrator nach dem Zugriff auf Datenerfassungsfunktionen in der Benutzeroberfläche, einschließlich der Berechtigung `manage_properties`.
 
-1. Installieren Sie in der Datenerfassungs-UI ](https://experience.adobe.com/#/data-collection/) von Adobe Advertising die Erweiterung [](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview):[
+1. Installieren Sie in der Datenerfassungs-UI [&#128279;](https://experience.adobe.com/#/data-collection/) von Adobe Advertising die Erweiterung [&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview):
 
    1. Öffnen Sie in der entsprechenden Eigenschaft den Erweiterungskatalog und wählen Sie **Adobe Advertising** aus.
 

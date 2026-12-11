@@ -36,6 +36,6 @@ DSP bietet KI-unterstützte Agenten, die Eingabeaufforderungen in natürlicher S
 
   * [Fehlerbehebung bei Leistungs- und Versandproblemen für Ihre Pakete und Platzierungen](/help/dsp/ai-assistant/troubleshooting-agent.md).
 
-  * [Suchen Sie im [Advertising DSP-Handbuch](/help/dsp/home.md) und im [Advertising Creative-Handbuch](/help/creative/home.md) nach der Produktdokumentation](/help/dsp/ai-assistant/documentation-search.md).
+  * [&#128279;](/help/dsp/ai-assistant/documentation-search.md)Suchen Sie im [Advertising DSP-Handbuch](/help/dsp/home.md) und im [Advertising Creative-Handbuch](/help/creative/home.md) nach der Produktdokumentation.
 
 * [Verwenden Sie den generativen KI-unterstützten Zielgruppen-Agenten in [!UICONTROL Audiences] > [!UICONTROL All Audiences], um neue wiederverwendbare Zielgruppen zu generieren](/help/dsp/audiences/reusable-audience-create.md), die Sie als Ziele oder Ausschlüsse für Ihre Platzierungen verwenden können.
