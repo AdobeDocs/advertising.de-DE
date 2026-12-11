@@ -17,7 +17,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: faa6de4fca9b018a704740bbdc3aa5369ee11721
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 0%
@@ -26,11 +26,11 @@ ht-degree: 0%
 
 <!-- Can remove this page when we move this into DSP help -->
 
-Sie können eine KI-gestützte Abfrage für alle [!DNL Creative] und (Advertiser mit Advertising DSP) [!DNL DSP] der -Dokumentation senden oder ein vollständiges Benutzerhandbuch für [!DNL Creative] öffnen. Wenn die Dokumentation Ihre Fragen nicht beantwortet, kontaktieren Sie uns.
+Sie können eine KI-gestützte Abfrage für alle [!DNL Creative] und (Advertiser mit Advertising DSP) [!DNL DSP] Dokumentationen senden oder ein vollständiges Benutzerhandbuch für [!DNL Creative] öffnen. Wenn die Dokumentation Ihre Fragen nicht beantwortet, kontaktieren Sie uns.
 
 ## Suchen nach Informationen über eine KI-gestützte Chat-Oberfläche
 
-Siehe &quot;[Suchen nach Produktdokumentation mithilfe einer KI-unterstützten Chat-Oberfläche](/help/dsp/agent-chat.md)&quot;.
+Siehe &quot;[Suchen nach Produktdokumentation mithilfe einer KI-unterstützten Chat-Schnittstelle](/help/dsp/ai-assistant/documentation-search.md)&quot;.
 
 ## Vollständiges Benutzerhandbuch öffnen
 
@@ -39,14 +39,14 @@ Um ein vollständiges Benutzerhandbuch zu öffnen, in dem die Verwendung aller F
 <!--
 ## Ask the Adobe Advertising community
 
-Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community?profile.language=de).
+Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community).
 -->
 
-## [!DNL Adobe]
+## Kontakt [!DNL Adobe]
 
 Gehen Sie bei Problemen mit Produkten oder Konten wie folgt vor:
 
-* (Werbetreibende mit Selbstbedienungsverträgen) Öffnen Sie ein Ticket für Ihr Unternehmen unter [https://experienceleague.adobe.com/home?lang=de#support](https://experienceleague.adobe.com/home?lang=de&support-tab=home#support).
+* (Werbetreibende mit Selbstbedienungsverträgen) Öffnen Sie ein Ticket für Ihr Unternehmen unter [https://experienceleague.adobe.com/home#support](https://experienceleague.adobe.com/home?support-tab=home#support).
 
   Wählen Sie für das Produkt &quot;[!UICONTROL Advertising - Creative]&quot; aus.
 

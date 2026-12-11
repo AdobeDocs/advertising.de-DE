@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '511'
 ht-degree: 0%
@@ -25,7 +25,7 @@ ht-degree: 0%
 
 Adobe Advertising verfolgt Konversionen, die aus Klicks auf Anzeigen resultieren, mithilfe von Adobe Advertising-Konversionsverfolgungstags, die in die Web-Seiten eingefügt werden, die geöffnet werden, wenn ein Konversionsereignis eintritt, z. B. eine „Erfolgsseite“. Die Tags enthalten eingebettete Informationen, um die Transaktionsdaten zusammen mit dem Adobe Advertising-Cookie des Benutzers an einen Tracking-Server zu senden, von dem aus die Transaktion dem entsprechenden Anzeigenklick oder der Impression gutgeschrieben wird (gemäß den Konversionszuordnungseinstellungen des Advertisers).
 
-Sie können [Konversionsverfolgungstags“ in &#x200B;](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md), Social und Commerce oder mithilfe von Tags in Adobe Experience Platform (früher Adobe Experience Platform Launch) generieren.
+Sie können [Konversionsverfolgungs-Tags](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md) in Search, Social und Commerce generieren oder Tags in Adobe Experience Platform (früher als Adobe Experience Platform Launch bezeichnet) verwenden.
 
 >[!NOTE]
 >
@@ -37,7 +37,7 @@ Für jeden Satz von Konversionsmetriken, den Sie verfolgen möchten, müssen Sie
 
 * HTML-Bild-Tags , um transparente Bilder (Pixel) mit 1 Pixel x 1 Pixel auf den Web-Seiten anzuzeigen, die für Endbenutzende unsichtbar sind. Verwenden Sie Bild-Tags nur, wenn das Unternehmen eine Richtlinie gegen die Verwendung von JavaScript-Tags hat.
 
-Weitere Informationen zu den Unterschieden zwischen den Tag-Typen finden Sie unter [FAQs zu Advertising Cloud-Konversionsverfolgungstags](/help/search-social-commerce/tracking/faqs-conversion-page-view-tracking-tags.md).
+Weitere Informationen zu den Unterschieden zwischen den Tag-Typen finden Sie unter &quot;[Häufig gestellte Fragen zu Advertising Cloud-Konversionsverfolgungstags](/help/search-social-commerce/tracking/faqs-conversion-page-view-tracking-tags.md)&quot;.
 
 >[!NOTE]
 >
@@ -67,9 +67,9 @@ Mit dem Konversionsverfolgungspixel kann Adobe Advertising Folgendes tun:
 >[!MORELIKETHIS]
 >
 >* [Konversionsverfolgungs-Optionen](conversion-tracking-about.md)
->* [Generieren und Implementieren eines Adobe Advertising-Konvertierungs-Tags](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)
->* [Format von JavaScript-Konversionsverfolgungstags Version 3](format-conversion-tag-jsv3.md)
->* [Format von JavaScript-Konversionsverfolgungstags, Version 2](format-conversion-tag-jsv2.md)
+>* [Konvertierungs-Tag für Adobe Advertising generieren und implementieren](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
+>* [Format der JavaScript-Konversionsverfolgungstags Version 3](format-conversion-tag-jsv3.md)
+>* [Format der JavaScript-Konversionsverfolgungstags, Version 2](format-conversion-tag-jsv2.md)
 >* [Format der Tracking-Tags für die Bildkonvertierung](format-conversion-tag-image.md)
 >* [Häufig gestellte Fragen zu Konversions- und Seitenansichts-Tracking-Tags](faqs-conversion-page-view-tracking-tags.md)
 >* [Das Adobe Advertising JavaScript-Konversionszuordnungs-Tag](/help/search-social-commerce/tracking/itp-conversion-mapping-tag.md)

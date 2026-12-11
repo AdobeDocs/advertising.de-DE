@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fc59d590863f0014c5d0466019f1d7f787b23744
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '381'
 ht-degree: 0%
@@ -37,15 +37,15 @@ Adobe Advertising DSP (DSP) verbessert die Medienstrategien von Werbetreibenden 
 
 * [**Geräteübergreifende Lösungen**](features/cross-device-solutions.md): Die DSP-Integration mit [!DNL LiveRamp] ermöglicht es Ihnen, Ihre Zielgruppe auf alle bekannten Geräte eines Verbrauchers zu erweitern und Frequenzbeschränkungen anzuwenden und die Attribution auf diesen Geräten zu messen.
 
-* [**Media Quality Suite**](features/brand-safety-media-quality.md): DSP verfolgt einen proaktiven Ansatz für Probleme, die sich auf Ihre Marken- und Werbeinvestitionen auswirken können. Die DSP Media Quality Suite ist zu 100 % transparent und verfolgt einen vielseitigen Ansatz, um den Schutz der Investitionen von Werbetreibenden sicherzustellen. Dazu gehören Markensicherheit, Sichtbarkeit, Betrugsschutz und [!DNL Ads.Txt].
+* [**Medienqualitäts-Suite**](features/brand-safety-media-quality.md): DSP geht Probleme, die sich auf Ihre Marken- und Werbeinvestitionen auswirken können, proaktiv an. Die DSP Media Quality Suite ist zu 100 % transparent und verfolgt einen vielseitigen Ansatz, um den Schutz der Investitionen von Werbetreibenden sicherzustellen. Dazu gehören Markensicherheit, Sichtbarkeit, Betrugsschutz und [!DNL Ads.Txt].
 
 * **[Integrationen mit Adobe Analytics, Adobe Customer Journey Analytics, Adobe Audience Manager, Adobe Target und Adobe Experience Platform](/help/integrations/home.md)**: Durch Integrationen mit Ihren bestehenden Adobe-Produkten können Sie Ihre First-Party-Daten maximieren und die Werbung auf dieselbe Ebene stellen wie die übrigen geschäftlichen Erkenntnisse.
 
-* [**Premiere Connected TV-Erlebnis mit [!DNL Roku]**](/help/dsp/inventory/roku-inventory.md): [!DNL Roku] und DSP haben eine einzigartige Partnerschaft, die es Ihnen ermöglicht, Ihre Erstanbieter- und Drittanbieterdaten im gesamten [!DNL Roku] zu aktivieren, um Zielgruppen auf dem großen Bildschirm in großem Umfang effizient zu erreichen. Durch die Nutzung der einzigen Plattform mit der Möglichkeit zur Synchronisierung mit [!DNL Roku]-IDs können Marketing-Experten deterministische 1:1-Targeting mit Präzision und Genauigkeit nutzen sowie auf [!DNL Roku] Inventar und eindeutige Messeinblicke zugreifen.
+* [**Premiere Connected TV Experience mit [!DNL Roku]**](/help/dsp/inventory/roku-inventory.md): [!DNL Roku] und DSP haben eine einzigartige Partnerschaft, die es Ihnen ermöglicht, Ihre Erstanbieter- und Drittanbieterdaten im gesamten [!DNL Roku]-Inventar zu aktivieren, um Zielgruppen auf dem großen Bildschirm skaliert effizient zu erreichen. Durch die Nutzung der einzigen Plattform mit der Möglichkeit, mit [!DNL Roku] IDs zu synchronisieren, können Marketing-Experten deterministische 1:1-Zielgruppenbestimmung mit Präzision und Genauigkeit nutzen sowie auf [!DNL Roku] Bestand und eindeutige Messeinblicke zugreifen.
 
-* [**KI-unterstützte Funktionen**](/help/dsp/introduction/features/ai-agents.md): DSP bietet KI-unterstützte Agenten, einschließlich eines einheitlichen KI-Assistenten, mit dem Sie wiederverwendbare Zielgruppen erstellen, Berichte generieren, Leistungsprobleme beheben sowie Anweisungen und Best Practices zur Produktnutzung finden können.
+* [**KI-unterstützte Funktionen**](/help/dsp/ai-assistant/ai-assistant-about.md): DSP bietet KI-unterstützte Agenten, einschließlich eines einheitlichen KI-Assistenten, mit denen Sie wiederverwendbare Zielgruppen erstellen, Berichte generieren, Leistungsprobleme beheben sowie Anweisungen und Best Practices zur Produktnutzung finden können.
 
 >[!MORELIKETHIS]
 >
->* [Video: Einführung in Advertising DSP](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/intro.html?lang=de)
->* [Video: DSP-Kontostruktur und Benutzeroberfläche](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/ui.html?lang=de)
+>* [Video: Einführung in Advertising DSP](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/intro.html)
+>* [Video: Struktur und Benutzeroberfläche des DSP-Kontos](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/ui.html)
