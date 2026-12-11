@@ -73,5 +73,5 @@ Sie können die Analyse weiter verbessern, indem Sie ein Stapeldiagramm verwende
 >* [Grundlagen von [!DNL Analytics Marketing Channels]](mc-overview.md)
 >* [Verwenden von Adobe Advertising-IDs zum Erstellen [!DNL Marketing Channels] von Verarbeitungsregeln](mc-ids.md)
 >* [Warum Kanaldaten zwischen Adobe Advertising und  [!DNL Marketing Channels]](mc-data-variances.md) variieren können
->* [Video: Verwendung von [!DNL Marketing Channels] für Adobe Advertising-Berichte](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html)
+>* [Video: Verwendung von [!DNL Marketing Channels] für Adobe Advertising-Berichte](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html?lang=de)
 >* [Überblick über [!DNL Analytics for Advertising]](/help/integrations/analytics/overview.md)
