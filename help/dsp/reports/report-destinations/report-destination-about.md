@@ -1,6 +1,6 @@
 ---
 title: Über Berichtsziele
-description: Erfahren Sie mehr über die Verwaltung von Versandspeicherorten für Ihre benutzerspezifischen Berichte.
+description: Erfahren Sie mehr über die Verwaltung von Versandspeicherorten für Ihre benutzerdefinierten Berichte.
 feature: DSP Custom Reports
 exl-id: f1cc7a0d-13cb-4a27-816b-897f373984a6
 TQID: 'https://experienceleague.adobe.com/l9Fbughu2gYhR6rZujlWI0NNXtvMXtk3flVcmYZTceQ'
@@ -18,29 +18,30 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # Über Berichtsziele
 
-Sie können Versandspeicherorte, so genannte *[!DNL report destinations]*, für Ihre benutzerspezifischen Berichte erstellen und verwalten. Nachdem Sie die Berichtsziele konfiguriert haben, können Sie jeden Ihrer benutzerdefinierten Berichte so einrichten, dass er an einen oder mehrere Standorte eines einzelnen Zieltyps gesendet wird. Nachdem Sie einen Bericht gespeichert haben, können Sie den Zieltyp nicht mehr ändern.
+Sie können Versandspeicherorte namens *[!DNL report destinations]* für Ihre benutzerdefinierten Berichte erstellen und verwalten. Nachdem Sie die Berichtsziele konfiguriert haben, können Sie jeden Ihrer benutzerdefinierten Berichte so einrichten, dass er an einen oder mehrere Standorte eines einzelnen Zieltyps gesendet wird. Nachdem Sie einen Bericht gespeichert haben, können Sie den Zieltyp nicht mehr ändern.
 
-## [!UICONTROL Destination Types] verfügbar
+## Verfügbar [!UICONTROL Destination Types]
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * FTP-SSL (in der Betaversion)
+* [!DNL Google Sheets]: Das gespeicherte Ziel enthält Anmeldedaten für Service-Konten. Jeder Bericht gibt seine Zieltabelle und sein Arbeitsblatt separat an, und das Berichtsformular akzeptiert eine aktive Zielgruppe. Informationen zur Verwendung der bereitgestellten Daten in [!DNL Google Data Studio] Dashboards finden Sie unter &quot;[Verwenden benutzerdefinierter Berichtsdaten in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)&quot;.
+* SFTP
 
 >[!NOTE]
 >
 > Sie können Ihre benutzerdefinierten Berichte auch an E-Mail-Empfänger senden, für die kein gespeichertes Berichtsziel erforderlich ist. Sie können in den Berichtseinstellungen E-Mail-Empfänger anstelle gespeicherter Ziele angeben.
 
-## Die [!UICONTROL Report Destinations]
+## Die Ansicht [!UICONTROL Report Destinations]
 
-Die [!UICONTROL Report Destinations] Ansicht zeigt alle Ihre vorhandenen Ziele und die Anzahl der mit jedem verknüpften Berichte an. Sie können die Liste nach Zieltyp filtern.
+Die Ansicht [!UICONTROL Report Destinations] zeigt alle Ihre vorhandenen Ziele und die Anzahl der mit jedem verknüpften Berichte an. Sie können die Liste nach Zieltyp filtern.
 
 Sie können in dieser Ansicht neue Ziele erstellen und vorhandene Ziele bearbeiten und löschen.
 
@@ -52,7 +53,7 @@ Sie können in dieser Ansicht neue Ziele erstellen und vorhandene Ziele bearbeit
 
 >[!MORELIKETHIS]
 >
->* [Erstellen eines Berichtsziels](/help/dsp/reports/report-destinations/report-destination-create.md)
->* [Berichtszieleinstellungen](/help/dsp/reports/report-destinations/report-destination-settings.md)
->* [Bearbeiten eines [!UICONTROL Report Destination]](/help/dsp/reports/report-destinations/report-destination-edit.md)
->* [Löschen eines Berichtsziels](/help/dsp/reports/report-destinations/report-destination-delete.md)
+>* [Berichtsziel erstellen](/help/dsp/reports/report-destinations/report-destination-create.md)
+>* [Einstellungen für Berichtsziele](/help/dsp/reports/report-destinations/report-destination-settings.md)
+>* [Eine [!UICONTROL Report Destination]](/help/dsp/reports/report-destinations/report-destination-edit.md) bearbeiten
+>* [Berichtsziel löschen](/help/dsp/reports/report-destinations/report-destination-delete.md)

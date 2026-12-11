@@ -4,9 +4,9 @@ user-guide-title: Handbuch zu Advertising DSP
 user-guide-description: Erfahren Sie mehr über die wichtigsten Funktionen, Aufgaben, Einstellungen und andere Ressourcen, die für die Verwaltung, Optimierung und Berichterstellung für Ihre Strategien rund um Display-Anzeigen mit Advertising DSP erforderlich sind.
 breadcrumb-title: Handbuch zu DSP
 index: true
-source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 3%
 ---
 
@@ -216,6 +216,7 @@ ht-degree: 3%
   + [Benutzerdefinierte Berichtseinstellungen](/help/dsp/reports/report-settings.md)
   + [Verfügbare Berichtsspalten](/help/dsp/reports/report-columns.md)
   + [Häufig gestellte Fragen zu benutzerdefinierten Berichten](/help/dsp/reports/faq-reports.md)
+  + [Verwenden benutzerdefinierter Berichtsdaten in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)
   + Berichtsziele {#report-destinations}
     + [Über Berichtsziele](/help/dsp/reports/report-destinations/report-destination-about.md)
     + [Erstellen eines Berichtsziels](/help/dsp/reports/report-destinations/report-destination-create.md)
