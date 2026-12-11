@@ -75,13 +75,13 @@ Diese Seite enthält Informationen zu allen Kontotypen, einschließlich der Einr
 
    1. Konversionsverfolgung einrichten. Je nach Implementierung kann dies das Hinzufügen von Konversionsverfolgungs-Tags zu den Web-Seiten des Werbetreibenden und/oder die Einrichtung einer täglichen Feed-Drop für Konversionsdaten beinhalten, die der Werbetreibende separat erfasst hat.
 
-      Wenn Sie den Konversionsverfolgungs-Service von Adobe Advertising verwenden, können Sie [Konversionsverfolgungs-Tags](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md) in Search, Social und Commerce generieren oder [Tags von Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html) (früher als Adobe Experience Platform Launch bezeichnet) verwenden.
+      Wenn Sie den Konversionsverfolgungs-Service von Adobe Advertising verwenden, können Sie [Konversionsverfolgungs-Tags](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md) in Search, Social und Commerce generieren oder [Tags von Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html?lang=de) (früher als Adobe Experience Platform Launch bezeichnet) verwenden.
 
    1. Validieren Sie die nachverfolgten Daten.
 
    Weitere Informationen zum Einrichten des Trackings finden Sie im Kapitel „Tracking“.
 
-1. (Werbetreibende mit Adobe Analytics) [Integrieren von Adobe Advertising und Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html), damit sie Daten austauschen können.
+1. (Werbetreibende mit Adobe Analytics) [Integrieren von Adobe Advertising und Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=de), damit sie Daten austauschen können.
 
 1. (Damit Search, Social und Commerce die Ziele für Gebote, Kampagnenbudgets und/oder Kampagnen-Bid-Strategien optimieren können, [nur unterstützte Kampagnentypen](/help/search-social-commerce/introduction/supported-inventory.md)) [Die Kampagne einem Portfolio zuweisen](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md).
 
