@@ -12,22 +12,20 @@ role_v2:
     internal-label: User
 source-git-commit: a6ab21a588f5b069ea0783dee711f52d906a46f9
 workflow-type: tm+mt
-source-wordcount: 1085
+source-wordcount: '1085'
 ht-degree: 0%
-
 ---
-
-# Verwalten von Markenprofilen in [!DNL Advertising Creative]
+# Markenprofile in [!DNL Advertising Creative] verwalten
 
 *Beta-Funktion*
 
-Ein Markenprofil speichert die visuelle Identität Ihrer Marke und Ihre Messaging-Identität - einschließlich Ihres Logos, Ihrer Farbpalette, Ihrer Sprachrichtlinien, Ihrer Bildstandards und kanalspezifischer Kopierrichtlinien -, sodass der KI-Agent von [!DNL Creative] Anzeigeninhalte generieren kann, die innerhalb Ihrer Markenrichtlinien bleiben.
+Ein Markenprofil speichert die visuelle Identität Ihrer Marke und Ihre Messaging-Identität, einschließlich Ihres Logos, Ihrer Farbpalette, Ihrer Sprachrichtlinien, Ihrer Bildstandards und kanalspezifischer Kopierrichtlinien, sodass der KI-Agent von [!DNL Creative] Anzeigeninhalte generieren kann, die innerhalb Ihrer Markenrichtlinien bleiben.
 
 Wenn Sie in [!UICONTROL Creative Studio] Anzeigen erstellen, verwendet der KI-Agent Markenprofilinformationen, um die Inhaltserstellung in Ihrer spezifischen Marke zu ermöglichen. Empfehlungen für Überschriften, CTAs, Hintergrundbilder und Farben spiegeln den Stil und den Ton Ihrer Marke wider, ohne dass Sie Ihre Marke in jeder Anzeigenerstellungssitzung neu beschreiben müssen.
 
-## Die [!UICONTROL Brands]
+## Die Ansicht [!UICONTROL Brands]
 
-In der [!UICONTROL Brands] werden alle Markenprofile aufgelistet, die mit Ihrem [!DNL Creative]-Konto verknüpft sind. Auf jeder Profilkarte werden der Markenname, das Logo und das Datum der letzten Änderung des Profils angezeigt.
+Die Ansicht [!UICONTROL Brands] listet alle Markenprofile auf, die mit Ihrem [!DNL Creative]-Konto verknüpft sind. Auf jeder Profilkarte werden der Markenname, das Logo und das Datum der letzten Änderung des Profils angezeigt.
 
 ### Verfügbare Aktionen
 
@@ -37,13 +35,13 @@ Die folgenden Aktionen sind für einige Benutzerrollen verfügbar.
 
 * Für jedes Markenprofil:
 
-   * [Bearbeiten eines Markenprofils](#edit-a-brand-profile)
+  * [Bearbeiten eines Markenprofils](#edit-a-brand-profile)
 
-   * [Duplizieren eines Markenprofils](#duplicate-a-brand-profile)
+  * [Duplizieren eines Markenprofils](#duplicate-a-brand-profile)
 
-   * [Ändern des Miniaturbilds für ein Markenprofil](#change-thumbnail-brand-profile)
+  * [Ändern des Miniaturbilds für ein Markenprofil](#change-thumbnail-brand-profile)
 
-   * [Löschen eines Markenprofils](#delete-a-brand-profile)
+  * [Löschen eines Markenprofils](#delete-a-brand-profile)
 
 ## Erstellen eines Markenprofils {#create-a-brand-profile}
 
@@ -53,7 +51,7 @@ Die folgenden Aktionen sind für einige Benutzerrollen verfügbar.
 
 1. Klicken Sie auf **[!UICONTROL + Add brand]**.
 
-1. Wählen Sie den entsprechenden Advertiser aus, geben Sie einen eindeutigen **[!UICONTROL Brand name]** ein und klicken Sie auf **[!UICONTROL Add brand]**.
+1. Select den entsprechenden Advertiser, geben Sie einen eindeutigen **[!UICONTROL Brand name]** ein und klicken Sie auf **[!UICONTROL Add brand]**.
 
    Die Seite mit den Markendetails wird geöffnet, wobei die Registerkarte **[!UICONTROL Overview]** aktiv ist.
 
@@ -69,7 +67,7 @@ Die folgenden Aktionen sind für einige Benutzerrollen verfügbar.
 
 1. Klicken Sie auf das Markenprofil, das Sie bearbeiten möchten.
 
-1. Aktualisieren Sie [Markenprofileinstellungen](#brand-profile-settings) auf jeder beliebigen Registerkarte.
+1. Die [Markenprofileinstellungen](#brand-profile-settings) auf einer beliebigen Registerkarte aktualisieren.
 
 1. Klicken Sie auf **[!UICONTROL Save]**.
 
@@ -83,7 +81,7 @@ Durch das Duplizieren eines Markenprofils wird ein neues Profil mit denselben Ei
 
 1. Klicken Sie auf der Karte Marke auf **[!UICONTROL ...]** > **[!UICONTROL Duplicate]**.
 
-1. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Duplicate brand]**.
+1. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Duplicate brand]**.
 
 1. (Optional) Bearbeiten Sie die Profileinstellungen und klicken Sie dann auf **[!UICONTROL Save]**.
 
@@ -113,17 +111,17 @@ Sie können ein Markenprofil aus der Markenliste oder auf der Seite mit den Mark
 
 1. Klicken Sie auf der Karte Marke auf **[!UICONTROL ...]** > **[!UICONTROL Delete]**.
 
-1. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Delete]**.
+1. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Delete]**.
 
-**Auf der Seite mit den Markendetails:**
+**Von der Seite mit den Markendetails:**
 
 1. Klicken Sie im Hauptmenü auf **[!UICONTROL Brands]**.
 
 1. Klicken Sie auf das Markenprofil, das Sie löschen möchten.
 
-1. Klicken Sie auf **[!UICONTROL Brand actions]** und wählen Sie **[!UICONTROL Delete]** aus.
+1. Klicken Sie auf **[!UICONTROL Brand actions]** und wählen Sie **[!UICONTROL Delete]**.
 
-1. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Delete]**.
+1. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Delete]**.
 
 ## Einstellungen des Markenprofils {#brand-profile-settings}
 
@@ -137,13 +135,13 @@ Zeigt den Markennamen an. Um eine Beschreibung hinzuzufügen, klicken Sie auf **
 
 (Optional) Definieren Sie die Sprach- und Messaging-Standards der Marke. Der KI-Agent verwendet diese Richtlinien beim Generieren von Überschriften und Kopien.
 
-* **[!UICONTROL Tone & Voice]:** (Optional) Wörter oder Ausdrücke, die den allgemeinen Ton beschreiben. Beispiele: „professionell“, „autoritär“ oder „spielerisch“.
+* **[!UICONTROL Tone & Voice]:** (Optional) Wörter oder Ausdrücke, die den Gesamtton beschreiben. Beispiele: „professionell“, „autoritär“ oder „spielerisch“.
 
-* **[!UICONTROL Brand Values]:** (Optional) Kernwerte zum Abbilden in Nachrichten. Beispiele: „Innovation“, „Nachhaltigkeit“ oder „Community“.
+* **[!UICONTROL Brand Values]:** (Optional) Kernwerte, die in Nachrichten berücksichtigt werden sollen. Beispiele: „Innovation“, „Nachhaltigkeit“ oder „Community“.
 
-* **[!UICONTROL Editorial Guidelines]:** (Optional) Regeln schreiben, die befolgt werden sollen. Beispiele: „Immer Aktiv-Formulierungen verwenden“ oder „Überschriften für Groß- und Kleinschreibung verwenden“.
+* **[!UICONTROL Editorial Guidelines]:** (Optional) Es müssen Regeln geschrieben werden. Beispiele: „Immer Aktiv-Formulierungen verwenden“ oder „Überschriften für Groß- und Kleinschreibung verwenden“.
 
-* **[!UICONTROL Editorial Restrictions]:** (Optional) Regeln zum Vermeiden schreiben. Beispiele: „Vermeiden Sie den Jargon“, „stellen Sie keine Preisangaben auf“ oder „Verwenden Sie niemals Namen von Mitbewerbern“.
+* **[!UICONTROL Editorial Restrictions]:** (Optional) Schreiben von Regeln zum Vermeiden. Beispiele: „Vermeiden Sie den Jargon“, „stellen Sie keine Preisangaben auf“ oder „Verwenden Sie niemals Namen von Mitbewerbern“.
 
 ### [!UICONTROL Image guidelines]
 
@@ -151,15 +149,15 @@ Zeigt den Markennamen an. Um eine Beschreibung hinzuzufügen, klicken Sie auf **
 
 Für die erste Kategorie sind bereits Felder vorhanden. Um eine Kategorie hinzuzufügen, klicken Sie auf **[!UICONTROL Add Category Name]** und geben Sie die neuen Kategorieeinstellungen ein.
 
-Um eine Kategorie zu löschen, klicken Sie ![Löschen](/help/creative/assets/delete.png "Löschen") neben dem Kategorienamen. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Delete]**.
+Um eine Kategorie zu löschen, klicken Sie neben dem Kategorienamen auf ![Löschen](/help/creative/assets/delete.png "Löschen"). Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Delete]**.
 
 * **[!UICONTROL Category Name]:** Die Bildkategorie. Beispiele: „Produktfotografie“ oder „Lifestyle“
 
 * **[!UICONTROL Description]:** (Optional) Eine Beschreibung der Kategorie.
 
-* **[!UICONTROL Content Type]:** Der Bildtyp: *[!UICONTROL Art]* (für eine anschaulichere Bilderstellung) oder *[!UICONTROL Photo]* (für eine realistischere Bilderstellung).
+* **[!UICONTROL Content Type]:** Der Bildtyp: *[!UICONTROL Art]* (für eine eher illustrative Bilderstellung) oder *[!UICONTROL Photo]* (für eine realistischere Bilderstellung).
 
-* **[!UICONTROL Composition]:** (optional) Kompositionsleitfaden. Bis zu fünf Elemente einbeziehen. Beispiele: „Zentriertes Subjekt“ oder „Drittelregel“.
+* **[!UICONTROL Composition]:** (optional) Kompositionsanleitung. Bis zu fünf Elemente einbeziehen. Beispiele: „Zentriertes Subjekt“ oder „Drittelregel“.
 
 * **[!UICONTROL Environment]:** (Optional) Einstellung oder Umgebungsleitfaden. Bis zu fünf Elemente einbeziehen. Beispiele: „Outdoor“, „Studio Background“ oder „Urban Setting“.
 
@@ -167,7 +165,7 @@ Um eine Kategorie zu löschen, klicken Sie ![Löschen](/help/creative/assets/del
 
 * **[!UICONTROL Lighting]:** (Optional) Beleuchtungsanleitung. Bis zu fünf Elemente einbeziehen. Beispiele: „Weiches natürliches Licht“ oder „Vermeiden Sie harte Schatten“.
 
-* **[!UICONTROL Mood]:** (Optional) Stimmungsführung. Bis zu fünf Elemente einbeziehen. Beispiele: „erstrebenswert“ oder „warm und zugänglich“.
+* **[!UICONTROL Mood]:** (Optional) Stimmungsanleitung. Bis zu fünf Elemente einbeziehen. Beispiele: „erstrebenswert“ oder „warm und zugänglich“.
 
 * **[!UICONTROL Restrictions]:** (Optional) Was zu vermeiden ist. Bis zu fünf Elemente einbeziehen. Beispiele: „Keine Stock-Foto-Ästhetik“ oder „Vermeiden Sie belebte Hintergründe.“
 
@@ -185,7 +183,7 @@ Um eine Kategorie zu löschen, klicken Sie ![Löschen](/help/creative/assets/del
 
 * **[!UICONTROL Body]:** (Optional) Anleitung für Textkörper-Kopie.
 
-* **[!UICONTROL CTA]:** (Optional) Anleitung für call-to-action-Text. Beispiele: Bevorzugte CTA-Phrasen.
+* **[!UICONTROL CTA]:** (Optional) Anleitungen für call-to-action-Text. Beispiele: Bevorzugte CTA-Phrasen.
 
 * **[!UICONTROL Examples]:** (Optional) Beispiel-Anzeigenkopie (Überschrift, Unterüberschrift, Hauptteil und CTA), die den <!-- Just one set of guidelines as of 7/9: channel's --> angegebenen Stil veranschaulicht. Um Beispiele für die auf Ihren Richtlinien basierende Anzeigenkopie anzuzeigen, klicken Sie auf **[!UICONTROL Create example]**.
 
@@ -197,11 +195,11 @@ So laden Sie eine oder mehrere Markenlogo-Dateien mit derselben Kategorie und Be
 
 1. Klicken Sie auf **[!UICONTROL Add Logo].**
 
-1. Geben Sie für die **[!UICONTROL Category]** an, ob es sich bei den Logos um *[!UICONTROL Primary]* oder *[!UICONTROL Secondary]* Logos handelt. Der KI-Agent verwendet die Kategorie, um ein passendes Logo auszuwählen.
+1. Geben Sie für **[!UICONTROL Category]** an, ob es sich bei den Logos um die *[!UICONTROL Primary]*- oder *[!UICONTROL Secondary]*-Logos handelt. Der KI-Agent verwendet die Kategorie, um ein passendes Logo auszuwählen.
 
 1. (Optional) Geben Sie eine **[!UICONTROL Description]** für die Logos ein. Die maximale Länge beträgt 500 Zeichen.
 
-1. Ziehen Sie Dateien in das Feld oder klicken Sie auf **[!UICONTROL Browse]** und wählen Sie Dateien auf Ihrem Gerät oder Netzwerk aus.
+1. Ziehen Sie Dateien in das Feld oder klicken Sie auf **[!UICONTROL Browse]** und wählen Sie die Dateien auf Ihrem Gerät oder Netzwerk aus.
 
 1. Klicken Sie auf **[!UICONTROL Add logos]**.
 
@@ -211,9 +209,9 @@ So laden Sie eine oder mehrere Markenlogo-Dateien mit derselben Kategorie und Be
 
    * Um die Logo-Einstellungen zu bearbeiten, klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Edit]**. Bearbeiten Sie die Einstellungen und klicken Sie auf **[!UICONTROL Save]**.
 
-   * Um eine Logodatei gemäß Ihren Browser-Download-Einstellungen herunterzuladen, klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Download]**.*
+   * Um eine Logodatei gemäß den Download-Einstellungen Ihres Browsers herunterzuladen, klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Download]**.*
 
-   * Um ein Logo aus den Markeneinstellungen zu entfernen, klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Delete]**. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Delete]**.
+   * Um ein Logo aus den Markeneinstellungen zu entfernen, klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Delete]**. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Delete]**.
 
 ### [!UICONTROL Colors]
 
@@ -227,7 +225,7 @@ So erstellen Sie eine Palette:
 
 1. Schließen Sie mindestens zwei Farben in die Palette ein, bevor Sie die Palette speichern können. Für jede Farbe:
 
-   1. Klicken Sie in der Palette auf **[!UICONTROL Add color]** .
+   1. Klicken Sie in der Palette auf **[!UICONTROL Add color]**.
 
    1. Geben Sie den Farbnamen ein.
 
@@ -241,7 +239,7 @@ So erstellen Sie eine Palette:
 
       * Um die Farbeinstellungen zu bearbeiten, klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Edit]**. Bearbeiten Sie die Einstellungen und klicken Sie auf **[!UICONTROL Save]**.
 
-      * Um eine Farbe aus einer Palette zu entfernen, klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Delete]**. Klicken Sie in der Bestätigungsmeldung auf **[!UICONTROL Delete]**.
+      * Zum Entfernen einer Farbe aus einer Palette klicken Sie auf **[!UICONTROL ...]** > **[!UICONTROL Delete]**. Klicken Sie in der Bestätigungsnachricht auf **[!UICONTROL Delete]**.
 
 >[!MORELIKETHIS]
 >
