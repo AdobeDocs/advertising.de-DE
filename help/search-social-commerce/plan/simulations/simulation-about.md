@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '1241'
+source-wordcount: '1245'
 ht-degree: 0%
 ---
 # Über Simulationen
 
 *Beta-Funktion*
 
-Simulationsberichte zeigen den geschätzten Grenzwert der Kosten im Verhältnis zum Ziel, die Kosten, die Anzahl der Klicks und den Zielwert, den Sie für ein Portfolio auf verschiedenen Ausgabenebenen (Kosten) und den entsprechenden Tagesbudgets oder anderen Zielen erwarten können. Sie können optional [Ansicht anpassen](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md) um zusätzliche Traffic-Metriken, Simulationseinstellungen und nur einen bestimmten Simulationstyp ([!UICONTROL Weekly] oder [!UICONTROL Custom]) anzuzeigen.
+Simulationsberichte zeigen den geschätzten Grenzwert der Kosten im Verhältnis zum Ziel, die Kosten, die Anzahl der Klicks und den Zielwert, den Sie für ein Portfolio auf verschiedenen Ausgabenebenen (Kosten) und den entsprechenden Tagesbudgets oder anderen Zielen erwarten können. Sie können optional die Ansicht](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md) anpassen, um zusätzliche Traffic-Metriken, Simulationseinstellungen und nur einen bestimmten Simulationstyp ([!UICONTROL Weekly] oder [!UICONTROL Custom]) anzuzeigen.[
 
 <!--
  Not available as of 6/21/25:
@@ -48,9 +48,9 @@ When the portfolio has a daily budget, you can optionally change the portfolio's
 
 ### Automatisierte wöchentliche Simulationen
 
-Search, Social und Commerce führen Simulationsberichte unter Verwendung der aktuellen Portfolioeinstellungen automatisch wöchentlich aus. Automatisierte wöchentliche Simulationen sind nur für Zeiträume verfügbar, in denen das Portfolio ([&#x200B; oder aktiv) &#x200B;](/help/search-social-commerce/manage/portfolios/portfolio-about.md).
+Search, Social und Commerce führen Simulationsberichte unter Verwendung der aktuellen Portfolioeinstellungen automatisch wöchentlich aus. Automatisierte wöchentliche Simulationen sind nur für Zeiträume verfügbar, in denen das Portfolio [optimiert oder aktiv ist](/help/search-social-commerce/manage/portfolios/portfolio-about.md).
 
-Sie können [wöchentliche Simulationen für bis zu 100 Portfolios für ein ausgewähltes Ausführungsdatum aus der [!UICONTROL Portfolios] Ansicht herunterladen](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md#download-simulations) oder [einzelne Simulationen aus der [!UICONTROL Simulations] Ansicht herunterladen](simulation-download.md).
+Sie können [wöchentliche Simulationen für bis zu 100 Portfolios für ein ausgewähltes Ausführungsdatum von der [!UICONTROL Portfolios]-Ansicht herunterladen](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md#download-simulations), oder [einzelne Simulationen von der [!UICONTROL Simulations]-Ansicht herunterladen](simulation-download.md).
 
 #### Heruntergeladene wöchentliche Simulationen
 
@@ -58,11 +58,11 @@ Sie können wöchentliche Simulationen als einzelne Arbeitsmappen herunterladen 
 
 #### Wöchentliche Simulationsdetails auf dem Bildschirm
 
-Simulationsdetails auf dem Bildschirm zeigen visuelle und tabellarische Einblicke auf Portfolioebene. Für Daten nach Kampagne, Anzeigengruppen, Gebotseinheiten oder Gerät [laden Sie stattdessen die Simulation &#x200B;](simulation-download.md).
+Simulationsdetails auf dem Bildschirm zeigen visuelle und tabellarische Einblicke auf Portfolioebene. Für Daten nach Kampagne, Anzeigengruppen, Gebotseinheiten oder Gerät laden Sie [stattdessen die Simulation herunter](simulation-download.md).
 
 ##### Diagrammansicht
 
-Die Diagrammansicht zeigt für jedes der 20 Ausgabenebenen den erwarteten Zielwert oder eine andere angegebene Metrik ([!UICONTROL Y-Axis Metric]<!-- I see Objective Value, Cost, Clicks, the metrics in the portfolio's objective, and then a couple of other conversion metrics. Where do the other conversion metrics come from? -->) für das Ausgabenziel an. Das Diagramm identifiziert den Zielmittelpunkt, und Sie können optional den Zielmittelpunkt ändern, um die prognostizierten Daten mithilfe dieses Werts anzuzeigen. Halten Sie den Cursor über einen beliebigen Punkt im Diagramm, um die Daten für diesen Punkt anzuzeigen.
+Die Diagrammansicht zeigt den erwarteten Zielwert oder eine andere angegebene Metrik ([!UICONTROL Y-Axis Metric]<!-- I see Objective Value, Cost, Clicks, the metrics in the portfolio's objective, and then a couple of other conversion metrics. Where do the other conversion metrics come from? -->) für das Ausgabenziel für jede der 20 Ausgabenebenen an. Das Diagramm identifiziert den Zielmittelpunkt, und Sie können optional den Zielmittelpunkt ändern, um die prognostizierten Daten mithilfe dieses Werts anzuzeigen. Halten Sie den Cursor über einen beliebigen Punkt im Diagramm, um die Daten für diesen Punkt anzuzeigen.
 
 Sie können Daten mit Einschränkungen, ohne Einschränkungen oder mit beiden anzeigen. Wenn Sie Daten mit Einschränkungen anzeigen, identifiziert die Ansicht diese Einschränkungen oberhalb des Diagramms.
 
@@ -78,19 +78,19 @@ Die Ansicht zeigt schreibgeschützte Simulationseinstellungen unterhalb des Diag
 
 ##### Portfolio-Einstellungen
 
-Um die schreibgeschützten Einstellungen für das entsprechende Portfolio anzuzeigen, klicken Sie oben rechts auf **[!UICONTROL Portfolio Settings]** .
+Um die schreibgeschützten Einstellungen für das entsprechende Portfolio anzuzeigen, klicken Sie oben rechts auf **[!UICONTROL Portfolio Settings]**.
 
 ### Benutzerdefinierte, benutzergenerierte Simulationen
 
-Sie können einen benutzerdefinierten Simulationsbericht für ein einzelnes [optimiertes oder aktives](/help/search-social-commerce/manage/portfolios/portfolio-about.md) Portfolio unter Verwendung der aktuellen Portfolioeinstellungen oder unter Verwendung der benutzerdefinierten Portfolioeinstellungen mit oder ohne Einschränkungen auf Ebene der Gebotseinheiten erstellen, um die Ergebnisse anzuzeigen, die diese Einstellungen erzeugen würden, ohne sie tatsächlich zu ändern. Sie können beispielsweise eine benutzerdefinierte Simulation erstellen, um die Auswirkungen einer anderen Ausgabenstrategie oder eines anderen Lernbudgets zu sehen, ohne aktive Einschränkungen für Gebotseinheiten im Portfolio zu berücksichtigen. Sie können die geschätzte Leistung auf Portfolio-, Kampagnen-, Gebots- und Geräteebene anzeigen.
+Sie können einen benutzerdefinierten Simulationsbericht für ein einzelnes [optimiertes oder aktives](/help/search-social-commerce/manage/portfolios/portfolio-about.md) Portfolio erstellen, indem Sie die aktuellen Portfolioeinstellungen verwenden oder benutzerdefinierte Portfolioeinstellungen mit oder ohne Einschränkungen auf Ebene der Gebotseinheiten verwenden, um die Ergebnisse anzuzeigen, die diese Einstellungen erzeugen würden, ohne sie tatsächlich zu ändern. Sie können beispielsweise eine benutzerdefinierte Simulation erstellen, um die Auswirkungen einer anderen Ausgabenstrategie oder eines anderen Lernbudgets zu sehen, ohne aktive Einschränkungen für Gebotseinheiten im Portfolio zu berücksichtigen. Sie können die geschätzte Leistung auf Portfolio-, Kampagnen-, Gebots- und Geräteebene anzeigen.
 
 #### Heruntergeladene benutzerdefinierte Simulationen
 
-Sie können benutzerdefinierte Simulationen als einzelne Arbeitsmappen herunterladen oder in einer Arbeitsmappe kombinieren. Der Bericht für jede Simulation enthält ein Arbeitsblatt für jede von Ihnen angegebene Entitätsebene (Portfolios, Kampagnen, Anzeigengruppen, Gebotseinheiten), wenn Daten für diese Ebene verfügbar sind. Wenn Sie Daten auf Geräteebene angeben, enthält jedes Arbeitsblatt eine [!UICONTROL Device] Spalte. Jedes Arbeitsblatt enthält eine Zeile für jede anwendbare Entität und, wenn Sie Daten auf Geräteebene anfordern, einen Gerätetyp für jeden der 20 Schritte (z. B. eine Zeile pro Kampagne). Die Daten in jeder Zeile umfassen die projizierten Grenzkosten zum Umsatz, Kosten, Klicks, den gewichteten Umsatz (Zielwert), den Gerätetyp und Konversionsmetriken im Ziel, basierend auf dem entsprechenden Ziel. Das Arbeitsblatt auf Portfolioebene enthält auch die Zielgruppe für die Schrittebenen, und das Arbeitsblatt auf Entitätsebene enthält das Werbenetzwerk, das Konto, die Kampagne und (falls zutreffend) die Anzeigengruppe.   <!-- I don't see a Bid Units tab when specified; clarify when it is and isn't included -->
+Sie können benutzerdefinierte Simulationen als einzelne Arbeitsmappen herunterladen oder in einer Arbeitsmappe kombinieren. Der Bericht für jede Simulation enthält ein Arbeitsblatt für jede von Ihnen angegebene Entitätsebene (Portfolios, Kampagnen, Anzeigengruppen, Gebotseinheiten), wenn Daten für diese Ebene verfügbar sind. Wenn Sie Daten auf Geräteebene angeben, enthält jedes Arbeitsblatt eine Spalte [!UICONTROL Device]. Jedes Arbeitsblatt enthält eine Zeile für jede anwendbare Entität und, wenn Sie Daten auf Geräteebene anfordern, einen Gerätetyp für jeden der 20 Schritte (z. B. eine Zeile pro Kampagne). Die Daten in jeder Zeile umfassen die projizierten Grenzkosten zum Umsatz, Kosten, Klicks, den gewichteten Umsatz (Zielwert), den Gerätetyp und Konversionsmetriken im Ziel, basierend auf dem entsprechenden Ziel. Das Arbeitsblatt auf Portfolioebene enthält auch die Zielgruppe für die Schrittebenen, und das Arbeitsblatt auf Entitätsebene enthält das Werbenetzwerk, das Konto, die Kampagne und (falls zutreffend) die Anzeigengruppe.   <!-- I don't see a Bid Units tab when specified; clarify when it is and isn't included -->
 
 #### Benutzerdefinierte Simulationsdetails auf dem Bildschirm
 
-Simulationsdetails auf dem Bildschirm zeigen visuelle und tabellarische Einblicke auf Portfolioebene. Für Daten nach Kampagne, Anzeigengruppen, Gebotseinheiten oder Gerät [laden Sie stattdessen die Simulation &#x200B;](simulation-download.md).
+Simulationsdetails auf dem Bildschirm zeigen visuelle und tabellarische Einblicke auf Portfolioebene. Für Daten nach Kampagne, Anzeigengruppen, Gebotseinheiten oder Gerät laden Sie [stattdessen die Simulation herunter](simulation-download.md).
 
 #### Diagrammansicht
 
@@ -110,25 +110,25 @@ Die Ansicht zeigt schreibgeschützte Simulationseinstellungen unterhalb des Diag
 
 ##### Portfolio-Einstellungen
 
-Um die schreibgeschützten Einstellungen für das entsprechende Portfolio anzuzeigen, klicken Sie oben rechts auf **[!UICONTROL Portfolio Settings]** .
+Um die schreibgeschützten Einstellungen für das entsprechende Portfolio anzuzeigen, klicken Sie oben rechts auf **[!UICONTROL Portfolio Settings]**.
 
-## Die [!UICONTROL Simulations]
+## Die Ansicht [!UICONTROL Simulations]
 
-In der [!UICONTROL Simulations] Ansicht sind wöchentliche Simulationen und benutzerdefinierte Simulationen aufgeführt. Der Administrator und einige andere Benutzertypen können <!-- Verify which --> benutzerdefinierten Simulationen sehen, die von anderen Benutzern erstellt werden. Alle anderen Benutzer können nur die von ihnen erstellten benutzerdefinierten Simulationen sehen.
+Die Ansicht [!UICONTROL Simulations] listet wöchentliche und benutzerdefinierte Simulationen auf. Der Administrator und einige andere Benutzertypen<!-- Verify which --> können benutzerdefinierte Simulationen sehen, die von anderen Benutzern erstellt werden. Alle anderen Benutzer können nur die von ihnen erstellten benutzerdefinierten Simulationen sehen.
 
-Die Datentabelle zeigt den Fortschritt jeder Simulation an, die [!UICONTROL Target Midpoint] für jede Zeile sowie Spalten für Kosten-/Impressions-/Klick-/Zielwert-Prognosen, Istwerte und Genauigkeit. Sie können optional zusätzliche benutzerdefinierte Spalten hinzufügen (einschließlich Steigerungsmetriken, wie z. B. tatsächlicher Zielwert dividiert durch die Kosten).
+Die Datentabelle zeigt den Fortschritt jeder Simulation an, die [!UICONTROL Target Midpoint] für jede Zeile und die Spalten für Kosten-/Impressions-/Klick-/Zielwert-Prognosen, Istwerte und Genauigkeit. Sie können optional zusätzliche benutzerdefinierte Spalten hinzufügen (einschließlich Steigerungsmetriken, wie z. B. tatsächlicher Zielwert dividiert durch die Kosten).
 
 ### Verfügbare Aktionen {#simulations-actions}
 
-* [Passen Sie die Ansicht &#x200B;](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md), um zusätzliche Metriken einzuschließen, einschließlich der geschätzten Impressions, der tatsächlichen Kosten, Klicks, Impressions und Zielwert, des Kosten-Ziel-Werts, der Kostengenauigkeit, der Klickgenauigkeit und der Zielwertgenauigkeit sowie der Differenz (Delta) zwischen dem prognostizierten und dem tatsächlichen Zielwert und dem Kosten-Ziel-Wert. Sie können auch Spalten für die meisten Simulationseinstellungen und den Simulationstyp ([!UICONTROL Custom] oder [!UICONTROL Weekly]) einbeziehen.
+* [Passen Sie die Ansicht an](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md), um zusätzliche Metriken einzuschließen, einschließlich der geschätzten Impressions, der tatsächlichen Kosten, Klicks, Impressions und des Zielwerts, des Kosten-Ziel-Werts, der Kostengenauigkeit, der Klickgenauigkeit und der Zielwertgenauigkeit sowie der Differenz (Delta) zwischen dem prognostizierten und dem tatsächlichen Zielwert und dem Kosten-Ziel-Wert. Sie können auch Spalten für die meisten Simulationseinstellungen und den Simulationstyp ([!UICONTROL Custom] oder [!UICONTROL Weekly]) einbeziehen.
 
-* [Erstellen einer benutzerdefinierten Simulation](simulation-create.md#simulation-create) für ein einzelnes Portfolio, wobei die aktuellen Einstellungen des Portfolios als Standardeinstellungen verwendet werden.
+* [Benutzerdefinierte Simulation erstellen](simulation-create.md#simulation-create) für ein einzelnes Portfolio, wobei die aktuellen Einstellungen des Portfolios als Standardeinstellungen verwendet werden.
 
-* [Führen Sie bis zu 10 Simulationen mit den vorhandenen Einstellungen erneut &#x200B;](simulation-create.md#rerun-a-simulation-with-the-existing-settings). Suche, Social und Commerce überspringen Simulationen mit dem Status [!UICONTROL Queued] oder [!UICONTROL In Progress].
+* [Führen Sie bis zu 10 Simulationen mit ihren vorhandenen Einstellungen erneut aus](simulation-create.md#rerun-a-simulation-with-the-existing-settings). Simulationen für Suche, Social und Commerce mit dem Status [!UICONTROL Queued] oder [!UICONTROL In Progress] überspringen.
 
-* [Zeigen Sie eine wöchentliche oder benutzerdefinierte Simulation auf dem Bildschirm &#x200B;](simulation-view.md).
+* [Wöchentliche oder benutzerdefinierte Simulation auf dem Bildschirm anzeigen](simulation-view.md).
 
-* [Herunterladen von bis zu 10 wöchentlichen und benutzerdefinierten &#x200B;](simulation-download.md) als einzelne [!DNL Microsoft Excel] oder als separate Arbeitsmappen in einer ZIP-Datei.
+* [Herunterladen von bis zu 10 wöchentlichen und benutzerdefinierten Simulationen](simulation-download.md) als einzelne [!DNL Microsoft Excel] Arbeitsmappe oder als separate Arbeitsmappen in einer ZIP-Datei.
 
 * Öffnen Sie über die Schaltfläche [!UICONTROL Spend Planner] das Tool für alte Ausgabenempfehlungen, mit dem Sie die optimale Ausgabenverteilung auf die Portfolios ermitteln können.
 
@@ -136,7 +136,7 @@ Die Datentabelle zeigt den Fortschritt jeder Simulation an, die [!UICONTROL Targ
 
 Überwachen Sie Simulationsberichte in den folgenden Situationen:
 
-* Bevor Sie ein Portfolio starten, schätzen Sie die Leistung ein, die Sie mit den entsprechenden Portfolioeinstellungen erwarten können. Verwenden Sie dazu Daten aus mindestens zwei Wochen. Wenn die Simulationsergebnisse eine geringere Leistung zeigen, als Sie anhand historischer Daten für die eingeschlossenen Kampagnen erwarten würden, untersuchen und beheben Sie die Probleme, bevor Sie das Portfolio starten.
+* Bevor Sie ein Portfolio starten, [richten Sie eine Leistungsbasislinie ein](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md), um die Leistung zu schätzen, die Sie mit den entsprechenden Portfolioeinstellungen erwarten können. Verwenden Sie mindestens Daten aus zwei Wochen. Wenn die Simulationsergebnisse eine geringere Leistung zeigen, als Sie anhand historischer Daten für die eingeschlossenen Kampagnen erwarten würden, untersuchen und beheben Sie die Probleme, bevor Sie das Portfolio starten.
 
 * Nach jeder größeren Änderung an einem Portfolio, z. B. beim Hinzufügen einer Kampagne oder beim Ändern des Ziels. Wenn Sie Änderungen am Startdatum der Modellierung des Portfolios, an der Gewichtung einer Konversionsmetrik oder am Klickwert eines Ziels vornehmen, warten Sie bis zum nächsten Tag, um 17:00 Uhr PST, bis die Simulation ausgeführt wird, wenn aktualisierte Kosten- und Umsatzmodelle verfügbar sind.
 
@@ -145,5 +145,5 @@ Die Datentabelle zeigt den Fortschritt jeder Simulation an, die [!UICONTROL Targ
 >[!MORELIKETHIS]
 >
 >* [Simulation ausführen oder erneut ausführen](simulation-create.md)
->* [Anzeigen von Simulationsdetails](simulation-view.md)
+>* [Simulationsdetails anzeigen](simulation-view.md)
 >* [Simulationen herunterladen](simulation-download.md)

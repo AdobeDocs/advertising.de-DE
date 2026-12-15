@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # Berichte analysieren, um Keywords und Kampagneneinstellungen zu verfeinern
@@ -31,7 +31,7 @@ Erweiterte Berichte helfen Ihnen bei strategischen Entscheidungen über die Keyw
 
 * Gehen Sie beim Ausschluss von Websites aus Ihren Kampagnen vorsichtig vor, da sich der Wert des Traffics einer Website durch Inhalts- und Marktänderungen schnell ändern kann.
 
-Weitere Informationen zum Anpassen Ihrer Keywords und Kampagneneinstellungen finden Sie unter „Anpassen der Portfoliostrategien“ im Abschnitt Portfolios des Optimierungshandbuchs, das in Search, Social und Commerce verfügbar ist.<!-- verify convention for referencing Optimization Guide here -->
+Weitere Informationen zum Anpassen Ihrer Schlüsselwörter und Kampagneneinstellungen finden Sie unter &quot;[Überwachung und Verwaltung der Portfolioleistung](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)&quot;.
 
 >[!TIP]
 >
@@ -39,5 +39,5 @@ Weitere Informationen zum Anpassen Ihrer Keywords und Kampagneneinstellungen fin
 
 >[!MORELIKETHIS]
 >
->* [Effektiven Text und Kopie schreiben](best-practices-write.md)
->* [Optimieren Sie die Landingpages der Website](best-practices-optimize.md)
+>* [Gültige Textanzeigenkopie schreiben](best-practices-write.md)
+>* [Landingpages der Website optimieren](best-practices-optimize.md)

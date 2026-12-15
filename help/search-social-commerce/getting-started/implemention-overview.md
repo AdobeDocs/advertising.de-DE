@@ -22,20 +22,20 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
 ---
 # Übersicht über die Implementierung von Search, Social und Commerce
 
-[!DNL Adobe] oder eine seiner Partneragenturen arbeitet mit jedem Advertiser zusammen, um seine Online-Werbeportfolios zu starten und alle zusätzlichen Werbekampagnen zu verfolgen. Nach dem ersten Start stellen zusätzliche laufende Aufgaben sicher, dass die Ziele des Werbetreibenden weiterhin erfüllt werden.
+[!DNL Adobe] oder eine seiner Partneragenturen arbeitet mit jedem Advertiser zusammen, um seine Online-Werbeportfolios zu starten und alle zusätzlichen Anzeigenkampagnen zu verfolgen. Nach dem ersten Start stellen zusätzliche laufende Aufgaben sicher, dass die Ziele des Werbetreibenden weiterhin erfüllt werden.
 
 Im Folgenden finden Sie den allgemeinen Workflow für die Implementierung und Verwendung von Search, Social und Commerce.
 
 ## Ursprünglicher Start
 
-[!DNL Adobe] und/oder Ihre Agentur, die mit Ihnen zusammenarbeitet, führen folgende Schritte durch:
+[!DNL Adobe] und/oder Ihre Agentur, die mit Ihnen zusammenarbeitet, führen folgende Schritte aus:
 
 1. Bewerten Sie Ihre allgemeinen Geschäftsziele und entwickeln Sie Strategien, um diese zu erreichen:
 
@@ -53,65 +53,65 @@ Im Folgenden finden Sie den allgemeinen Workflow für die Implementierung und Ve
 
    1. (Falls erforderlich) Erstellen Sie Benutzerkonten für den Advertiser, um seine Kampagnendaten anzuzeigen und zu verwalten und Berichte zu generieren.
 
-   Arbeiten Sie mit Ihrem Administrator zusammen, um den Zugriff mithilfe von Adobe Admin Console und den entsprechenden Produktprofilen zu konfigurieren. Siehe &quot;[Benutzerverwaltung für Suche, Social und Commerce](/help/search-social-commerce/user-administration.md)&quot;
+   Arbeiten Sie mit Ihrem Administrator zusammen, um den Zugriff mithilfe von Adobe Admin Console und den entsprechenden Produktprofilen zu konfigurieren. Siehe &quot;[Benutzerverwaltung für Suche, Social und Commerce](/help/search-social-commerce/user-administration.md)&quot;.
 
 1. Synchronisieren mit oder erstellen Sie Kampagnen für jedes Ihrer Werbenetzwerkkonten:
 
-   * Für Konten mit API-Verbindung [&#x200B; Sie &#x200B;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#create-account)Kontodetails erstellen) unter [!UICONTROL Manage] > [!UICONTROL Accounts] die netzwerkspezifische Authentifizierung, konfigurieren Sie Tracking-Optionen und aktivieren Sie das Konto.
+   * Für Konten mit API-Verbindung erstellen [Sie die Kontodetails](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#create-account) in [!UICONTROL Manage] > [!UICONTROL Accounts], schließen Sie die netzwerkspezifische Authentifizierung ab, konfigurieren Sie Tracking-Optionen und aktivieren Sie das Konto.
 
-   * Befolgen Sie bei Konten ohne API-Unterstützung je [&#x200B; den Workflow &#x200B;](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)Datenupload[&#x200B; oder &#x200B;](/help/search-social-commerce/manage/accounts/template-account-manage.md)Nur-Tracking-Konto“. Diese Konten werden nicht mit dem Anzeigennetzwerk synchronisiert und unterstützen keine Portfoliooptimierung.
+   * Für Konten ohne API-Unterstützung folgen Sie je nach Bedarf dem Workflow [Daten-Upload](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md) oder [Nur-Tracking-Konto](/help/search-social-commerce/manage/accounts/template-account-manage.md). Diese Konten werden nicht mit dem Anzeigennetzwerk synchronisiert und unterstützen keine Portfoliooptimierung.
 
    * Wenn die Konten noch keine Kampagnendaten enthalten, fügen Sie Kampagnen, Anzeigengruppen, Keywords, Anzeigen und Platzierungen aus Search, Social und Commerce oder aus dem Anzeigennetzwerk hinzu.
 
-     Eine detaillierte Checkliste zur Einrichtung finden Sie unter [Einrichten von Werbenetzwerkkonten und -kampagnen](campaign-implementation-overview.md). Verwenden Sie für unterstützte Kampagnentypen [!UICONTROL Manage] > [!UICONTROL Campaigns] , um [Kampagnen zu erstellen und zu verwalten](/help/search-social-commerce/manage/campaigns/campaign-manage.md).
+     Eine detaillierte Setup-Checkliste finden Sie unter &quot;[Einrichten von Werbenetzwerkkonten und Kampagnen](campaign-implementation-overview.md)&quot;. Verwenden Sie für unterstützte Kampagnentypen [!UICONTROL Manage] > [!UICONTROL Campaigns], um [Kampagnen zu erstellen und zu verwalten](/help/search-social-commerce/manage/campaigns/campaign-manage.md).
 
 1. Richten Sie das Tracking für alle Anzeigen ein, für die Adobe Advertising Konversionen verfolgen soll:
 
-   1. (Falls erforderlich) [Richten Sie das Klick-Tracking &#x200B;](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) Anzeigen und optional für Keywords, [!DNL Google Ads] Platzierungen und [!DNL Google Ads] Erweiterungen ein, indem Sie Klick-Tracking-URLs generieren und hochladen.
+   1. (Falls erforderlich) [Richten Sie Klick-Tracking ein](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) für Anzeigen und optional für Schlüsselwörter, [!DNL Google Ads] Platzierungen und [!DNL Google Ads] Erweiterungen, indem Sie Klick-Tracking-URLs generieren und hochladen.
 
-      Klick-Tracking-URLs für Werbetreibende mit dem pixelbasierten Konversionsverfolgungs-Service von Adobe Advertising enthalten eine Umleitung zu [!DNL Adobe].
+      Klick-Tracking-URLs für Werbetreibende mit dem pixelbasierten Konversionsverfolgungs-Service von Adobe Advertising enthalten eine Umleitung zu [!DNL Adobe] Servern.
 
-   1. [Konversionsverfolgung einrichten](/help/search-social-commerce/tracking/conversion-tracking-about.md). Je nach Implementierung kann dies das Hinzufügen von Konversionsverfolgungs-Tags zu den entsprechenden Web-Seiten und/oder das Einrichten eines täglichen Feed-Abrufs für Konversionsdaten beinhalten, den Sie mit Ihrer eigenen Methode erfasst haben. Sie können [Konversionsverfolgungstags für Adobe Advertising generieren](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md) unter [!UICONTROL Goals] > [!UICONTROL Conversions].
+   1. [Konversionsverfolgung einrichten](/help/search-social-commerce/tracking/conversion-tracking-about.md). Je nach Implementierung kann dies das Hinzufügen von Konversionsverfolgungs-Tags zu den entsprechenden Web-Seiten und/oder das Einrichten eines täglichen Feed-Abrufs für Konversionsdaten beinhalten, den Sie mit Ihrer eigenen Methode erfasst haben. Sie können [Konversionsverfolgungstags für Adobe Advertising generieren](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md) von [!UICONTROL Goals] > [!UICONTROL Conversions].
 
-      Weitere Informationen finden Sie unter &quot;[&#x200B; zum Tracking für Search, Social und Commerce](/help/search-social-commerce/tracking/tracking-about.md).
+      Weitere Informationen finden Sie unter &quot;[Informationen zum Tracking für Search, Social und Commerce](/help/search-social-commerce/tracking/tracking-about.md)&quot;.
 
 1. Einrichten von Integrationen mit zusätzlichen Produkten:
 
    1. (Werbetreibende mit Adobe Analytics und/oder Adobe Audience Manager) Richten Sie Integrationen zwischen den verschiedenen Konten ein, damit Adobe Advertising Daten mit ihnen austauschen kann.
 
-      Weitere Informationen finden Sie im Handbuch [Integrationen mit CX Enterprise](/help/integrations/home.md).
+      Siehe Handbuch zu &quot;[Integrationen mit CX Enterprise](/help/integrations/home.md)&quot;.
 
-   1. (Advertiser mit [!DNL Google Analytics]) Synchronisieren Sie Konversionsmetriken für ein [!DNL Google Analytics] Konto, eine Eigenschaft und eine Ansichtskombination, um Optimierungen und Berichte zu ermöglichen.
+   1. (Werbetreibende mit [!DNL Google Analytics]) Synchronisieren Sie Konversionsmetriken für eine Kombination aus Konto, Eigenschaft und Ansicht von [!DNL Google Analytics], um Optimierungen und Berichte zu ermöglichen.
 
-      Diese Konfiguration verwendet die alte Benutzeroberfläche. Siehe &quot;[Über Synchronisierungs [!DNL Google Analytics] Konversionsmetriken](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)&quot; und, falls erforderlich, [zur alten Benutzeroberfläche wechseln](ui-switch.md).
+      Diese Konfiguration verwendet die alte Benutzeroberfläche. Siehe &quot;[Informationen zur Synchronisierung [!DNL Google Analytics] Konversionsmetriken](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)&quot; und bei Bedarf [wechseln Sie zur alten Schnittstelle](ui-switch.md).
 
 1. (Optional) Portfolios einrichten und starten:
 
-   1. Überprüfen Sie unter [!UICONTROL Goals] > [!UICONTROL Conversions] [&#x200B; die Konversionsmetriken und machen Sie die erforderlichen Metriken &#x200B;](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md#conversion-metrics-change-available). Wählen Sie unter [!UICONTROL Goals] > [!UICONTROL Objectives] [Ziel erstellen oder auswählen](/help/search-social-commerce/goals/objectives/objective-about.md) aus.
+   1. Überprüfen Sie in [!UICONTROL Goals] > [!UICONTROL Conversions], [die Konversionsmetriken und machen Sie die erforderlichen Metriken sichtbar](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md#conversion-metrics-change-available). Erstellen oder wählen Sie in [!UICONTROL Goals] > [!UICONTROL Objectives] [ ein Ziel](/help/search-social-commerce/goals/objectives/objective-about.md) zur Optimierung aus.
 
-   1. Erstellen Sie unter [!UICONTROL Manage] > [!UICONTROL Portfolios] [Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-create.md) die so konfiguriert sind, dass sie Ihre Ziele und Geschäftsziele erfüllen, mit den entsprechenden [geeigneten Kampagnen](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-portfolio). [Aktivieren Sie die Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) um Daten zu sammeln und zu modellieren. Das Implementierungs-Team sammelt und validiert dann Klick- und Umsatzdaten für mindestens 14 Tage und validiert die Portfolioeinstellungen.
+   1. Erstellen Sie in [!UICONTROL Manage] > [!UICONTROL Portfolios] [Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-create.md), die so konfiguriert sind, dass sie Ihre Ziele und Geschäftsziele erfüllen, mit den entsprechenden [geeigneten Kampagnen](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-portfolio). [Portfolios aktivieren](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md), um Daten zu sammeln und zu modellieren. Das Implementierungs-Team sammelt und validiert dann Klick- und Umsatzdaten für mindestens 14 Tage und validiert die Portfolioeinstellungen.
 
       >[!NOTE]
       >
       >Search, Social und Commerce verfolgen und melden weiterhin Daten für Kampagnen, die keinen Portfolios zugewiesen sind, bieten jedoch keine Optimierung für sie.
 
-   1. Sobald genügend Daten zur Erstellung einer Baseline verfügbar sind, kann das Team [den Portfoliostatus in „optimiert“ ändern](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) sodass Search, Social und Commerce die Gebote, Budgets und/oder Gebotsstrategieziele für das Portfolio basierend auf dem Portfoliotyp und den Kampagnen-Gebotsstrategien optimieren können.
+   1. Wenn genügend Daten verfügbar sind, um [eine Baseline zu erstellen](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md), kann das Team [den Portfoliostatus in „Optimiert“ ändern](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md), sodass Search, Social und Commerce Gebote, Budgets und/oder Gebotsstrategieziele für das Portfolio basierend auf dem Portfoliotyp und den Kampagnen-Gebotsstrategien optimieren können.
 
-   Siehe &quot;[&#x200B; zu Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md) für Optimierungsunterstützung und Portfoliostatus.
+   Siehe &quot;[Informationen zu Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot; für Optimierungsunterstützung und Portfoliostatus.
 
-1. Überwachen der Leistung Ihrer Portfolios:
+1. Überwachen Sie die Leistung Ihrer Portfolios:
 
-   1. Verwenden Sie [!UICONTROL Dashboard] > [!UICONTROL Overview] , um [Portfoliotrends](/help/search-social-commerce/dashboard/dashboard-overview.md) zu überprüfen und [Details zur Portfolioleistung anzuzeigen](/help/search-social-commerce/manage/portfolios/portfolio-details.md), um die Ergebnisse und Modellgenauigkeit zu untersuchen.
+   1. Verwenden Sie [!UICONTROL Dashboard] > [!UICONTROL Overview], um [Portfoliotrends](/help/search-social-commerce/dashboard/dashboard-overview.md) zu überprüfen, und [Details zur Portfolioleistung anzuzeigen](/help/search-social-commerce/manage/portfolios/portfolio-details.md), um die Ergebnisse und Modellgenauigkeit zu untersuchen.
 
-   1. [Einrichten benutzerdefinierter Warnhinweise](/help/search-social-commerce/common-tasks/alerts-manage.md) und [Erstellen benutzerdefinierter Berichte](/help/search-social-commerce/reports/management/report-manage.md) für die Leistungsüberwachung. Automatisieren Sie bei Bedarf das Reporting mithilfe [Berichtsvorlagen](/help/search-social-commerce/reports/report-templates-manage.md) und [Tabellen-Feeds](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md).
+   1. [Benutzerdefinierte Warnhinweise einrichten](/help/search-social-commerce/common-tasks/alerts-manage.md) und [benutzerdefinierte Berichte erstellen](/help/search-social-commerce/reports/management/report-manage.md) zur Leistungsüberwachung. Automatisieren Sie bei Bedarf das Reporting mithilfe von [Berichtsvorlagen](/help/search-social-commerce/reports/report-templates-manage.md) und [Tabellen-Feeds](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md).
 
-   Weitere Informationen finden Sie unter [Überwachen der Kampagnen- und Portfolioleistung](/help/search-social-commerce/manage/manage-about.md#monitor-performance).
+   Weitere Informationen finden Sie unter &quot;[Überwachen der Kampagnen- und Portfolioleistung](/help/search-social-commerce/manage/manage-about.md#monitor-performance)&quot;.
 
 1. (Optional) Konfigurieren Sie Ihre [Leistungsdatenansichten](/help/search-social-commerce/common-tasks/data-views/data-views-about.md) so, dass die Daten angezeigt werden, die Sie sehen möchten.
 
 ## Laufende Aufgaben
 
-Nach dem ersten Launch sind die folgenden laufenden Aufgaben erforderlich. Abhängig von Ihren Interaktionsbedingungen führt entweder [!DNL Adobe], eine Affiliate-Agentur oder der Werbetreibende die folgenden Aufgaben aus:
+Nach dem ersten Launch sind die folgenden laufenden Aufgaben erforderlich. Je nach Ihren Interaktionsbedingungen führt entweder [!DNL Adobe], eine Affiliate-Agentur oder der Advertiser die folgenden Aufgaben aus:
 
 * Überwachen und analysieren Sie weiterhin die Leistung der einzelnen Portfolios, indem Sie Warnhinweise, Leistungsdaten für jedes Portfolio und seine Komponentenkampagnen, anpassbare Berichte und (einige) Rollensimulationen anzeigen.
 
@@ -129,4 +129,4 @@ Nach dem ersten Launch sind die folgenden laufenden Aufgaben erforderlich. Abhä
 
   * Neue Portfolios hinzufügen.
 
-Anweisungen zur Überwachung von Kampagnen und Portfolios und zur Anpassung ihrer Einstellungen finden Sie unter [Über die Verwaltung von Kampagnen und &#x200B;](/help/search-social-commerce/manage/manage-about.md)&quot; und [Portfoliodetails bearbeiten](/help/search-social-commerce/manage/portfolios/portfolio-edit.md).
+Anweisungen zur Überwachung von Kampagnen und Portfolios und zur Anpassung ihrer Einstellungen finden Sie unter [Verwalten von Kampagnen und Portfolios](/help/search-social-commerce/manage/manage-about.md)&quot; und [Bearbeiten von Portfoliodetails](/help/search-social-commerce/manage/portfolios/portfolio-edit.md).

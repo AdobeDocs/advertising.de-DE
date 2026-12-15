@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # Häufig gestellte Fragen zu benutzerdefinierten Berichten
@@ -75,7 +75,7 @@ Wenn die Zeile Daten für inhaltsaktivierte Suchkampagnen, Anzeigekampagnen oder
 +++Aufgrund saisonaler oder marktbedingter Veränderungen weisen meine Berichte atypische Daten auf. Wirkt sich dies auf Angebote aus, sobald sich die Bedingungen ändern?
 Die Optimierungsfunktion erstellt täglich ihre Umsatzmodelle für jede Gebotseinheit, um sicherzustellen, dass sie Trends erkennt und sofort darauf reagiert. Die Modelle beinhalten langfristige historische Daten, um die Vorhersage der saisonalen Leistung zu erleichtern. Die Einstellung für die Halbwertszeit des [Umsatzmodells](/help/search-social-commerce/glossary.md#q-r) des Portfolios bestimmt auch, wie stark aktuelle Umsatzdaten gewichtet werden. Best Practice ist es, die Halbwertszeit während eines Zeitraums mit atypischer Leistung zu reduzieren, sie jedoch nach der Anpassung des Umsatzmodells zu erhöhen. Wenden Sie sich an Ihr Adobe-Account-Team, wenn Sie Fragen haben, ob eine Anpassung der Halbwertszeit erforderlich ist.
 
-Wenn Sie nicht möchten, dass sich die Daten für den Zeitraum auf zukünftige Gebote auswirken, können Sie diese Datumsangaben aus dem Modell ausschließen. Wenden Sie sich an Ihr Adobe-Accountteam, um die Daten auszuschließen.
+Wenn Sie nicht möchten, dass sich die Daten für den Zeitraum auf zukünftige Gebote auswirken, können Sie [diese Daten aus den Modellen ausschließen](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates).
 +++
 
 +++Kann ich einen Bericht zu einer bestimmten Kontoeigenschaftsmetrik erstellen, z. B. [!UICONTROL Device] oder [!UICONTROL Objective Name]?

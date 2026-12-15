@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Insights
   - id: ebef6e6f-6552-40b6-b842-0c5256698a4e
     internal-label: Predictive modeling
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '776'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # Über Adobe Advertising Search, Social und Commerce
@@ -45,19 +45,19 @@ Es stehen verschiedene Optimierungstypen zur Verfügung, die es Search, Social u
 
 Je nach Ihrer Rolle können Sie möglicherweise Portfolio-Performance-Simulationen anzeigen, die prädiktive Modellierung zur Identifizierung Ihres optimalen Ausgabenpunkts verwenden, und detaillierte Berichte zur Prognosegenauigkeit erstellen. Alle Benutzer können das Tool für Ausgabenempfehlungen verwenden, um die optimale Budgetverteilung auf die Portfolios zu ermitteln.
 
-Weitere Informationen finden Sie im Portfolios -Kapitel im Optimierungshandbuch, das in Search, Social und Commerce verfügbar ist.
+Weitere Informationen finden Sie unter &quot;[Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot; und &quot;[Überblick über das Starten und Verwalten von Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)&quot;.
 
 ## Die Benutzeroberfläche für die Werbeverwaltung
 
 Search, Social und Commerce bieten umfassende Kampagnenverwaltung, Optimierung, Tracking und Berichterstellung in allen Werbenetzwerken. In den Anzeigen-Management-Ansichten haben Sie folgende Möglichkeiten:
 
-* **Kampagnenverwaltung:** Synchronisieren Sie Ihre Anzeigenkonten für unterstützte Anzeigennetzwerke und richten Sie dann viele Kampagnentypen manuell ein und verwalten Sie sie mithilfe von Bulksheets und automatisch mithilfe von Inventardaten-Feeds.
+* **Kampagnen-Management:** Synchronisieren Sie Ihre Anzeigenkonten für unterstützte Anzeigennetzwerke und richten Sie dann viele Kampagnentypen manuell ein und verwalten Sie sie mithilfe von Bulksheets und automatisch mithilfe von Inventardaten-Feeds.
 
-* **Optimierung** Gruppieren Sie Ihre Kampagnen und Anzeigensätze zur Optimierung in verschiedene Arten von Portfolios. Verwenden Sie Portfoliosimulationen, um die Auswirkungen von Änderungen an der Ausgabenstrategie und anderen Portfolioeinstellungen vorherzusagen.
+* **Optimierung:** Gruppieren Sie Ihre Kampagnen und Anzeigensätze zur Optimierung in verschiedene Arten von Portfolios. Verwenden Sie Portfoliosimulationen, um die Auswirkungen von Änderungen an der Ausgabenstrategie und anderen Portfolioeinstellungen vorherzusagen.
 
-* **Kampagnen-Tracking** Richten Sie den Zugriff auf andere Anzeigenkampagnen ein, für die Sie nur verfolgen und Berichte erstellen möchten. Dazu kann das Hochladen von Kampagnendaten und -metriken gehören.
+* **Kampagnen-Tracking:** Richten Sie den Zugriff auf andere Anzeigenkampagnen ein, für die Sie nur verfolgen und Berichte erstellen möchten. Dazu kann das Hochladen von Kampagnendaten und -metriken gehören.
 
-* **Reporting:** Überwachen und analysieren Sie die Leistung Ihrer Portfolios und aller anderen Kampagnen, die Sie verfolgen, über Leistungsdatenansichten und detaillierte, anpassbare Berichte. Sie können Konversionsmetriken aus Adobe Analytics, [!DNL Google Ads], [!DNL Google Analytics] und Ihren anderen First-Party-Unternehmens-Feeds in Datenansichten und Berichte einbeziehen.
+* **Berichte:** Überwachen und analysieren Sie die Leistung Ihrer Portfolios und aller anderen Kampagnen, die Sie verfolgen, mithilfe von Leistungsdatenansichten und detaillierten, anpassbaren Berichten. Sie können Konversionsmetriken aus Adobe Analytics, [!DNL Google Ads], [!DNL Google Analytics] und Ihren anderen Erstanbieter-Unternehmens-Feeds in Datenansichten und Berichte einbeziehen.
 
   * Konfigurieren Sie die verschiedenen Leistungsdatenansichten, um einen optimalen Einblick in die für Sie relevanten Leistungsdaten zu erhalten.
 
@@ -65,11 +65,11 @@ Search, Social und Commerce bieten umfassende Kampagnenverwaltung, Optimierung, 
 
   * Präskriptive Einblicke bieten für Portfolios auch visuelle, verwertbare Daten, mit denen Sie die Leistung verbessern können.
 
-Weitere Informationen zur Unterstützung [&#x200B; verschiedenen Werbenetzwerke und Anzeigentypen finden Sie unter &quot;](/help/search-social-commerce/introduction/supported-inventory.md) Inventar“.
+Weitere Informationen zur Unterstützung für verschiedene Werbenetzwerke und Anzeigentypen finden Sie unter &quot;[Unterstütztes Inventar](/help/search-social-commerce/introduction/supported-inventory.md)&quot;.
 
 ## Integration mit Adobe CX Enterprise-Lösungen und -Services
 
-Durch native Integrationen mit Adobe Analytics und Adobe Audience Manager können Sie Ihre Daten und Zielgruppensegmente miteinander verbinden, um Anzeigen-Targeting, die Erstellung [!DNL Google Ads] Zielgruppen, die Optimierung sowie Reporting/Analyse durchzuführen.
+Durch native Integrationen mit Adobe Analytics und Adobe Audience Manager können Sie Ihre Daten und Zielgruppensegmente für das Anzeigen-Targeting, die [!DNL Google Ads]-Zielgruppenerstellung, die Optimierung sowie Reporting/Analyse verbinden.
 
 Weitere Informationen zu Integrationen mit diesen und anderen Adobe-Produkten finden Sie unter [Integration mit Adobe CX Enterprise-Lösungen und -Services](/help/search-social-commerce/introduction/integrations.md).
 
@@ -83,5 +83,5 @@ Weitere Informationen zum Tracking finden Sie im Kapitel „Tracking“.
 
 >[!MORELIKETHIS]
 >
->* [Unterstützter Bestand](supported-inventory.md)
+>* [Unterstütztes Inventar](supported-inventory.md)
 >* [Integration mit Adobe CX Enterprise-Lösungen und -Services](integrations.md)
