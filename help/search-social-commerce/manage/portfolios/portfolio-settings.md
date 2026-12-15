@@ -20,19 +20,21 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 18a22fe3c29c3c318a18956dab68dd26514cf0e8
 workflow-type: tm+mt
-source-wordcount: '48'
+source-wordcount: '61'
 ht-degree: 0%
 ---
 # (Neue Benutzeroberfläche) Portfolio-Einstellungen
 
 *Beta-Funktion*
 
+Beschreibungen vom Portfoliotyp und Optimierungsunterstützung nach Angebotsstrategie finden Sie unter &quot;[Informationen zu Portfolios](portfolio-about.md#optimization-by-bid-strategy)&quot;.
+
 Weitere Informationen zu den Portfolioeinstellungen finden Sie im Optimierungshandbuch , das bei Search, Social und Commerce verfügbar ist.
 
 >[!MORELIKETHIS]
 >
->* [Erstellen eines Portfolios](portfolio-create.md)
->* [(Neue Benutzeroberfläche) Bearbeiten eines Portfolios](portfolio-edit.md)
->* [Über Portfolios](portfolio-about.md)
+>* [Portfolio erstellen](portfolio-create.md)
+>* [(Neue Benutzeroberfläche) Portfolio bearbeiten](portfolio-edit.md)
+>* [Portfolios](portfolio-about.md)

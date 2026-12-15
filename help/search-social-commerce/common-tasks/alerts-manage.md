@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
+source-git-commit: 6254e9c53aecc39b28ce288927d3647655f84f1a
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1867'
 ht-degree: 0%
 ---
 # (Neue Benutzeroberfläche) Verwalten benutzerdefinierter Warnhinweise
@@ -26,6 +26,33 @@ Wenn eine Warnhinweisinstanz für eine Warnhinweisvorlage ausgelöst wird:
 * Der Warnhinweis wird auf der Registerkarte [!UICONTROL Triggered Alerts] im Bedienfeld [!UICONTROL Custom Alert Templates] aufgeführt.<!-- Not available as of 5/22 for alerts triggered the day before:  A downloadable report is available for ten days after the alert is triggered. -->
 
 <!-- This doesn't seem to be true as of 5/22 -- check on this behavior:    * The alert is listed in the [!UICONTROL Notifications] center in the applicable entity view, which is available from the right toolbar. Notifications remain in the [!UICONTROL Notifications] center unless you delete them or mark them as read. -->
+
+## Anwendungsbeispiele
+
+Verwenden Sie die folgenden Beispiele, um Leistungsprobleme und Lücken bei der Kontokonfiguration zu identifizieren. Ersetzen Sie die Beispielschwellenwerte durch für Ihr Unternehmen geeignete Werte und wählen Sie die Konversionsmetrik aus, die für Ihr Ziel steht.
+
+Die unter [!UICONTROL Alert me when] verfügbaren Spalten hängen vom Advertiser und der unter [!UICONTROL What entity to monitor?] ausgewählten Entität ab. Verwenden Sie nur Spalten und Operatoren, die für diese Entität verfügbar sind. Für berechnete Kennzahlen wie CPA, ROI oder ein Tracking-Verhältnis wählen Sie eine vorhandene Metrik aus oder erstellen Sie zuerst [eine benutzerdefinierte Metrik](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md) und bestätigen Sie, dass sie in der Bedingungsliste angezeigt wird. In einer Warnbedingung können Sie keine Formel direkt eingeben.
+
+Alle Bedingungen in einem Warnhinweis werden mit AND verbunden. Um einen Warnhinweis Trigger, wenn eine von mehreren Bedingungen erfüllt ist, erstellen Sie für jede Bedingung eine separate Warnhinweisvorlage.
+
+In den folgenden Ausdrücken steht *X* für Ihren Schwellenwert und *Konversionen* für Ihre ausgewählte Konversionsmetrik. Die Ausdrücke fassen die Bedingungen zusammen, die in der Benutzeroberfläche ausgewählt werden sollen. Es handelt sich nicht um Formeln, die eingegeben werden müssen.
+
+| Anwendungsfall | Zu überwachende Entität | Beispielbedingungen und Datenfenster | Zweck |
+|---|---|---|---|
+| Hoher CPA oder niedriger ROI | [!UICONTROL Campaign] oder [!UICONTROL Ad Group] | CPA `>` *X*<br> Separater Warnhinweis: ROI `<` *X*<br> Fenster: [!UICONTROL Last 7 Days] oder ein anderer Bereich mit ausreichend Konversionen. Ordnen Sie jeden Schwellenwert der Definition und den Einheiten der ausgewählten Metrik zu. | Identifizieren Sie Kampagnen oder Anzeigengruppen, die die Effizienzziele nicht erreichen. Verwenden Sie für Ausgaben ohne Konversionen das Beispiel „Hohe Kosten ohne Konversionen“ anstelle eines CPA-Verhältnisses mit einem Nenner von null. |
+| Hohe Kosten ohne Konversionen | [!UICONTROL Campaign] oder [!UICONTROL Ad Group] | [!UICONTROL Cost] `>` *x* UND *Konversionen* `= 0`<br>Fenster: [!UICONTROL Last 7 Days]. | Identifizieren Sie Ausgaben, die nicht die gewünschten Konversionen erzeugen. |
+| Hoher CPC für den Markendatenverkehr | [!UICONTROL Campaign], [!UICONTROL Ad Group] oder [!UICONTROL Keyword] | [!UICONTROL CPC] `>` *x* UND Name `contains "brand"`<br>Fenster: [!UICONTROL Last 7 Days]. Ersetzen Sie die Namensbedingung durch Ihre Markenbenennungskonvention oder eine verfügbare Klassifizierungsbedingung für die Bezeichnung. | Identifizieren Sie steigende Klickkosten für Ihre Marke. Verwenden Sie eine Namenskonvention oder -bezeichnung, die den Marken-Traffic zuverlässig unterscheidet. |
+| Keyword-Klicks ohne Konversionen | [!UICONTROL Keyword] | [!UICONTROL Clicks] `>` *x* UND *Konversionen* `= 0`<br>Fenster: [!UICONTROL Last 7 Days]. | Identifizieren Sie Schlüsselwörter, die Klicks auslösen, ohne die gewünschten Konversionen zu erzeugen. |
+| Keyword-Impressionen ohne Klicks | [!UICONTROL Keyword] | [!UICONTROL Impressions] `>` *x* UND [!UICONTROL Clicks] `= 0`<br>Fenster: [!UICONTROL Last 7 Days]. | Identifizieren Sie Schlüsselwörter, die offen gelegt werden, aber keine Clickthrough-Aktivität aufweisen. |
+| Anzeigen-Impressionen ohne Kosten | [!UICONTROL Ad] | [!UICONTROL Impressions] `>` *x* UND [!UICONTROL Cost] `= 0`<br>Fenster: [!UICONTROL Last 7 Days]. | Identifizieren Sie Anzeigen mit Impressionen, aber ohne aufgezeichnete Kosten. Überprüfen Sie die Klicks und Clickthrough-Rate, um die Interaktion zu bewerten. |
+| Aktive Kampagnen ohne Ausgaben | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` UND [!UICONTROL Cost] `= 0`<br>Fenster: [!UICONTROL Yesterday]. | Identifizieren Sie unerwartete Inaktivität. Untersuchen Sie nach Bedarf Versand, Genehmigungen, Budgets, Abrechnung und Datensynchronisierung. |
+| Aktive Kampagnen ohne Konversionen | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` UND *Konversionen* `= 0`<br>Fenster: [!UICONTROL Yesterday], oder [!UICONTROL Last 7 Days] für Kampagnen mit niedrigerem Konversionsvolumen. | Mögliche Probleme beim Versand, bei der Website oder beim Tracking identifizieren. Prüfen Sie den Traffic und das normale Konversionsvolumen, bevor Sie Schlussfolgerungen ziehen. |
+| Geringe Klickrate von Adobe Analytics-Instanzen | [!UICONTROL Campaign] | Verhältnis von Instanzen zu Klicks `< 0.5` UND [!UICONTROL Clicks] `> 0`<br>Fenster: [!UICONTROL Yesterday]. Erstellen Sie zunächst eine benutzerdefinierte numerische Metrik für `instances / clicks` mithilfe der verfügbaren Metrik [!DNL Analytics] Instanzen. | Kennzeichnet einen Quotienten von unter 50 % für die Untersuchung. Verwenden Sie den tatsächlichen importierten Metriknamen und bestätigen Sie, dass die benutzerdefinierte Metrik als Warnbedingung verfügbar ist. |
+| Keine Adobe Analytics-Seitenansichten | [!UICONTROL Campaign] | Seitenansichten `= 0`<br>Fenster: [!UICONTROL Yesterday]. Erfordert eine importierte [!DNL Analytics]-Seitenansichtsmetrik, die als Warnbedingung verfügbar ist. | Identifizieren Sie Kampagnen ohne aufgezeichnete Seitenansichten. Überprüfen Sie die Traffic- und Datenverfügbarkeit, um Inaktivität von einer möglichen Site oder einem Tracking-Problem zu unterscheiden. |
+| Aktive Kampagnen ohne Portfolio | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` UND [!UICONTROL Portfolio] `=` [!UICONTROL unassigned]. | Identifizieren Sie Kampagnen, die einem Portfolio zugewiesen werden müssen. Überprüfen, ob das Fehlen einer Zuweisung vorsätzlich ist. |
+| Aktive Kampagnen ohne Kennzeichnung | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` UND Klassifizierung `=` [!UICONTROL unassigned]. Erfordert, dass diese Klassifizierungsspalte und dieser Operator verfügbar sind. | Identifizieren Sie fehlende Kennzeichnungen, die in Berichten zu einer unvollständigen Segmentierung führen können. Erstellen Sie für jede Klassifizierung, die Sie unabhängig überprüfen müssen, eine separate Vorlage. |
+
+Berücksichtigen Sie bei Beispielen, die Konversionen oder [!DNL Analytics] Metriken verwenden, bei der Auswahl des Datenfensters und der Benachrichtigungszeit die normalen Reporting- und Attributionsverzögerungen. Ein Warnhinweis identifiziert übereinstimmende Bedingungen. Er ermittelt nicht die Ursache eines Problems.
 
 ## Die Ansicht [!UICONTROL Custom Alerts]
 
