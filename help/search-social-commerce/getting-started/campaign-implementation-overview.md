@@ -31,7 +31,7 @@ ht-degree: 0%
 
 [!DNL Adobe] und Ihre Agentur arbeiten mit Ihnen zusammen, um Ihre Werbenetzwerkkonten zu verbinden, Kampagnen vorzubereiten, das Tracking zu konfigurieren und Leistungsdaten zu validieren. Wenn Sie möchten, dass Search, Social und Commerce geeignete Kampagnen optimieren, umfasst der Workflow auch die Portfolioeinrichtung.
 
-Diese Checkliste enthält die Konto- und Kampagnendetails für den breiteren Implementierungs-Workflow [](implemention-overview.md). Welche Aufgaben Sie ausführen können, hängt von Ihren Berechtigungen und der für jedes Anzeigennetzwerk und jeden Kampagnentyp unterstützten [Funktionalität ab](/help/search-social-commerce/introduction/supported-inventory.md).
+Diese Checkliste enthält die Konto- und Kampagnendetails für den breiteren Implementierungs-Workflow [&#128279;](implemention-overview.md). Welche Aufgaben Sie ausführen können, hängt von Ihren Berechtigungen und der für jedes Anzeigennetzwerk und jeden Kampagnentyp unterstützten [Funktionalität ab](/help/search-social-commerce/introduction/supported-inventory.md).
 
 ## Workflow einrichten
 
@@ -71,7 +71,7 @@ Diese Checkliste enthält die Konto- und Kampagnendetails für den breiteren Imp
 
 1. **(Optional) Portfoliooptimierung vorbereiten.**
 
-   Bestätigen Sie, dass die Kampagnen und ihre Bid-Strategien [ für die Portfoliooptimierung ](/help/search-social-commerce/manage/portfolios/portfolio-about.md#optimization-by-bid-strategy) geeignet sind.
+   Bestätigen Sie, dass die Kampagnen und ihre Bid-Strategien [&#x200B; für die Portfoliooptimierung &#x200B;](/help/search-social-commerce/manage/portfolios/portfolio-about.md#optimization-by-bid-strategy) geeignet sind.
 
    [Erstellen oder wählen Sie ein Ziel](/help/search-social-commerce/goals/objectives/objective-about.md) aus, das die entsprechenden Konversionsmetriken verwendet. Erstellen Sie in [!UICONTROL Manage] > [!UICONTROL Portfolios] [ein Portfolio](/help/search-social-commerce/manage/portfolios/portfolio-create.md) oder bearbeiten Sie [ein vorhandenes Portfolio](/help/search-social-commerce/manage/portfolios/portfolio-edit.md) mit dem erforderlichen Ziel, der erforderlichen Ausgabenstrategie und den erforderlichen Optimierungseinstellungen.
 

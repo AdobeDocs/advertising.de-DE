@@ -87,7 +87,7 @@ Im Folgenden finden Sie den allgemeinen Workflow für die Implementierung und Ve
 
 1. (Optional) Portfolios einrichten und starten:
 
-   1. Überprüfen Sie in [!UICONTROL Goals] > [!UICONTROL Conversions], [die Konversionsmetriken und machen Sie die erforderlichen Metriken sichtbar](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md#conversion-metrics-change-available). Erstellen oder wählen Sie in [!UICONTROL Goals] > [!UICONTROL Objectives] [ ein Ziel](/help/search-social-commerce/goals/objectives/objective-about.md) zur Optimierung aus.
+   1. Überprüfen Sie in [!UICONTROL Goals] > [!UICONTROL Conversions], [die Konversionsmetriken und machen Sie die erforderlichen Metriken sichtbar](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md#conversion-metrics-change-available). Erstellen oder wählen Sie in [!UICONTROL Goals] > [!UICONTROL Objectives] [&#x200B; ein Ziel](/help/search-social-commerce/goals/objectives/objective-about.md) zur Optimierung aus.
 
    1. Erstellen Sie in [!UICONTROL Manage] > [!UICONTROL Portfolios] [Portfolios](/help/search-social-commerce/manage/portfolios/portfolio-create.md), die so konfiguriert sind, dass sie Ihre Ziele und Geschäftsziele erfüllen, mit den entsprechenden [geeigneten Kampagnen](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-portfolio). [Portfolios aktivieren](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md), um Daten zu sammeln und zu modellieren. Das Implementierungs-Team sammelt und validiert dann Klick- und Umsatzdaten für mindestens 14 Tage und validiert die Portfolioeinstellungen.
 
