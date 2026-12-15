@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: e8b0ea68e69738457b4cd7b7384209ff92216736
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '762'
 ht-degree: 0%
 ---
 # [!DNL Google Ads] Kampagnen mit maximaler Leistung implementieren
@@ -52,3 +52,27 @@ Sie können Kampagnen mit dem Typ „Performance Max“ einzeln über die Ansich
 1. Klicken Sie auf **[!UICONTROL Review and Save]**, überprüfen Sie die Einstellungen und klicken Sie dann auf **[!UICONTROL Create]**.
 
 1. (Optional) Fügen Sie die Kampagne zur Optimierung einem hybriden Portfolio hinzu.
+
+## Best Practices
+
+* Organisieren Sie jede Asset-Gruppe um ein gemeinsames Design, z. B. eine Produktkategorie oder einen Servicetyp. Sie können Assets in derselben Gruppe kombinieren, um eine Anzeige zu erstellen. Stellen Sie daher sicher, dass sie zusammenarbeiten. Stellen Sie eine Vielzahl von hochwertigen Text-, Bild- und Video-Assets bereit, um mehr Anzeigenformate und Inventar zu unterstützen. Siehe [!DNL Google Ads]-Hilfe &quot;[Funktionsweise von Asset-Gruppen](https://support.google.com/google-ads/answer/10724748?hl=en)&quot;.
+
+* Führen Sie neue Kampagnen für mindestens sechs Wochen aus, um [!DNL Google Ads] Zeit für maschinelles Lernen zu geben, Daten zu sammeln und die Leistung zu optimieren, bevor Sie die Ergebnisse bewerten. Vermeiden Sie häufige Änderungen an Budgets, Bid-Strategien oder Kampagnenstatus während dieser anfänglichen Lernphase. Siehe [!DNL Google Ads]-Hilfe &quot;[Optimierungstipps für die Kampagne zur Leistungsmaximierung für alle Geschäftstypen](https://support.google.com/google-ads/answer/11385582?hl=en)&quot;.
+
+## Interaktion mit Suchkampagnen
+
+Performance Max-Kampagnen ergänzen Keyword-basierte Suchkampagnen. [!DNL Google Ads] legt fest, welche Anzeige geschaltet werden kann, wenn mehrere Kampagnen im selben Konto mit einer Suche übereinstimmen:
+
+* Ein geeignetes exaktes Übereinstimmungsschlüsselwort, das mit dem Suchbegriff identisch ist, hat Vorrang vor Kampagnen mit maximaler Leistung. Dies ist keine generelle Voreinstellung für Suchbegriffe jedes Übereinstimmungstyps.
+
+* Identische Phrasen und allgemeine Übereinstimmungsschlüsselwörter und Themen zur Leistungsmaximierung haben die nächste Prioritätsstufe. Für Kandidaten, die nicht mit dem Suchbegriff identisch sind, berücksichtigt [!DNL Google Ads] die Relevanz. Wenn Kandidaten die gleiche Priorität haben, wird die Anzeige mit dem höchsten Anzeigenrang priorisiert.
+
+* Für Suchvorgänge, die sowohl für [!DNL AI Max] Suchbegriffe als auch für die maximale Leistung geeignet sind, verwendet [!DNL Google Ads] den Anzeigenrang, um die bereitgestellte Anzeige auszuwählen.
+
+Diese Präferenzen hängen von der Eignung ab. Budgetbeschränkungen, Zielgruppenbestimmung, geringes Suchvolumen oder nicht genehmigte Anzeigen oder Landingpages können die Bereitstellung einer Suchkampagne verhindern. Die Voreinstellungen gelten auch nicht für Shopping-Anzeigenformate.
+
+Details und Ausnahmen finden Sie in der [!DNL Google Ads]-Hilfe &quot;[Informationen zur Priorisierung von Anzeigengruppen und Asset-Gruppen innerhalb eines Google Ads-Kontos](https://support.google.com/google-ads/answer/2756257?hl=en)&quot; und &quot;[Häufig gestellte Fragen zu KI-Max für Suchkampagnen](https://support.google.com/google-ads/answer/15913066?hl=en)&quot;.
+
+## Maximale Leistung für Reiseziele in [!DNL Google Ads]
+
+[!DNL Google Ads] bietet auch maximale Leistung für Reiseziele, um Hotels dabei zu helfen, Buchungen über ihre Werbekanäle hinweg zu fördern. Diese Kampagnen verwenden eigentumsspezifische Asset-Gruppen und können Bilder, Überschriften, Beschreibungen und URLs aus Hoteldaten vorschlagen. Sie können in [!DNL Google Ads] Eigenschaftenlisten erstellen oder ein vorhandenes [!DNL Hotel Center]-Konto verknüpfen und objektspezifische Berichte verwenden, um die Leistung der einzelnen Hotels zu bewerten. Richten Sie Reisezielkampagnen direkt in [!DNL Google Ads] ein. Informationen zur Einrichtung und Berichterstellung für einzelne Immobilien finden Sie in der [!DNL Google Ads]-Hilfe &quot;[Informationen zur maximalen Leistung bei Reisezielen](https://support.google.com/google-ads/answer/12200336?hl=en)&quot; und &quot;[Informationen zum Onboarding von Reisezielen](https://support.google.com/google-ads/answer/12415140?hl=en)&quot;.
