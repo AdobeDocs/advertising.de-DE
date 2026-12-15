@@ -246,7 +246,7 @@ Ein Portfolio kann die folgenden Status aufweisen:
 
 ## Die Ansicht [!UICONTROL Portfolios]
 
-Die Ansicht [!UICONTROL Portfolios] listet alle vorhandenen Portfolios in der gefilterten Ansicht mit anpassbaren Leistungsdaten auf. Sie können [die Spalten innerhalb der Ansicht anpassen](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md) und Daten so filtern, dass bestimmte Portfolios [ aus der Symbolleiste ](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) oder aus der [Spaltenüberschrift ](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md) einbezogen werden.
+Die Ansicht [!UICONTROL Portfolios] listet alle vorhandenen Portfolios in der gefilterten Ansicht mit anpassbaren Leistungsdaten auf. Sie können [die Spalten innerhalb der Ansicht anpassen](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md) und Daten so filtern, dass bestimmte Portfolios [&#x200B; aus der Symbolleiste &#x200B;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) oder aus der [Spaltenüberschrift &#x200B;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md) einbezogen werden.
 
 ### Verfügbare Aktionen {#available-actions}
 
