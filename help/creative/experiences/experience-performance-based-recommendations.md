@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # Leistungsbasierte Empfehlungen für Standardanzeigen
@@ -36,7 +36,7 @@ Recommendations helfen Ihnen bei der Entscheidung, welche Anzeigeninhalte geänd
 
 ## Verfügbarkeit {#availability}
 
-Die Funktion **[!UICONTROL Recommendations]** muss für Ihr Konto aktiviert sein. Die Spalte **[!UICONTROL Recommendations]** ist sowohl in der Karten- als auch in der Tabellenansicht von **[!UICONTROL Experiences]** für Benutzende mit Zugriff auf die Funktion verfügbar, unabhängig davon, ob **[!UICONTROL Metrics]** aktiviert ist oder nicht.
+Wenden Sie sich an Ihr Adobe-Konto-Team, um die Funktion **[!UICONTROL Recommendations]** zu aktivieren.
 
 Für flexible HTML5-Display-Kreative ist eine auf Empfehlungen basierende Anzeigengenerierung verfügbar. Für ein Erlebnis mit Entscheidungsbaum-Targeting muss das ausgewählte Bundle mindestens ein flexibles kreatives Element enthalten. Für ein Erlebnis ohne Targeting mit Entscheidungsbäumen muss der ausgewählte Kreative flexibel sein.
 
